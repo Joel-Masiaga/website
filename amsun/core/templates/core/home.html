@@ -1,0 +1,778 @@
+{% extends 'core/base.html' %}
+{% load static %}
+
+{% block title %}Homepage- AMSUN{% endblock %}
+
+{% block content %}
+<section class="relative w-full h-[85vh] min-h-[600px] flex items-center justify-center overflow-hidden pb-12 group">
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?ixlib=rb-1.2.1&auto=format&fit=crop&w=1950&q=80" alt="Medical Students" class="w-full h-full object-cover transition-transform duration-[20s] group-hover:scale-110">
+            <div class="absolute inset-0 bg-gradient-to-r from-amsun-black/95 via-amsun-black/60 to-transparent"></div>
+            <div class="absolute inset-0 bg-gradient-to-t from-amsun-black/50 via-transparent to-transparent"></div>
+        </div>
+        <div class="relative z-10 text-center px-4 mt-8 animate-fade-in-up max-w-4xl mx-auto">
+            <h1 class="font-display text-6xl md:text-8xl lg:text-9xl text-white font-extrabold tracking-tighter drop-shadow-2xl mb-4">AMSUN</h1>
+            <div class="w-24 h-1.5 bg-amsun-red mx-auto mb-6 shadow-[0_0_15px_rgba(227,36,28,0.6)]"></div>
+            <h2 class="text-white text-lg md:text-2xl font-light tracking-wide uppercase opacity-95 text-shadow-sm leading-relaxed">
+                Association of Medical Students of the University of Nairobi
+            </h2>
+            <p class="text-gray-300 text-sm md:text-base mt-2 font-light italic tracking-widest uppercase opacity-80">Nurturing the Profession</p>
+            
+            <div class="mt-8 flex gap-4 justify-center">
+                <button class="bg-amsun-red text-white px-8 py-3 rounded-md text-xs font-bold hover:bg-white hover:text-amsun-red transition-all shadow-lg transform hover:-translate-y-1 uppercase tracking-wider">About AMSUN</button>
+                <button class="border border-white text-white px-8 py-3 rounded-md text-xs font-bold hover:bg-white hover:text-amsun-black transition-all shadow-lg transform hover:-translate-y-1 uppercase tracking-wider">Our History</button>
+            </div>
+        </div>
+    </section>
+
+    <div class="relative w-full z-30 px-4">
+        <div class="container mx-auto max-w-6xl">
+            <div class="bg-white rounded-2xl shadow-2xl hover:shadow-card-hover transition-all duration-500 py-8 px-6 -mt-20 relative z-30 grid grid-cols-2 md:grid-cols-4 gap-6 border-t-4 border-amsun-red">
+                <div class="text-center p-4 group cursor-default hover:bg-gray-50 transition rounded-xl hover:scale-105 duration-300">
+                    <div class="text-4xl md:text-5xl font-display font-black text-amsun-black group-hover:text-amsun-red transition-colors mb-2">50+</div>
+                    <p class="text-sm font-bold text-gray-600 group-hover:text-amsun-red uppercase tracking-wider transition-colors">Years of Excellence</p>
+                </div>
+                <div class="text-center p-4 group cursor-default hover:bg-gray-50 transition rounded-xl hover:scale-105 duration-300">
+                    <div class="text-4xl md:text-5xl font-display font-black text-amsun-black group-hover:text-amsun-red transition-colors mb-2">2500+</div>
+                    <p class="text-sm font-bold text-gray-600 group-hover:text-amsun-red uppercase tracking-wider transition-colors">Medical Students</p>
+                </div>
+                <div class="text-center p-4 group cursor-default hover:bg-gray-50 transition rounded-xl hover:scale-105 duration-300">
+                    <div class="text-4xl md:text-5xl font-display font-black text-amsun-black group-hover:text-amsun-red transition-colors mb-2">8000+</div>
+                    <p class="text-sm font-bold text-gray-600 group-hover:text-amsun-red uppercase tracking-wider transition-colors">Alumni Network</p>
+                </div>
+                <div class="text-center p-4 group cursor-default hover:bg-gray-50 transition rounded-xl hover:scale-105 duration-300">
+                    <div class="text-4xl md:text-5xl font-display font-black text-amsun-black group-hover:text-amsun-red transition-colors mb-2">10+</div>
+                    <p class="text-sm font-bold text-gray-600 group-hover:text-amsun-red uppercase tracking-wider transition-colors">Annual Projects</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <section class="py-20 px-4 bg-white">
+        <div class="container mx-auto text-center max-w-4xl">
+            <div class="inline-flex items-center gap-3 mb-6">
+                <div class="w-12 h-0.5 bg-amsun-red"></div>
+                <span class="text-amsun-red font-bold tracking-widest uppercase text-sm">Our Mission</span>
+                <div class="w-12 h-0.5 bg-amsun-red"></div>
+            </div>
+            <h2 class="text-3xl md:text-4xl font-display font-bold mb-8 text-amsun-black leading-tight">A Legacy of Excellence in Medical Education</h2>
+            <p class="text-lg text-gray-700 leading-relaxed mb-8 font-light max-w-3xl mx-auto">
+                At AMSUN, we are committed to initiating, promoting, and facilitating the collective and individual welfare of all students undertaking the <strong class="text-amsun-black font-semibold">Bachelor of Medicine and Bachelor of Surgery (MBChB)</strong> program at the University of Nairobi.
+            </p>
+            <a href="#" class="inline-flex items-center gap-2 text-amsun-red font-semibold hover:text-amsun-black transition-colors">
+                Learn more about AMSUN <i class="fas fa-arrow-right ml-1"></i>
+            </a>
+        </div>
+    </section>
+
+   <section class="pb-20 bg-white">
+    <div class="container mx-auto px-4">
+        <div class="relative max-w-6xl mx-auto">
+            <div class="bg-gradient-to-br from-amsun-gray to-white rounded-3xl p-8 md:p-12 shadow-card flex flex-col-reverse md:flex-row items-center gap-12 relative overflow-hidden border border-gray-100 group hover:shadow-card-hover transition-all duration-500">
+                <div class="absolute top-0 right-0 w-64 h-64 bg-amsun-red/5 rounded-md blur-3xl -mr-32 -mt-32"></div>
+                <div class="w-full md:w-1/2 text-center md:text-left z-10">
+                    <span class="text-xs font-bold text-amsun-red uppercase tracking-widest mb-4 block">Welcome</span>
+                    <h3 class="text-2xl md:text-3xl font-display font-bold text-amsun-black mb-6 leading-tight">AMSUN Welcome Experience</h3>
+                    <p class="text-gray-600 leading-relaxed mb-8">
+                        AMSUN is a vibrant community to grow in leadership, connect with peers, and thrive in your medical journey. Join us to learn, lead, and make a lasting impact.
+                    </p>
+                    
+                </div>
+                <div class="w-full md:w-1/2 z-10">
+                    <div class="relative rounded-2xl overflow-hidden shadow-2xl aspect-video">
+                        <!-- Embedded YouTube Video -->
+                        <iframe src="https://www.youtube.com/embed/-6rmtDy3gCw" class="absolute top-0 left-0 w-full h-full rounded-2xl" referrerpolicy="strict-origin-when-cross-origin" title="AMSUN Welcome Video"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+    <section class="py-18 px-16 bg-amsun-black text-white relative overflow-hidden">
+        <div class="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-5"></div>
+        <div class="absolute top-0 right-0 w-1/3 h-full bg-gradient-to-l from-amsun-red/20 via-transparent to-transparent"></div>
+
+        <div class="container mx-auto px-4 relative z-10">
+            <div class="flex flex-col lg:flex-row items-center gap-16">
+                
+                <div class="w-full lg:w-5/12">
+                    <div class="inline-flex items-center gap-3 text-amsun-gold font-bold text-sm uppercase tracking-widest mb-6">
+                        <span class="w-2 h-2 rounded-md bg-amsun-red animate-pulse"></span> Campus Experience
+                    </div>
+                    <h2 class="text-4xl md:text-5xl lg:text-6xl font-display font-black leading-tight mb-8">Discover Your<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white to-amsun-gold">Home in Medicine</span></h2>
+                    <p class="text-gray-300 text-lg leading-relaxed mb-10">
+                        Whether you're navigating Chiromo's lecture halls or KNH's clinical wards, our campuses are designed to foster your growth. Take a guided virtual tour through our state-of-the-art facilities.
+                    </p>
+                    
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="#" class="bg-white text-amsun-black py-2 px-4 rounded-md font-bold hover:bg-amsun-gold transition-all duration-300 shadow-xl hover:shadow-2xl flex items-center justify-center gap-3">
+                            <i class="fas fa-vr-cardboard"></i> Virtual Tour
+                        </a>
+                        <a href="#" class="border-2 border-white/30 text-white py-2 px-4 rounded-md font-bold hover:bg-white/10 hover:border-white transition-all duration-300 flex items-center justify-center gap-3">
+                            <i class="fas fa-download"></i> Student Guide
+                        </a>
+                    </div>
+                </div>
+
+                <div class="w-full lg:w-7/12">
+                    <div class="relative rounded-3xl overflow-hidden shadow-2xl border border-white/20 group aspect-video hover:border-amsun-gold/50 transition-all duration-500">
+                        <img src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition duration-700 transform group-hover:scale-110">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/30 to-transparent flex items-center justify-center group-hover:bg-black/20 transition duration-500">
+                            <button class="w-24 h-24 bg-amsun-red/90 backdrop-blur rounded-full flex items-center justify-center text-white text-3xl shadow-2xl hover:scale-110 transition-all duration-300 hover:shadow-glow">
+                                <i class="fas fa-play ml-2"></i>
+                            </button>
+                        </div>
+                        <div class="absolute bottom-0 left-0 right-0 p-8 bg-gradient-to-t from-black/90 to-transparent">
+                            <h3 class="font-bold text-2xl mb-2">A Day in AMSUN Life</h3>
+                            <p class="text-gray-300">Experience the journey of our medical students from lecture halls to clinical rotations.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 md:py-18 bg-white relative">
+        <div class="container mx-auto px-4 max-w-7xl mb-2">
+            
+            <div class="text-center mb-12 md:mb-16">
+                <h2 class="text-3xl md:text-4xl lg:text-5xl font-display font-bold text-amsun-black mb-4 md:mb-6">
+                    Upcoming Events
+                </h2>
+                <div class="w-16 md:w-24 h-1.5 bg-amsun-red mx-auto rounded-md mb-6 md:mb-8"></div>
+                <p class="text-gray-600 text-base md:text-lg max-w-2xl mx-auto">Don't miss out on what's happening this week.</p>
+            </div>
+            
+            <div class="relative group" id="events-carousel-container">
+                <button id="events-prev" class="absolute top-1/2 -left-4 md:-left-8 z-20 -translate-y-1/2 w-10 h-10 md:w-12 md:h-12 bg-white text-amsun-red rounded-md shadow-lg flex items-center justify-center hover:bg-amsun-red hover:text-white transition-all duration-300 focus:outline-none ml-10">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <button id="events-next" class="absolute top-1/2 -right-4 md:-right-8 z-20 -translate-y-1/2 w-10 h-10 md:w-12 md:h-12 bg-white text-amsun-red rounded-md shadow-lg flex items-center justify-center hover:bg-amsun-red hover:text-white transition-all duration-300 focus:outline-none">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+
+                <div class="overflow-hidden py-4 -mx-3 px-10">
+                    <div id="events-track" class="flex transition-transform duration-500 ease-in-out">
+                        <div class="w-full md:w-1/2 lg:w-1/4 flex-shrink-0 px-3">
+                            <div class="bg-white rounded-xl md:rounded-2xl shadow-card hover:shadow-card-hover hover:-translate-y-2 transition-all duration-500 group flex flex-col h-full border border-gray-100 overflow-hidden">
+                                <div class="relative h-40 md:h-48 overflow-hidden">
+                                    <img src="https://images.unsplash.com/photo-1505751172876-fa1923c5c528?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" class="w-full h-full object-cover group-hover:scale-110 transition duration-700">
+                                    <div class="absolute top-3 right-3 md:top-4 md:right-4 bg-white/95 backdrop-blur text-amsun-black px-3 py-2 md:px-4 md:py-3 rounded-lg text-center shadow-lg">
+                                        <span class="block text-xs uppercase font-bold tracking-wider text-amsun-red">Jan</span>
+                                        <span class="block text-lg md:text-2xl font-black leading-none">21</span>
+                                    </div>
+                                    <span class="absolute bottom-3 left-3 md:bottom-4 md:left-4 bg-amsun-red text-white text-xs font-bold px-3 py-1 rounded-md">Lecture</span>
+                                </div>
+                                <div class="p-5 md:p-6 flex-grow flex flex-col">
+                                    <h3 class="font-bold text-base md:text-lg leading-snug mb-4 text-amsun-black group-hover:text-amsun-red transition-colors">Medical Innovation & Technology Hubinar</h3>
+                                    <div class="mt-auto pt-4 border-t border-gray-50 text-xs md:text-sm text-gray-600 flex flex-col gap-3">
+                                        <div class="flex items-center gap-3">
+                                            <i class="far fa-clock text-amsun-red w-4"></i>
+                                            <span>12:00 PM - 2:00 PM</span>
+                                        </div>
+                                        <div class="flex items-center gap-3">
+                                            <i class="fas fa-map-marker-alt text-amsun-red w-4"></i>
+                                            <span>LT3 - KNH Campus</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="w-full md:w-1/2 lg:w-1/4 flex-shrink-0 px-3">
+                            <div class="bg-white rounded-xl md:rounded-2xl shadow-card hover:shadow-card-hover hover:-translate-y-2 transition-all duration-500 group flex flex-col h-full border border-gray-100 overflow-hidden">
+                                <div class="relative h-40 md:h-48 overflow-hidden">
+                                    <img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" class="w-full h-full object-cover group-hover:scale-110 transition duration-700">
+                                    <div class="absolute top-3 right-3 md:top-4 md:right-4 bg-white/95 backdrop-blur text-amsun-black px-3 py-2 md:px-4 md:py-3 rounded-lg text-center shadow-lg">
+                                        <span class="block text-xs uppercase font-bold tracking-wider text-amsun-red">Jan</span>
+                                        <span class="block text-lg md:text-2xl font-black leading-none">18</span>
+                                    </div>
+                                    <span class="absolute bottom-3 left-3 md:bottom-4 md:left-4 bg-amsun-gold text-amsun-black text-xs font-bold px-3 py-1 rounded-md">Workshop</span>
+                                </div>
+                                <div class="p-5 md:p-6 flex-grow flex flex-col">
+                                    <h3 class="font-bold text-base md:text-lg leading-snug mb-4 text-amsun-black group-hover:text-amsun-red transition-colors">Research Methodology & Publication Skills</h3>
+                                    <div class="mt-auto pt-4 border-t border-gray-50 text-xs md:text-sm text-gray-600 flex flex-col gap-3">
+                                        <div class="flex items-center gap-3">
+                                            <i class="far fa-clock text-amsun-red w-4"></i>
+                                            <span>09:00 AM - 11:00 AM</span>
+                                        </div>
+                                        <div class="flex items-center gap-3">
+                                            <i class="fas fa-map-marker-alt text-amsun-red w-4"></i>
+                                            <span>Boardroom 2 - KNH</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="w-full md:w-1/2 lg:w-1/4 flex-shrink-0 px-3">
+                            <div class="bg-white rounded-xl md:rounded-2xl shadow-card hover:shadow-card-hover hover:-translate-y-2 transition-all duration-500 group flex flex-col h-full border border-gray-100 overflow-hidden">
+                                <div class="relative h-40 md:h-48 overflow-hidden">
+                                    <img src="https://images.unsplash.com/photo-1576091160550-2187d6b3670f?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" class="w-full h-full object-cover group-hover:scale-110 transition duration-700">
+                                    <div class="absolute top-3 right-3 md:top-4 md:right-4 bg-white/95 backdrop-blur text-amsun-black px-3 py-2 md:px-4 md:py-3 rounded-lg text-center shadow-lg">
+                                        <span class="block text-xs uppercase font-bold tracking-wider text-amsun-red">Jan</span>
+                                        <span class="block text-lg md:text-2xl font-black leading-none">25</span>
+                                    </div>
+                                    <span class="absolute bottom-3 left-3 md:bottom-4 md:left-4 bg-amsun-black text-white text-xs font-bold px-3 py-1 rounded-md">Seminar</span>
+                                </div>
+                                <div class="p-5 md:p-6 flex-grow flex flex-col">
+                                    <h3 class="font-bold text-base md:text-lg leading-snug mb-4 text-amsun-black group-hover:text-amsun-red transition-colors">Medical Ethics in the Age of AI</h3>
+                                    <div class="mt-auto pt-4 border-t border-gray-50 text-xs md:text-sm text-gray-600 flex flex-col gap-3">
+                                        <div class="flex items-center gap-3">
+                                            <i class="far fa-clock text-amsun-red w-4"></i>
+                                            <span>05:30 PM - 7:00 PM</span>
+                                        </div>
+                                        <div class="flex items-center gap-3">
+                                            <i class="fas fa-map-marker-alt text-amsun-red w-4"></i>
+                                            <span>LT1 - KNH Campus</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="w-full md:w-1/2 lg:w-1/4 flex-shrink-0 px-3">
+                            <div class="bg-white rounded-xl md:rounded-2xl shadow-card hover:shadow-card-hover hover:-translate-y-2 transition-all duration-500 group flex flex-col h-full border border-gray-100 overflow-hidden">
+                                <div class="relative h-40 md:h-48 overflow-hidden">
+                                    <img src="https://images.unsplash.com/photo-1526256262350-7da7584cf5eb?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" class="w-full h-full object-cover group-hover:scale-110 transition duration-700">
+                                    <div class="absolute top-3 right-3 md:top-4 md:right-4 bg-white/95 backdrop-blur text-amsun-black px-3 py-2 md:px-4 md:py-3 rounded-lg text-center shadow-lg">
+                                        <span class="block text-xs uppercase font-bold tracking-wider text-amsun-red">Feb</span>
+                                        <span class="block text-lg md:text-2xl font-black leading-none">02</span>
+                                    </div>
+                                    <span class="absolute bottom-3 left-3 md:bottom-4 md:left-4 bg-amsun-purple text-white text-xs font-bold px-3 py-1 rounded-md">Networking</span>
+                                </div>
+                                <div class="p-5 md:p-6 flex-grow flex flex-col">
+                                    <h3 class="font-bold text-base md:text-lg leading-snug mb-4 text-amsun-black group-hover:text-amsun-red transition-colors">Alumni Mentorship Dinner</h3>
+                                    <div class="mt-auto pt-4 border-t border-gray-50 text-xs md:text-sm text-gray-600 flex flex-col gap-3">
+                                        <div class="flex items-center gap-3">
+                                            <i class="far fa-clock text-amsun-red w-4"></i>
+                                            <span>6:00 PM - 9:00 PM</span>
+                                        </div>
+                                        <div class="flex items-center gap-3">
+                                            <i class="fas fa-map-marker-alt text-amsun-red w-4"></i>
+                                            <span>Nairobi Hospital</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                         <div class="w-full md:w-1/2 lg:w-1/4 flex-shrink-0 px-3">
+                            <div class="bg-white rounded-xl md:rounded-2xl shadow-card hover:shadow-card-hover hover:-translate-y-2 transition-all duration-500 group flex flex-col h-full border border-gray-100 overflow-hidden">
+                                <div class="relative h-40 md:h-48 overflow-hidden">
+                                    <img src="https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" class="w-full h-full object-cover group-hover:scale-110 transition duration-700">
+                                    <div class="absolute top-3 right-3 md:top-4 md:right-4 bg-white/95 backdrop-blur text-amsun-black px-3 py-2 md:px-4 md:py-3 rounded-lg text-center shadow-lg">
+                                        <span class="block text-xs uppercase font-bold tracking-wider text-amsun-red">Feb</span>
+                                        <span class="block text-lg md:text-2xl font-black leading-none">10</span>
+                                    </div>
+                                    <span class="absolute bottom-3 left-3 md:bottom-4 md:left-4 bg-green-600 text-white text-xs font-bold px-3 py-1 rounded-md">Community</span>
+                                </div>
+                                <div class="p-5 md:p-6 flex-grow flex flex-col">
+                                    <h3 class="font-bold text-base md:text-lg leading-snug mb-4 text-amsun-black group-hover:text-amsun-red transition-colors">Free Medical Camp - Kibera</h3>
+                                    <div class="mt-auto pt-4 border-t border-gray-50 text-xs md:text-sm text-gray-600 flex flex-col gap-3">
+                                        <div class="flex items-center gap-3">
+                                            <i class="far fa-clock text-amsun-red w-4"></i>
+                                            <span>08:00 AM - 4:00 PM</span>
+                                        </div>
+                                        <div class="flex items-center gap-3">
+                                            <i class="fas fa-map-marker-alt text-amsun-red w-4"></i>
+                                            <span>Kibera DC Grounds</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-6 md:mt-12">
+                 <a href="#" class="inline-flex items-center gap-2 text-sm font-bold text-amsun-red hover:text-amsun-black transition-colors group">
+                    View All Events
+                    <span class="w-8 h-8 rounded-md bg-amsun-red/10 flex items-center justify-center group-hover:bg-amsun-red group-hover:text-white transition-all">
+                        <i class="fas fa-arrow-right text-xs"></i>
+                    </span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-12 bg-gray-50 relative overflow-hidden">
+        <div class="absolute top-0 left-0 w-96 h-96 bg-amsun-red/5 rounded-md blur-3xl -translate-x-1/2 -translate-y-1/2"></div>
+
+        <div class="container mx-auto px-4 max-w-7xl relative z-10">
+            
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-display font-bold text-amsun-black mb-6">
+                    Latest News & Stories
+                </h2>
+                <div class="w-24 h-1.5 bg-amsun-red mx-auto rounded-full mb-8"></div>
+                <p class="text-gray-600 text-lg max-w-2xl mx-auto">Stay informed about our latest achievements, research breakthroughs, and student success stories.</p>
+            </div>
+
+            <div class="relative group" id="news-carousel-container">
+                 <button id="news-prev" class="absolute top-1/2 -left-4 md:-left-8 z-20 -translate-y-1/2 w-10 h-10 md:w-12 md:h-12 bg-white text-amsun-red rounded-full shadow-lg flex items-center justify-center hover:bg-amsun-red hover:text-white transition-all duration-300 focus:outline-none">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <button id="news-next" class="absolute top-1/2 -right-4 md:-right-8 z-20 -translate-y-1/2 w-10 h-10 md:w-12 md:h-12 bg-white text-amsun-red rounded-full shadow-lg flex items-center justify-center hover:bg-amsun-red hover:text-white transition-all duration-300 focus:outline-none">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+
+                <div class="overflow-hidden py-4 -mx-3">
+                    <div id="news-track" class="flex transition-transform duration-500 ease-in-out">
+                        <div class="w-full md:w-1/2 lg:w-1/4 flex-shrink-0 px-3">
+                            <article class="bg-white rounded-2xl shadow-card hover:shadow-card-hover transition-all duration-500 group overflow-hidden border border-gray-100 flex flex-col h-full hover:-translate-y-2">
+                                <div class="relative h-56 overflow-hidden">
+                                    <img src="https://images.unsplash.com/photo-1579684385180-1ea55f9f7484?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" 
+                                         class="w-full h-full object-cover transform group-hover:scale-110 transition duration-700" alt="Leadership Workshop">
+                                    
+                                    <div class="absolute top-4 left-4 bg-white/90 backdrop-blur-sm px-4 py-2 rounded-lg shadow-sm">
+                                        <span class="block text-sm font-bold text-amsun-black text-center">Today</span>
+                                    </div>
+                                    
+                                    <span class="absolute bottom-4 right-4 bg-amsun-red text-white text-xs font-bold px-4 py-2 rounded-md shadow-md">
+                                        Leadership
+                                    </span>
+                                </div>
+                                
+                                <div class="p-8 flex flex-col flex-grow">
+                                    <h3 class="text-xl font-bold text-amsun-black mb-4 group-hover:text-amsun-red transition-colors">
+                                        <a href="#">Ethical Leadership in Modern Medicine Workshop</a>
+                                    </h3>
+                                    <p class="text-gray-600 mb-6 flex-grow line-clamp-3">
+                                        Exploring how student leaders can foster ethical environments in clinical settings and build trust through principled leadership.
+                                    </p>
+                                    <div class="pt-6 border-t border-gray-100 flex justify-between items-center mt-auto">
+                                        <span class="text-sm text-gray-500 font-medium"><i class="far fa-clock mr-2"></i> 2h ago</span>
+                                        <a href="#" class="text-sm font-bold text-amsun-black group-hover:text-amsun-red transition-colors flex items-center gap-2">
+                                            Read Story <i class="fas fa-arrow-right transform group-hover:translate-x-2 transition-all"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </article>
+                        </div>
+
+                        <div class="w-full md:w-1/2 lg:w-1/4 flex-shrink-0 px-3">
+                            <article class="bg-white rounded-2xl shadow-card hover:shadow-card-hover transition-all duration-500 group overflow-hidden border border-gray-100 flex flex-col h-full hover:-translate-y-2">
+                                <div class="relative h-56 overflow-hidden">
+                                    <img src="https://images.unsplash.com/photo-1532938911079-1b06ac7ceec7?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" 
+                                         class="w-full h-full object-cover transform group-hover:scale-110 transition duration-700" alt="Wellness">
+                                    
+                                    <div class="absolute top-4 left-4 bg-white/90 backdrop-blur-sm px-4 py-2 rounded-lg shadow-sm">
+                                        <span class="block text-sm font-bold text-amsun-black text-center">Dec 14</span>
+                                    </div>
+
+                                    <span class="absolute bottom-4 right-4 bg-blue-600 text-white text-xs font-bold px-4 py-2 rounded-md shadow-md">
+                                        Wellness
+                                    </span>
+                                </div>
+                                
+                                <div class="p-8 flex flex-col flex-grow">
+                                    <h3 class="text-xl font-bold text-amsun-black mb-4 group-hover:text-amsun-red transition-colors">
+                                        <a href="#">Mental Health & Well-being in Medical Training</a>
+                                    </h3>
+                                    <p class="text-gray-600 mb-6 flex-grow line-clamp-3">
+                                        Strategies for maintaining mental wellness while navigating the demands of medical education and clinical rotations.
+                                    </p>
+                                    <div class="pt-6 border-t border-gray-100 flex justify-between items-center mt-auto">
+                                        <span class="text-sm text-gray-500 font-medium"><i class="far fa-clock mr-2"></i> 1d ago</span>
+                                        <a href="#" class="text-sm font-bold text-amsun-black group-hover:text-amsun-red transition-colors flex items-center gap-2">
+                                            Read Story <i class="fas fa-arrow-right transform group-hover:translate-x-2 transition-all"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </article>
+                        </div>
+
+                        <div class="w-full md:w-1/2 lg:w-1/4 flex-shrink-0 px-3">
+                            <article class="bg-white rounded-2xl shadow-card hover:shadow-card-hover transition-all duration-500 group overflow-hidden border border-gray-100 flex flex-col h-full hover:-translate-y-2">
+                                <div class="relative h-56 overflow-hidden">
+                                    <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" 
+                                         class="w-full h-full object-cover transform group-hover:scale-110 transition duration-700" alt="Research">
+                                    
+                                    <div class="absolute top-4 left-4 bg-white/90 backdrop-blur-sm px-4 py-2 rounded-lg shadow-sm">
+                                        <span class="block text-sm font-bold text-amsun-black text-center">Dec 10</span>
+                                    </div>
+
+                                    <span class="absolute bottom-4 right-4 bg-green-600 text-white text-xs font-bold px-4 py-2 rounded-md shadow-md">
+                                        Research
+                                    </span>
+                                </div>
+                                
+                                <div class="p-8 flex flex-col flex-grow">
+                                    <h3 class="text-xl font-bold text-amsun-black mb-4 group-hover:text-amsun-red transition-colors">
+                                        <a href="#">Innovations in Tropical Medicine Research</a>
+                                    </h3>
+                                    <p class="text-gray-600 mb-6 flex-grow line-clamp-3">
+                                        New grant opportunities and collaborative research initiatives focused on addressing regional health challenges.
+                                    </p>
+                                    <div class="pt-6 border-t border-gray-100 flex justify-between items-center mt-auto">
+                                        <span class="text-sm text-gray-500 font-medium"><i class="far fa-clock mr-2"></i> 4d ago</span>
+                                        <a href="#" class="text-sm font-bold text-amsun-black group-hover:text-amsun-red transition-colors flex items-center gap-2">
+                                            Read Story <i class="fas fa-arrow-right transform group-hover:translate-x-2 transition-all"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </article>
+                        </div>
+
+                         <div class="w-full md:w-1/2 lg:w-1/4 flex-shrink-0 px-3">
+                            <article class="bg-white rounded-2xl shadow-card hover:shadow-card-hover transition-all duration-500 group overflow-hidden border border-gray-100 flex flex-col h-full hover:-translate-y-2">
+                                <div class="relative h-56 overflow-hidden">
+                                    <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" 
+                                         class="w-full h-full object-cover transform group-hover:scale-110 transition duration-700" alt="Technology">
+                                    
+                                    <div class="absolute top-4 left-4 bg-white/90 backdrop-blur-sm px-4 py-2 rounded-lg shadow-sm">
+                                        <span class="block text-sm font-bold text-amsun-black text-center">Dec 05</span>
+                                    </div>
+
+                                    <span class="absolute bottom-4 right-4 bg-purple-600 text-white text-xs font-bold px-4 py-2 rounded-md shadow-md">
+                                        Tech
+                                    </span>
+                                </div>
+                                
+                                <div class="p-8 flex flex-col flex-grow">
+                                    <h3 class="text-xl font-bold text-amsun-black mb-4 group-hover:text-amsun-red transition-colors">
+                                        <a href="#">AI in Healthcare Symposium Recap</a>
+                                    </h3>
+                                    <p class="text-gray-600 mb-6 flex-grow line-clamp-3">
+                                        Highlights from the annual symposium discussing the future of diagnostics and patient care with artificial intelligence.
+                                    </p>
+                                    <div class="pt-6 border-t border-gray-100 flex justify-between items-center mt-auto">
+                                        <span class="text-sm text-gray-500 font-medium"><i class="far fa-clock mr-2"></i> 1w ago</span>
+                                        <a href="#" class="text-sm font-bold text-amsun-black group-hover:text-amsun-red transition-colors flex items-center gap-2">
+                                            Read Story <i class="fas fa-arrow-right transform group-hover:translate-x-2 transition-all"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </article>
+                        </div>
+
+                         <div class="w-full md:w-1/2 lg:w-1/4 flex-shrink-0 px-3">
+                            <article class="bg-white rounded-2xl shadow-card hover:shadow-card-hover transition-all duration-500 group overflow-hidden border border-gray-100 flex flex-col h-full hover:-translate-y-2">
+                                <div class="relative h-56 overflow-hidden">
+                                    <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" 
+                                         class="w-full h-full object-cover transform group-hover:scale-110 transition duration-700" alt="Community">
+                                    
+                                    <div class="absolute top-4 left-4 bg-white/90 backdrop-blur-sm px-4 py-2 rounded-lg shadow-sm">
+                                        <span class="block text-sm font-bold text-amsun-black text-center">Nov 28</span>
+                                    </div>
+
+                                    <span class="absolute bottom-4 right-4 bg-amsun-gold text-amsun-black text-xs font-bold px-4 py-2 rounded-md shadow-md">
+                                        Social
+                                    </span>
+                                </div>
+                                
+                                <div class="p-8 flex flex-col flex-grow">
+                                    <h3 class="text-xl font-bold text-amsun-black mb-4 group-hover:text-amsun-red transition-colors">
+                                        <a href="#">Community Outreach Success in Mathare</a>
+                                    </h3>
+                                    <p class="text-gray-600 mb-6 flex-grow line-clamp-3">
+                                        Over 500 residents received free medical checkups during our weekend outreach program led by student volunteers.
+                                    </p>
+                                    <div class="pt-6 border-t border-gray-100 flex justify-between items-center mt-auto">
+                                        <span class="text-sm text-gray-500 font-medium"><i class="far fa-clock mr-2"></i> 2w ago</span>
+                                        <a href="#" class="text-sm font-bold text-amsun-black group-hover:text-amsun-red transition-colors flex items-center gap-2">
+                                            Read Story <i class="fas fa-arrow-right transform group-hover:translate-x-2 transition-all"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </article>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-8">
+                <a href="#" class="group inline-flex items-center gap-4 bg-white text-amsun-black font-bold py-4 px-10 rounded-md border border-gray-200 shadow-lg hover:shadow-xl hover:border-amsun-red hover:text-amsun-red transition-all duration-300">
+                    <span>Explore More News</span>
+                    <span class="bg-gray-100 group-hover:bg-amsun-red group-hover:text-white w-10 h-10 rounded-full flex items-center justify-center transition-all">
+                        <i class="fas fa-arrow-right"></i>
+                    </span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-10 md:py-12 bg-white px-4">
+        <div class="container mx-auto max-w-7xl">
+            
+            <div class="text-center mb-12 md:mb-16">
+                <h2 class="text-3xl md:text-4xl lg:text-5xl font-display font-bold text-amsun-black mb-4 md:mb-6">
+                    Student Research
+                </h2>
+                <div class="w-16 md:w-24 h-1.5 bg-amsun-red mx-auto rounded-full mb-6 md:mb-8"></div>
+                <p class="text-gray-600 text-base md:text-lg max-w-2xl mx-auto">Explore cutting edge research articles published by our medical students.</p>
+                <a href="#" class="mt-6 inline-flex items-center gap-2 text-sm font-bold text-amsun-red hover:text-amsun-black transition-colors group">
+                    View All Research
+                    <span class="w-8 h-8 rounded-full bg-amsun-red/10 flex items-center justify-center group-hover:bg-amsun-red group-hover:text-white transition-all">
+                        <i class="fas fa-arrow-right text-xs"></i>
+                    </span>
+                </a>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-6 md:gap-8">
+                <div class="space-y-4 md:space-y-6">
+                    <div class="bg-amsun-gray p-5 md:p-6 rounded-xl md:rounded-2xl shadow-card border border-transparent hover:border-amsun-red hover:bg-white transition-all duration-500 group hover:-translate-y-1">
+                        <h4 class="font-bold text-base md:text-lg text-gray-900 leading-tight mb-3 group-hover:text-amsun-red transition-colors">Antibiotic Resistance Patterns in Urban Clinics</h4>
+                        <p class="text-xs text-gray-600 mb-3 md:mb-4 uppercase tracking-wide">By: J. Kamau, et al. • <span class="text-amsun-red font-bold">Tropical Medicine Journal</span></p>
+                        <p class="text-xs md:text-sm text-gray-500 mb-4">A comprehensive study analyzing antibiotic resistance trends across Nairobi's primary healthcare facilities.</p>
+                        <a href="#" class="inline-flex items-center gap-2 text-xs md:text-sm font-bold text-amsun-red hover:text-amsun-black transition-colors">
+                            Read Abstract <i class="fas fa-arrow-right text-xs"></i>
+                        </a>
+                    </div>
+                    <div class="bg-amsun-gray p-5 md:p-6 rounded-xl md:rounded-2xl shadow-card border border-transparent hover:border-amsun-red hover:bg-white transition-all duration-500 group hover:-translate-y-1">
+                        <h4 class="font-bold text-base md:text-lg text-gray-900 leading-tight mb-3 group-hover:text-amsun-red transition-colors">Mental Health Outcomes Among Medical Students</h4>
+                        <p class="text-xs text-gray-600 mb-3 md:mb-4 uppercase tracking-wide">By: A. Wanjiku, M. Ali • <span class="text-amsun-red font-bold">East African Medical Journal</span></p>
+                        <p class="text-xs md:text-sm text-gray-500 mb-4">Longitudinal study examining stress, burnout, and coping mechanisms in medical education.</p>
+                        <a href="#" class="inline-flex items-center gap-2 text-xs md:text-sm font-bold text-amsun-red hover:text-amsun-black transition-colors">
+                            Read Abstract <i class="fas fa-arrow-right text-xs"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="space-y-4 md:space-y-6">
+                    <div class="bg-amsun-gray p-5 md:p-6 rounded-xl md:rounded-2xl shadow-card border border-transparent hover:border-amsun-red hover:bg-white transition-all duration-500 group hover:-translate-y-1">
+                        <h4 class="font-bold text-base md:text-lg text-gray-900 leading-tight mb-3 group-hover:text-amsun-red transition-colors">Telemedicine Adoption in Rural Kenya</h4>
+                        <p class="text-xs text-gray-600 mb-3 md:mb-4 uppercase tracking-wide">By: P. Mwangi, et al. • <span class="text-amsun-red font-bold">Digital Health Innovations</span></p>
+                        <p class="text-xs md:text-sm text-gray-500 mb-4">Analysis of barriers and facilitators to telemedicine implementation in underserved communities.</p>
+                        <a href="#" class="inline-flex items-center gap-2 text-xs md:text-sm font-bold text-amsun-red hover:text-amsun-black transition-colors">
+                            Read Abstract <i class="fas fa-arrow-right text-xs"></i>
+                        </a>
+                    </div>
+                    <div class="bg-amsun-gray p-5 md:p-6 rounded-xl md:rounded-2xl shadow-card border border-transparent hover:border-amsun-red hover:bg-white transition-all duration-500 group hover:-translate-y-1">
+                        <h4 class="font-bold text-base md:text-lg text-gray-900 leading-tight mb-3 group-hover:text-amsun-red transition-colors">Nutritional Interventions for Maternal Health</h4>
+                        <p class="text-xs text-gray-600 mb-3 md:mb-4 uppercase tracking-wide">By: S. Otieno, et al. • <span class="text-amsun-red font-bold">Public Health Nutrition</span></p>
+                        <p class="text-xs md:text-sm text-gray-500 mb-4">Community-based randomized trial of nutritional supplements for pregnant women in informal settlements.</p>
+                        <a href="#" class="inline-flex items-center gap-2 text-xs md:text-sm font-bold text-amsun-red hover:text-amsun-black transition-colors">
+                            Read Abstract <i class="fas fa-arrow-right text-xs"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 bg-amsun-black text-white relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-96 h-96 bg-amsun-red/10 rounded-full blur-[100px]"></div>
+        <div class="absolute bottom-0 left-0 w-96 h-96 bg-blue-500/10 rounded-full blur-[100px]"></div>
+
+        <div class="container mx-auto px-4 max-w-7xl relative z-10">
+            <div class="text-center mb-16">
+                <span class="text-amsun-gold font-bold uppercase tracking-widest text-sm mb-4 block">Future of Medicine</span>
+                <h2 class="text-4xl md:text-5xl font-display font-bold">Our Innovation Ecosystem</h2>
+            </div>
+            
+            <div class="grid lg:grid-cols-2 gap-12">
+                <div class="bg-white/5 border border-white/10 p-10 rounded-3xl backdrop-blur-sm hover:border-amsun-gold/50 transition-all duration-500 group">
+                    <h3 class="text-2xl font-bold mb-6 flex items-center gap-4 text-white">
+                        <div class="w-12 h-12 rounded-xl bg-amsun-gold/20 flex items-center justify-center text-amsun-gold text-xl">
+                            <i class="fas fa-laptop-code"></i>
+                        </div>
+                        AMSUN Code Community
+                    </h3>
+                    <p class="text-gray-300 mb-8 text-lg leading-relaxed">Bridging the gap between stethoscope and syntax. Empowering medical students with Python, AI, and Cloud Computing skills for the future of healthcare.</p>
+                    
+                    <div class="bg-black/60 rounded-xl p-6 font-mono text-sm text-gray-300 border border-white/10 mb-8 shadow-inner relative overflow-hidden">
+                        <div class="flex gap-2 mb-4">
+                            <span class="w-3 h-3 rounded-full bg-red-500"></span>
+                            <span class="w-3 h-3 rounded-full bg-yellow-500"></span>
+                            <span class="w-3 h-3 rounded-full bg-green-500"></span>
+                        </div>
+                        <p class="mb-2"><span class="text-green-400">medic@amsun</span>:<span class="text-blue-400">~/projects</span>$ python3 init_health.py</p>
+                        <p class="mb-2 text-yellow-300">> Initializing AI Diagnostics Module...</p>
+                        <p class="text-green-300">> Success! Model Accuracy: 98.4%</p>
+                        <p class="animate-pulse">_</p>
+                    </div>
+                    
+                    <button class="text-sm font-bold text-amsun-black bg-white px-8 py-3.5 rounded-full hover:bg-amsun-gold transition-all duration-300 shadow-lg hover:shadow-xl w-full md:w-auto">Join the Community</button>
+                </div>
+
+                <div class="bg-white text-amsun-text p-10 rounded-3xl shadow-2xl flex flex-col relative overflow-hidden group">
+                    <div class="absolute top-0 right-0 w-32 h-32 bg-amsun-red/10 rounded-bl-full transition-all group-hover:w-36 group-hover:h-36"></div>
+                    
+                    <div class="flex justify-between items-center mb-8 relative z-10">
+                        <h3 class="text-2xl font-bold text-amsun-black flex items-center gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-amsun-red/10 flex items-center justify-center text-amsun-red text-xl">
+                                <i class="fas fa-lightbulb"></i>
+                            </div>
+                            AMSUN Innovation Hub
+                        </h3>
+                        <span class="bg-amsun-red text-white text-xs font-bold px-4 py-2 rounded-full uppercase tracking-wide">Incubator</span>
+                    </div>
+                    
+                    <div class="space-y-6 mb-10 flex-grow relative z-10">
+                        <div class="p-5 bg-gray-50 rounded-xl  hover:shadow-md transition-all duration-300 cursor-pointer group/child">
+                            <div class="flex justify-between items-start mb-2">
+                                <h4 class="font-bold text-base text-gray-900 group-hover/child:text-amsun-red transition-colors">MamaCare AI</h4>
+                                <i class="fas fa-arrow-right text-gray-300 text-sm group-hover/child:text-amsun-red transition-colors"></i>
+                            </div>
+                            <p class="text-sm text-gray-600">AI-driven prenatal guidance system for rural healthcare centers in Kenya.</p>
+                        </div>
+                        <div class="p-5 bg-gray-50 rounded-xl hover:shadow-md transition-all duration-300 cursor-pointer group/child">
+                            <div class="flex justify-between items-start mb-2">
+                                <h4 class="font-bold text-base text-gray-900 group-hover/child:text-amsun-gold transition-colors">SolarAutoClave</h4>
+                                <i class="fas fa-arrow-right text-gray-300 text-sm group-hover/child:text-amsun-gold transition-colors"></i>
+                            </div>
+                            <p class="text-sm text-gray-600">Low-cost, solar-powered sterilization units for off-grid clinics and dispensaries.</p>
+                        </div>
+                    </div>
+                    
+                    <a href="#" class="inline-flex justify-between items-center w-full bg-amsun-black text-white p-4 rounded-xl font-bold text-base hover:bg-amsun-red transition-all duration-300 shadow-lg hover:shadow-xl relative z-10 group/link">
+                        <span>Apply for Next Cohort</span>
+                        <i class="fas fa-arrow-right group-hover/link:translate-x-2 transition-transform"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 bg-white">
+        <div class="container mx-auto px-4 max-w-7xl">
+            <div class="bg-gradient-to-r from-amsun-beige/50 to-white rounded-3xl overflow-hidden shadow-2xl border border-gray-100 flex flex-col lg:flex-row">
+                
+                <div class="w-full lg:w-1/2 p-12 flex flex-col justify-center">
+                    <span class="text-amsun-red font-bold tracking-widest uppercase text-sm mb-4 flex items-center gap-3">
+                        <i class="fas fa-hands-helping"></i> AMSUN Charity Initiative
+                    </span>
+                    <h2 class="text-4xl font-serif font-bold text-gray-900 mb-6">Leave No Medic Behind</h2>
+                    <p class="text-gray-700 text-lg leading-relaxed mb-8">
+                        An initiative under the <strong class="text-amsun-purple font-semibold">Prof. Hassan Saidi Memorial Educational Fund</strong>. We mobilize resources to support needy medical students with tuition, accommodation, and basic needs. Because every future doctor deserves an equal opportunity to succeed.
+                    </p>
+                    
+                    <div class="grid grid-cols-2 gap-8 mb-12 border-t border-b border-gray-200 py-8">
+                        <div>
+                            <div class="text-4xl font-bold text-amsun-purple">1,000+</div>
+                            <div class="text-sm text-gray-600 uppercase tracking-wide mt-2">Annual Run Participants</div>
+                        </div>
+                        <div>
+                            <div class="text-4xl font-bold text-amsun-purple">50+</div>
+                            <div class="text-sm text-gray-600 uppercase tracking-wide mt-2">Students Supported</div>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="https://www.lnmb-run.org/" target="_blank" class="bg-amsun-purple text-white px-6 py-2 rounded-full font-bold shadow-xl hover:bg-amsun-darkPurple hover:shadow-2xl transition-all duration-300 flex items-center justify-center gap-3">
+                            Register for Charity Run <i class="fas fa-running"></i>
+                        </a>
+                        <a href="#" class="border-2 border-amsun-purple text-amsun-purple px-6 py-2 rounded-full font-bold hover:bg-amsun-purple hover:text-white hover:shadow-xl transition-all duration-300 flex items-center justify-center">
+                            Donate Now
+                        </a>
+                    </div>
+                </div>
+
+                <div class="w-full lg:w-1/2 relative min-h-[500px]">
+                    <img src="https://images.unsplash.com/photo-1552674605-5d2178b84916?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Charity Run" class="absolute inset-0 w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-gradient-to-t from-amsun-purple/90 via-amsun-purple/70 to-transparent"></div>
+                    <div class="absolute inset-0 flex flex-col items-center justify-center text-white text-center p-12">
+                        <i class="fas fa-hands-helping text-7xl mb-8 opacity-90"></i>
+                        <h3 class="text-3xl font-bold mb-4">"Strides of Compassion"</h3>
+                        <p class="text-lg opacity-95 max-w-md">Join thousands in our annual charity run. Every step contributes to nurturing tomorrow's healthcare leaders.</p>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4 max-w-7xl">
+            <div class="flex justify-between items-center mb-16">
+                <div>
+                    <span class="text-amsun-red font-bold tracking-widest uppercase text-sm mb-2 block">Insights</span>
+                    <h2 class="text-4xl font-serif font-bold text-amsun-text">Latest from the Blog</h2>
+                </div>
+                <a href="#" class="inline-flex items-center gap-2 text-sm font-bold text-amsun-purple hover:text-amsun-black transition-colors group">
+                    Read All Articles
+                    <span class="w-8 h-8 rounded-full bg-amsun-purple/10 flex items-center justify-center group-hover:bg-amsun-purple group-hover:text-white transition-all">
+                        <i class="fas fa-arrow-right text-xs"></i>
+                    </span>
+                </a>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-4 gap-8">
+                
+                <div class="lg:col-span-2 relative rounded-2xl overflow-hidden h-96 group cursor-pointer shadow-2xl hover:shadow-3xl transition-all duration-500">
+                    <img src="https://images.unsplash.com/photo-1576091160550-2187d6b3670f?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" class="w-full h-full object-cover transition duration-700 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/50 to-transparent flex flex-col justify-end p-10">
+                        <span class="text-xs text-amsun-purple bg-white px-4 py-2 rounded-full w-max mb-4 font-bold uppercase tracking-wide">Featured</span>
+                        <h3 class="text-white text-3xl font-bold mb-4 group-hover:text-amsun-purple transition-colors duration-300">The Future of Telemedicine in Kenya</h3>
+                        <p class="text-gray-300 text-base mb-6 line-clamp-2">An in-depth analysis of how UoN medical students are shaping digital health policy and infrastructure for national adoption.</p>
+                        
+                        <div class="flex items-center gap-6 text-sm text-gray-300 border-t border-gray-600 pt-6 w-full">
+                            <span class="flex items-center gap-2 text-white"><i class="far fa-user-circle"></i> Dr. J. Kamau</span>
+                            <span class="flex items-center gap-2"><i class="far fa-clock"></i> 8 min read</span>
+                            <span class="flex items-center gap-2 ml-auto"><i class="far fa-eye"></i> 2.4k views</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-card hover:shadow-card-hover transition-all duration-500 group overflow-hidden border border-gray-100 flex flex-col hover:-translate-y-2">
+                    <div class="h-48 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" class="w-full h-full object-cover transition duration-700 group-hover:scale-110">
+                        <span class="absolute top-4 right-4 bg-white/90 backdrop-blur text-sm font-bold px-3 py-1.5 rounded text-gray-600">Oct 12</span>
+                    </div>
+                    <div class="p-6 flex flex-col flex-grow">
+                        <h3 class="text-xl font-bold text-amsun-text mb-4 leading-tight group-hover:text-amsun-purple transition-colors">Public Health Policy Symposium 2026</h3>
+                        <p class="text-gray-600 text-sm mb-6 flex-grow">Key takeaways from the recent symposium held at Chandaria Auditorium regarding new health regulations and implementation strategies.</p>
+                        
+                        <div class="flex items-center justify-between text-xs text-gray-500 border-t border-gray-100 pt-4 mt-auto">
+                            <div class="flex items-center gap-3">
+                                <span class="font-semibold text-gray-700">Sarah O.</span>
+                                <span>•</span>
+                                <span>4 min read</span>
+                            </div>
+                            <span class="flex items-center gap-1"><i class="far fa-eye"></i> 1.2k</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-card hover:shadow-card-hover transition-all duration-500 group overflow-hidden border border-gray-100 flex flex-col hover:-translate-y-2">
+                    <div class="h-48 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" class="w-full h-full object-cover transition duration-700 group-hover:scale-110">
+                        <span class="absolute top-4 right-4 bg-white/90 backdrop-blur text-sm font-bold px-3 py-1.5 rounded text-gray-600">Sep 28</span>
+                    </div>
+                    <div class="p-6 flex flex-col flex-grow">
+                        <h3 class="text-xl font-bold text-amsun-text mb-4 leading-tight group-hover:text-amsun-purple transition-colors">Balancing Clinical Rotations & Academics</h3>
+                        <p class="text-gray-600 text-sm mb-6 flex-grow">Practical tips from final year students on effective time management during clinical rotations and examination periods.</p>
+                        
+                        <div class="flex items-center justify-between text-xs text-gray-500 border-t border-gray-100 pt-4 mt-auto">
+                            <div class="flex items-center gap-3">
+                                <span class="font-semibold text-gray-700">Mark D.</span>
+                                <span>•</span>
+                                <span>6 min read</span>
+                            </div>
+                            <span class="flex items-center gap-1"><i class="far fa-eye"></i> 3.1k</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 bg-amsun-gray overflow-hidden">
+        <div class="container mx-auto px-4 mb-10 text-center">
+            <h4 class="text-sm font-bold text-gray-500 uppercase tracking-[0.2em]">Trusted Partners & Sponsors</h4>
+        </div>
+        <div class="relative w-full overflow-hidden">
+            <div class="animate-marquee whitespace-nowrap flex items-center gap-20 px-4 opacity-70 group-hover:opacity-100 transition duration-500">
+                <span class="text-2xl font-bold text-gray-800 font-display hover:text-amsun-red transition-colors cursor-pointer">KMA</span>
+                <span class="text-2xl font-bold text-gray-800 font-display hover:text-amsun-red transition-colors cursor-pointer">UoN Health</span>
+                <span class="text-2xl font-bold text-gray-800 font-display hover:text-amsun-red transition-colors cursor-pointer">KNH</span>
+                <span class="text-2xl font-bold text-gray-800 font-display hover:text-amsun-red transition-colors cursor-pointer">AMREF</span>
+                <span class="text-2xl font-bold text-gray-800 font-display hover:text-amsun-red transition-colors cursor-pointer">Google Health</span>
+                <span class="text-2xl font-bold text-gray-800 font-display hover:text-amsun-red transition-colors cursor-pointer">Equity Foundation</span>
+                <span class="text-2xl font-bold text-gray-800 font-display hover:text-amsun-red transition-colors cursor-pointer">Ministry of Health</span>
+                <span class="text-2xl font-bold text-gray-800 font-display hover:text-amsun-red transition-colors cursor-pointer">KEMRI</span>
+                <span class="text-2xl font-bold text-gray-800 font-display hover:text-amsun-red transition-colors cursor-pointer">WHO</span>
+            </div>
+        </div>
+    </section>
+
+    {% endblock %}

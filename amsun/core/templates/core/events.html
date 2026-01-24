@@ -1,0 +1,263 @@
+{% extends 'core/base.html' %}
+{% load static %}
+
+{% block title %}Events - AMSUN{% endblock %}
+
+{% block content %}
+    <!-- Hero Section -->
+    <section class="relative w-full h-[60vh] min-h-[500px] flex items-center justify-center overflow-hidden pt-24">
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1517457373614-b7152f800bb1?ixlib=rb-1.2.1&auto=format&fit=crop&w=1950&q=80" alt="Events" class="w-full h-full object-cover transition-transform duration-[20s] group-hover:scale-110">
+            <div class="absolute inset-0 bg-gradient-to-r from-amsun-black/95 via-amsun-black/60 to-transparent"></div>
+            <div class="absolute inset-0 bg-gradient-to-t from-amsun-black/50 via-transparent to-transparent"></div>
+        </div>
+        <div class="relative z-10 text-center px-4 animate-fade-in-up max-w-4xl mx-auto">
+            <h1 class="font-display text-5xl md:text-7xl lg:text-8xl text-white font-extrabold tracking-tighter drop-shadow-2xl mb-4">Events</h1>
+            <div class="w-24 h-1.5 bg-amsun-red mx-auto mb-6 shadow-[0_0_15px_rgba(227,36,28,0.6)]"></div>
+            <p class="text-gray-300 text-lg md:text-xl leading-relaxed max-w-2xl mx-auto">
+                Discover upcoming AMSUN events, workshops, conferences, and social gatherings
+            </p>
+        </div>
+    </section>
+
+    <!-- Filters Section -->
+    <section class="py-8 px-4 bg-white border-b border-gray-100">
+        <div class="container mx-auto max-w-7xl">
+            <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-6">
+                <div>
+                    <h2 class="text-2xl font-bold text-amsun-black mb-2">All Events</h2>
+                    <p class="text-gray-600">Browse through upcoming AMSUN events and activities</p>
+                </div>
+                <div class="w-full md:w-auto">
+                    <form method="get" class="flex gap-2">
+                        <select name="category" id="category-filter" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-amsun-red focus:ring-2 focus:ring-amsun-red/20 bg-white font-medium text-gray-700">
+                            <option value="">All Categories</option>
+                            {% for value, label in categories %}
+                                <option value="{{ value }}" {% if request.GET.category == value %}selected{% endif %}>{{ label }}</option>
+                            {% endfor %}
+                        </select>
+                        <button type="submit" class="px-4 py-3 bg-amsun-red text-white rounded-lg hover:bg-amsun-black transition-colors font-medium whitespace-nowrap">
+                            Filter
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Events Grid Section -->
+    <section class="py-20 px-4 bg-white">
+        <div class="container mx-auto max-w-7xl">
+            <!-- Featured Event Post -->
+            {% if featured_event %}
+            <div class="mb-16 rounded-3xl overflow-hidden shadow-2xl hover:shadow-3xl transition-all duration-500 border border-gray-100 group">
+                <div class="grid grid-cols-1 lg:grid-cols-3 h-auto lg:h-96">
+                    <!-- Image -->
+                    <div class="lg:col-span-1 h-64 lg:h-full overflow-hidden relative">
+                        {% if featured_event.image %}
+                            <img src="{{ featured_event.image.url }}" alt="{{ featured_event.title }}" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        {% else %}
+                            <img src="https://images.unsplash.com/photo-1533900298318-6b8da08a523e?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Featured Event" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        {% endif %}
+                        <div class="absolute top-4 left-4">
+                            <span class="bg-amsun-red text-white px-4 py-2 rounded-full text-sm font-bold">Featured</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Content -->
+                    <div class="lg:col-span-2 p-8 lg:p-10 flex flex-col justify-between bg-white">
+                        <div>
+                            <div class="flex items-center gap-3 mb-4">
+                                <span class="text-xs font-bold text-amsun-red uppercase tracking-widest">
+                                    {% for value, label in categories %}
+                                        {% if value == featured_event.category %}{{ label }}{% endif %}
+                                    {% endfor %}
+                                </span>
+                                <span class="text-xs text-gray-500"><i class="fas fa-calendar-alt mr-1"></i>{{ featured_event.date|date:"F j, Y" }}</span>
+                            </div>
+                            <h3 class="text-3xl font-display font-bold text-amsun-black mb-4 group-hover:text-amsun-red transition-colors">
+                                {{ featured_event.title }}
+                            </h3>
+                            <p class="text-gray-600 leading-relaxed line-clamp-3 mb-4">
+                                {{ featured_event.description|truncatewords:50 }}
+                            </p>
+                            <div class="flex flex-col gap-3 text-sm">
+                                <div class="flex items-center gap-2">
+                                    <i class="fas fa-map-marker-alt text-amsun-red w-5"></i>
+                                    <span class="font-semibold text-gray-700">{{ featured_event.location }}</span>
+                                </div>
+                                <div class="flex items-center gap-2">
+                                    <i class="fas fa-clock text-amsun-red w-5"></i>
+                                    <span class="font-semibold text-gray-700">{{ featured_event.time|time:"H:i" }}</span>
+                                </div>
+                                {% if featured_event.host %}
+                                <div class="flex items-center gap-2">
+                                    <i class="fas fa-user text-amsun-red w-5"></i>
+                                    <span class="font-semibold text-gray-700">Host: {{ featured_event.host }}</span>
+                                </div>
+                                {% endif %}
+                            </div>
+                        </div>
+                        <a href="#" class="inline-flex items-center gap-2 text-amsun-red font-bold hover:text-amsun-black transition-colors mt-6 group/arrow">
+                            Learn More
+                            <span class="w-8 h-8 rounded-full bg-amsun-red/10 flex items-center justify-center group-hover/arrow:bg-amsun-red group-hover/arrow:text-white transition-all">
+                                <i class="fas fa-arrow-right text-sm"></i>
+                            </span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            {% endif %}
+
+            <!-- Events Cards Grid -->
+            {% if events %}
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                {% for event in events %}
+                <div class="bg-white rounded-2xl shadow-card hover:shadow-card-hover transition-all duration-500 group overflow-hidden border border-gray-100 hover:-translate-y-2 flex flex-col h-full">
+                    <div class="relative h-48 overflow-hidden">
+                        {% if event.image %}
+                            <img src="{{ event.image.url }}" alt="{{ event.title }}" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        {% else %}
+                            <img src="https://images.unsplash.com/photo-1533900298318-6b8da08a523e?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80" alt="Event" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        {% endif %}
+                        <div class="absolute top-4 left-4 bg-white/90 backdrop-blur-sm px-3 py-1 rounded-full">
+                            <span class="text-xs font-bold text-amsun-black">
+                                {% for value, label in categories %}
+                                    {% if value == event.category %}{{ label }}{% endif %}
+                                {% endfor %}
+                            </span>
+                        </div>
+                        <div class="absolute top-4 right-4 bg-amsun-red text-white px-3 py-1 rounded-full">
+                            <span class="text-xs font-bold">{{ event.date|date:"M d" }}</span>
+                        </div>
+                    </div>
+                    <div class="p-6 flex flex-col flex-grow">
+                        <h3 class="text-xl font-bold text-amsun-black mb-3 line-clamp-2 group-hover:text-amsun-red transition-colors">
+                            {{ event.title }}
+                        </h3>
+                        <p class="text-gray-600 text-sm leading-relaxed line-clamp-2 mb-4 flex-grow">
+                            {{ event.description|truncatewords:20 }}
+                        </p>
+                        <div class="space-y-2 text-xs text-gray-600 mb-4">
+                            <div class="flex items-center gap-2">
+                                <i class="fas fa-map-marker-alt text-amsun-red w-4"></i>
+                                <span class="truncate">{{ event.location }}</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <i class="fas fa-clock text-amsun-red w-4"></i>
+                                <span>{{ event.time|time:"H:i" }}</span>
+                            </div>
+                        </div>
+                        <button class="w-full px-4 py-2 bg-amsun-red text-white rounded-lg hover:bg-amsun-black transition-colors font-medium text-sm">
+                            View Details
+                        </button>
+                    </div>
+                </div>
+                {% endfor %}
+            </div>
+            {% else %}
+            <div class="text-center py-16">
+                <p class="text-2xl font-bold text-gray-500 mb-4">No events found</p>
+                <a href="{% url 'events-list' %}" class="inline-flex items-center gap-2 text-amsun-red font-bold hover:text-amsun-black transition-colors">
+                    <i class="fas fa-redo"></i> Try again
+                </a>
+            </div>
+            {% endif %}
+
+            <!-- Pagination -->
+            {% if is_paginated %}
+            <nav class="flex justify-center items-center gap-2 mt-16">
+                <ul class="flex gap-1">
+                    {% if page_obj.has_previous %}
+                        <li>
+                            <a href="?page=1{% if request.GET.category %}&category={{ request.GET.category }}{% endif %}" class="px-4 py-2 rounded-lg border border-gray-300 hover:bg-amsun-red hover:text-white hover:border-amsun-red transition-colors">
+                                <i class="fas fa-chevron-left"></i>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="?page={{ page_obj.previous_page_number }}{% if request.GET.category %}&category={{ request.GET.category }}{% endif %}" class="px-4 py-2 rounded-lg border border-gray-300 hover:bg-amsun-red hover:text-white hover:border-amsun-red transition-colors">
+                                Previous
+                            </a>
+                        </li>
+                    {% endif %}
+
+                    {% for num in page_obj.paginator.page_range %}
+                        {% if page_obj.number == num %}
+                            <li>
+                                <span class="px-4 py-2 rounded-lg bg-amsun-red text-white font-bold">{{ num }}</span>
+                            </li>
+                        {% elif num > page_obj.number|add:'-3' and num < page_obj.number|add:'3' %}
+                            <li>
+                                <a href="?page={{ num }}{% if request.GET.category %}&category={{ request.GET.category }}{% endif %}" class="px-4 py-2 rounded-lg border border-gray-300 hover:bg-amsun-red hover:text-white hover:border-amsun-red transition-colors">
+                                    {{ num }}
+                                </a>
+                            </li>
+                        {% endif %}
+                    {% endfor %}
+
+                    {% if page_obj.has_next %}
+                        <li>
+                            <a href="?page={{ page_obj.next_page_number }}{% if request.GET.category %}&category={{ request.GET.category }}{% endif %}" class="px-4 py-2 rounded-lg border border-gray-300 hover:bg-amsun-red hover:text-white hover:border-amsun-red transition-colors">
+                                Next
+                            </a>
+                        </li>
+                        <li>
+                            <a href="?page={{ page_obj.paginator.num_pages }}{% if request.GET.category %}&category={{ request.GET.category }}{% endif %}" class="px-4 py-2 rounded-lg border border-gray-300 hover:bg-amsun-red hover:text-white hover:border-amsun-red transition-colors">
+                                <i class="fas fa-chevron-right"></i>
+                            </a>
+                        </li>
+                    {% endif %}
+                </ul>
+            </nav>
+            {% endif %}
+        </div>
+    </section>
+
+    <!-- Upcoming Events Sidebar -->
+    {% if upcoming_events %}
+    <section class="py-20 px-4 bg-gray-50 border-t border-gray-100">
+        <div class="container mx-auto max-w-7xl">
+            <div class="max-w-2xl">
+                <h2 class="text-3xl font-display font-bold text-amsun-black mb-2">Upcoming Events</h2>
+                <p class="text-gray-600 mb-8">Mark your calendar for these upcoming AMSUN events</p>
+                
+                <div class="space-y-4">
+                    {% for event in upcoming_events %}
+                    <div class="bg-white rounded-xl p-6 border border-gray-100 hover:border-amsun-red hover:shadow-lg transition-all duration-300 group cursor-pointer">
+                        <div class="flex gap-4">
+                            <div class="flex-shrink-0">
+                                <div class="w-16 h-16 bg-amsun-red rounded-lg flex items-center justify-center text-white text-center">
+                                    <div>
+                                        <div class="text-lg font-bold">{{ event.date|date:"d" }}</div>
+                                        <div class="text-xs uppercase">{{ event.date|date:"M" }}</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex-grow">
+                                <h4 class="text-lg font-bold text-amsun-black group-hover:text-amsun-red transition-colors line-clamp-1">
+                                    {{ event.title }}
+                                </h4>
+                                <div class="flex items-center gap-4 mt-2 text-sm text-gray-600">
+                                    <span class="flex items-center gap-1">
+                                        <i class="fas fa-clock text-amsun-red"></i>
+                                        {{ event.time|time:"H:i" }}
+                                    </span>
+                                    <span class="flex items-center gap-1">
+                                        <i class="fas fa-map-marker-alt text-amsun-red"></i>
+                                        {{ event.location|truncatewords:3 }}
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="flex-shrink-0 opacity-0 group-hover:opacity-100 transition-opacity">
+                                <i class="fas fa-arrow-right text-amsun-red text-lg"></i>
+                            </div>
+                        </div>
+                    </div>
+                    {% endfor %}
+                </div>
+            </div>
+        </div>
+    </section>
+    {% endif %}
+
+{% endblock %}

@@ -1,0 +1,615 @@
+{% extends 'core/base.html' %}
+{% load static %}
+
+{% block title %}News - AMSUN{% endblock %}
+
+{% block content %}
+
+<!-- Hero Section -->
+<section class="relative w-full pt-32 pb-16 md:pt-40 md:pb-20 overflow-hidden bg-gradient-to-b from-amsun-black via-amsun-black to-white">
+    <div class="absolute inset-0 z-0">
+        <div class="absolute top-0 right-0 w-96 h-96 bg-amsun-red/10 rounded-full blur-3xl"></div>
+        <div class="absolute bottom-0 left-0 w-96 h-96 bg-amsun-gold/10 rounded-full blur-3xl"></div>
+    </div>
+    
+    <div class="container mx-auto px-4 relative z-10">
+        <div class="text-center max-w-3xl mx-auto">
+            <span class="text-amsun-gold font-bold text-sm uppercase tracking-widest mb-4 block">Stay Informed</span>
+            <h1 class="text-5xl md:text-7xl font-display font-black text-white mb-6 leading-tight">
+                AMSUN News & Updates
+            </h1>
+            <p class="text-gray-300 text-lg md:text-xl mb-8 leading-relaxed">
+                Discover the latest achievements, breakthroughs, and stories shaping the future of medical education at the University of Nairobi.
+            </p>
+            
+            <!-- Search Bar -->
+            <div class="flex flex-col sm:flex-row gap-3 max-w-2xl mx-auto">
+                <input type="text" id="search-input" placeholder="Search news articles..." 
+                       class="flex-grow px-6 py-3 rounded-lg focus:outline-none focus:ring-2 focus:ring-amsun-red focus:ring-offset-2 focus:ring-offset-black bg-white text-gray-900 placeholder-gray-500 font-medium">
+                <button class="bg-amsun-red text-white px-8 py-3 rounded-lg font-bold hover:bg-amsun-darkRed transition-all duration-300 transform hover:-translate-y-0.5 shadow-lg">
+                    <i class="fas fa-search mr-2"></i>Search
+                </button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Category Filter Section -->
+<section class="bg-white py-8 md:py-10 sticky top-20 md:top-32 z-40 shadow-md">
+    <div class="container mx-auto px-4">
+        <div class="flex items-center gap-4 overflow-x-auto pb-2 scrollbar-hide">
+            <span class="text-sm font-bold text-gray-600 whitespace-nowrap hidden sm:block">Filter by:</span>
+            <button class="category-filter whitespace-nowrap px-6 py-2.5 rounded-full font-bold text-sm transition-all duration-300 border-2 border-amsun-red text-amsun-red hover:bg-amsun-red hover:text-white active" data-category="all">
+                All News
+            </button>
+            <button class="category-filter whitespace-nowrap px-6 py-2.5 rounded-full font-bold text-sm transition-all duration-300 border-2 border-gray-300 text-gray-700 hover:border-amsun-red hover:text-amsun-red" data-category="announcement">
+                Announcements
+            </button>
+            <button class="category-filter whitespace-nowrap px-6 py-2.5 rounded-full font-bold text-sm transition-all duration-300 border-2 border-gray-300 text-gray-700 hover:border-amsun-red hover:text-amsun-red" data-category="achievement">
+                Achievements
+            </button>
+            <button class="category-filter whitespace-nowrap px-6 py-2.5 rounded-full font-bold text-sm transition-all duration-300 border-2 border-gray-300 text-gray-700 hover:border-amsun-red hover:text-amsun-red" data-category="research">
+                Research
+            </button>
+            <button class="category-filter whitespace-nowrap px-6 py-2.5 rounded-full font-bold text-sm transition-all duration-300 border-2 border-gray-300 text-gray-700 hover:border-amsun-red hover:text-amsun-red" data-category="partnership">
+                Partnerships
+            </button>
+            <button class="category-filter whitespace-nowrap px-6 py-2.5 rounded-full font-bold text-sm transition-all duration-300 border-2 border-gray-300 text-gray-700 hover:border-amsun-red hover:text-amsun-red" data-category="innovation">
+                Innovation
+            </button>
+        </div>
+    </div>
+</section>
+
+<!-- Featured Story Section -->
+<section class="py-12 md:py-16 bg-white px-4">
+    <div class="container mx-auto max-w-7xl">
+        <div class="mb-8">
+            <h2 class="text-3xl md:text-4xl font-display font-bold text-amsun-black mb-2">Featured Story</h2>
+            <div class="w-20 h-1 bg-amsun-red rounded-full"></div>
+        </div>
+
+        <div class="group relative rounded-3xl overflow-hidden shadow-2xl hover:shadow-3xl transition-all duration-500 bg-white border border-gray-100 grid md:grid-cols-2 h-auto md:h-96">
+            <!-- Image -->
+            <div class="relative h-80 md:h-full overflow-hidden">
+                <img id="featured-image" src="https://images.unsplash.com/photo-1576091160550-2187d6b3670f?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" 
+                     alt="Featured news" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                <div class="absolute inset-0 bg-gradient-to-r from-black/60 to-transparent opacity-0 md:opacity-100"></div>
+                
+                <!-- Category Badge -->
+                <div class="absolute top-4 left-4 z-10">
+                    <span id="featured-category" class="inline-block bg-amsun-red text-white px-4 py-2 rounded-full font-bold text-sm shadow-lg">Announcement</span>
+                </div>
+            </div>
+
+            <!-- Content -->
+            <div class="p-6 md:p-10 flex flex-col justify-between">
+                <div>
+                    <div class="mb-4">
+                        <span class="text-amsun-red font-bold text-xs uppercase tracking-wider">Featured</span>
+                    </div>
+                    <h3 id="featured-title" class="text-2xl md:text-3xl font-display font-bold text-amsun-black mb-4 leading-tight group-hover:text-amsun-red transition-colors">
+                        Breaking News Headline Here
+                    </h3>
+                    <p id="featured-excerpt" class="text-gray-600 text-base leading-relaxed mb-6">
+                        This is the featured article excerpt that provides a brief overview of the main news story.
+                    </p>
+                </div>
+                
+                <div class="flex items-center justify-between border-t border-gray-200 pt-4">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-full bg-amsun-red/20 flex items-center justify-center">
+                            <i class="fas fa-user text-amsun-red"></i>
+                        </div>
+                        <div>
+                            <p id="featured-author" class="font-bold text-sm text-amsun-black">Author Name</p>
+                            <p id="featured-date" class="text-xs text-gray-500">Date</p>
+                        </div>
+                    </div>
+                    <a href="#" class="text-amsun-red font-bold hover:text-amsun-black transition-colors flex items-center gap-2">
+                        Read More <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Trending News Section -->
+<section class="py-12 md:py-16 bg-gray-50 px-4">
+    <div class="container mx-auto max-w-7xl">
+        <div class="grid lg:grid-cols-3 gap-8">
+            <!-- Main News Grid -->
+            <div class="lg:col-span-2">
+                <div class="mb-8">
+                    <h2 class="text-3xl md:text-4xl font-display font-bold text-amsun-black mb-2">Latest News</h2>
+                    <div class="w-20 h-1 bg-amsun-gold rounded-full"></div>
+                </div>
+
+                <div id="news-grid" class="space-y-6">
+                    <!-- News cards will be populated here by JavaScript -->
+                    <div class="news-card group relative rounded-2xl overflow-hidden bg-white shadow-card hover:shadow-card-hover transition-all duration-500 border border-gray-100 hover:-translate-y-1 cursor-pointer">
+                        <div class="md:flex h-full">
+                            <div class="relative md:w-2/5 h-60 md:h-auto overflow-hidden">
+                                <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80" 
+                                     alt="news" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                                <div class="absolute inset-0 bg-gradient-to-t from-black/50 md:from-transparent to-transparent"></div>
+                                <span class="absolute top-3 left-3 bg-amsun-red text-white px-3 py-1 rounded-full text-xs font-bold">Announcement</span>
+                            </div>
+                            <div class="p-6 md:p-8 md:w-3/5 flex flex-col justify-between">
+                                <div>
+                                    <p class="text-xs text-gray-500 uppercase tracking-wider font-bold mb-2">Featured Story</p>
+                                    <h4 class="text-lg md:text-xl font-bold text-amsun-black mb-3 leading-snug group-hover:text-amsun-red transition-colors">
+                                        Latest Medical Education Initiative Launched
+                                    </h4>
+                                    <p class="text-gray-600 text-sm md:text-base leading-relaxed mb-4 line-clamp-2">
+                                        AMSUN announces a groundbreaking initiative designed to enhance medical education standards across all levels.
+                                    </p>
+                                </div>
+                                <div class="flex items-center justify-between border-t border-gray-100 pt-4">
+                                    <div class="flex items-center gap-2 text-xs text-gray-500">
+                                        <i class="fas fa-calendar"></i>
+                                        <span id="card-date">Jan 16, 2026</span>
+                                    </div>
+                                    <a href="#" class="text-amsun-red font-bold hover:text-amsun-black transition-colors inline-flex items-center gap-1 text-sm">
+                                        Read <i class="fas fa-arrow-right"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Load More Button -->
+                <div class="text-center mt-12">
+                    <button id="load-more-btn" class="bg-amsun-red text-white px-10 py-4 rounded-full font-bold text-base hover:bg-amsun-black transition-all duration-300 shadow-lg hover:shadow-xl transform hover:-translate-y-1">
+                        Load More Articles <i class="fas fa-chevron-down ml-2"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Sidebar: Trending & Quick Stats -->
+            <div class="lg:col-span-1 space-y-8">
+                <!-- Trending News -->
+                <div class="bg-white rounded-2xl p-6 md:p-8 shadow-card border border-gray-100">
+                    <h3 class="text-xl font-display font-bold text-amsun-black mb-6 flex items-center gap-3">
+                        <i class="fas fa-fire text-amsun-red"></i> Trending
+                    </h3>
+                    <div class="space-y-5">
+                        <a href="#" class="group block hover:translate-x-1 transition-transform duration-300">
+                            <div class="flex gap-3">
+                                <span class="flex-shrink-0 w-8 h-8 rounded-full bg-amsun-red/20 flex items-center justify-center text-amsun-red font-bold text-sm">1</span>
+                                <div class="min-w-0">
+                                    <p class="font-bold text-sm text-amsun-black group-hover:text-amsun-red transition-colors line-clamp-2">
+                                        AMSUN Leadership Elected for 2026
+                                    </p>
+                                    <p class="text-xs text-gray-500 mt-1">2 days ago</p>
+                                </div>
+                            </div>
+                        </a>
+                        <a href="#" class="group block hover:translate-x-1 transition-transform duration-300">
+                            <div class="flex gap-3">
+                                <span class="flex-shrink-0 w-8 h-8 rounded-full bg-amsun-red/20 flex items-center justify-center text-amsun-red font-bold text-sm">2</span>
+                                <div class="min-w-0">
+                                    <p class="font-bold text-sm text-amsun-black group-hover:text-amsun-red transition-colors line-clamp-2">
+                                        New Scientific Conference Announced
+                                    </p>
+                                    <p class="text-xs text-gray-500 mt-1">5 days ago</p>
+                                </div>
+                            </div>
+                        </a>
+                        <a href="#" class="group block hover:translate-x-1 transition-transform duration-300">
+                            <div class="flex gap-3">
+                                <span class="flex-shrink-0 w-8 h-8 rounded-full bg-amsun-red/20 flex items-center justify-center text-amsun-red font-bold text-sm">3</span>
+                                <div class="min-w-0">
+                                    <p class="font-bold text-sm text-amsun-black group-hover:text-amsun-red transition-colors line-clamp-2">
+                                        Research Partnership with WHO
+                                    </p>
+                                    <p class="text-xs text-gray-500 mt-1">1 week ago</p>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Quick Stats -->
+                <div class="bg-gradient-to-br from-amsun-red to-amsun-darkRed rounded-2xl p-6 md:p-8 text-white shadow-lg">
+                    <h3 class="text-xl font-display font-bold mb-6">Quick Stats</h3>
+                    <div class="space-y-5">
+                        <div>
+                            <p class="text-sm opacity-90 mb-2">Total Articles</p>
+                            <p class="text-4xl font-black">156</p>
+                        </div>
+                        <div class="border-t border-white/20 pt-5">
+                            <p class="text-sm opacity-90 mb-2">Published This Month</p>
+                            <p class="text-3xl font-black">12</p>
+                        </div>
+                        <div class="border-t border-white/20 pt-5">
+                            <p class="text-sm opacity-90 mb-2">Categories</p>
+                            <p class="text-3xl font-black">8</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Subscribe CTA -->
+                <div class="bg-white rounded-2xl p-6 md:p-8 shadow-card border-l-4 border-amsun-gold">
+                    <h3 class="font-display font-bold text-amsun-black mb-3">Never Miss an Update</h3>
+                    <p class="text-sm text-gray-600 mb-4">Subscribe to our newsletter for the latest AMSUN news.</p>
+                    <form class="space-y-3">
+                        <input type="email" placeholder="Your email address" 
+                               class="w-full px-4 py-2 rounded-lg border border-gray-200 focus:outline-none focus:border-amsun-red focus:ring-2 focus:ring-amsun-red/20 text-sm">
+                        <button type="submit" class="w-full bg-amsun-red text-white px-4 py-2 rounded-lg font-bold text-sm hover:bg-amsun-black transition-all duration-300">
+                            Subscribe
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Timeline Section -->
+<section class="py-16 md:py-24 bg-white px-4">
+    <div class="container mx-auto max-w-4xl">
+        <div class="text-center mb-16">
+            <h2 class="text-4xl md:text-5xl font-display font-bold text-amsun-black mb-4">Recent Timeline</h2>
+            <div class="w-24 h-1.5 bg-amsun-red mx-auto rounded-full"></div>
+            <p class="text-gray-600 text-lg mt-6">A chronological view of AMSUN's journey and milestones</p>
+        </div>
+
+        <div class="relative">
+            <!-- Vertical Line -->
+            <div class="absolute left-8 md:left-1/2 top-0 bottom-0 w-1 bg-gradient-to-b from-amsun-red via-amsun-gold to-amsun-red md:-translate-x-1/2"></div>
+
+            <div class="space-y-12">
+                <!-- Timeline Item 1 -->
+                <div class="relative md:grid md:grid-cols-2 md:gap-12 ml-20 md:ml-0">
+                    <div class="absolute left-0 top-0 w-16 h-16 bg-white rounded-full border-4 border-amsun-red flex items-center justify-center md:left-1/2 md:-translate-x-1/2 shadow-lg">
+                        <i class="fas fa-star text-amsun-red text-lg"></i>
+                    </div>
+                    <div class="hidden md:block"></div>
+                    <div class="bg-gray-50 p-6 rounded-2xl border border-gray-100 hover:border-amsun-red hover:shadow-lg transition-all duration-300 group">
+                        <div class="text-sm font-bold text-amsun-red uppercase tracking-wider mb-2">January 2026</div>
+                        <h4 class="text-xl font-bold text-amsun-black mb-2 group-hover:text-amsun-red transition-colors">AMSUN Leadership Sworn In</h4>
+                        <p class="text-gray-600 text-sm leading-relaxed">New executive committee takes office for the 2026 academic year with ambitious plans for student development.</p>
+                    </div>
+                </div>
+
+                <!-- Timeline Item 2 -->
+                <div class="relative md:grid md:grid-cols-2 md:gap-12 ml-20 md:ml-0">
+                    <div class="absolute left-0 top-0 w-16 h-16 bg-white rounded-full border-4 border-amsun-gold flex items-center justify-center md:left-1/2 md:-translate-x-1/2 shadow-lg">
+                        <i class="fas fa-award text-amsun-gold text-lg"></i>
+                    </div>
+                    <div class="bg-gray-50 p-6 rounded-2xl border border-gray-100 hover:border-amsun-gold hover:shadow-lg transition-all duration-300 group order-2">
+                        <div class="text-sm font-bold text-amsun-gold uppercase tracking-wider mb-2">December 2025</div>
+                        <h4 class="text-xl font-bold text-amsun-black mb-2 group-hover:text-amsun-gold transition-colors">Research Excellence Award</h4>
+                        <p class="text-gray-600 text-sm leading-relaxed">AMSUN members receive recognition for outstanding contributions to medical research and innovation.</p>
+                    </div>
+                    <div class="hidden md:block"></div>
+                </div>
+
+                <!-- Timeline Item 3 -->
+                <div class="relative md:grid md:grid-cols-2 md:gap-12 ml-20 md:ml-0">
+                    <div class="absolute left-0 top-0 w-16 h-16 bg-white rounded-full border-4 border-amsun-red flex items-center justify-center md:left-1/2 md:-translate-x-1/2 shadow-lg">
+                        <i class="fas fa-handshake text-amsun-red text-lg"></i>
+                    </div>
+                    <div class="hidden md:block"></div>
+                    <div class="bg-gray-50 p-6 rounded-2xl border border-gray-100 hover:border-amsun-red hover:shadow-lg transition-all duration-300 group">
+                        <div class="text-sm font-bold text-amsun-red uppercase tracking-wider mb-2">November 2025</div>
+                        <h4 class="text-xl font-bold text-amsun-black mb-2 group-hover:text-amsun-red transition-colors">Partnership with Global Health Initiative</h4>
+                        <p class="text-gray-600 text-sm leading-relaxed">AMSUN signs MOU with international health organization to collaborate on student exchange programs.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Interactive Gallery Section -->
+<section class="py-16 md:py-24 bg-gray-50 px-4">
+    <div class="container mx-auto max-w-7xl">
+        <div class="text-center mb-16">
+            <h2 class="text-4xl md:text-5xl font-display font-bold text-amsun-black mb-4">Photo Gallery</h2>
+            <div class="w-24 h-1.5 bg-amsun-red mx-auto rounded-full"></div>
+        </div>
+
+        <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 md:gap-6">
+            <!-- Gallery Items -->
+            <div class="group relative h-40 md:h-52 rounded-xl overflow-hidden cursor-pointer shadow-lg hover:shadow-2xl transition-all duration-300 hover:scale-105">
+                <img src="https://images.unsplash.com/photo-1576091160550-2187d6b3670f?ixlib=rb-1.2.1&auto=format&fit=crop&w=400&q=80" 
+                     alt="gallery" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4">
+                    <p class="text-white font-bold text-sm">Event Coverage</p>
+                </div>
+            </div>
+
+            <div class="group relative h-40 md:h-52 rounded-xl overflow-hidden cursor-pointer shadow-lg hover:shadow-2xl transition-all duration-300 hover:scale-105">
+                <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?ixlib=rb-1.2.1&auto=format&fit=crop&w=400&q=80" 
+                     alt="gallery" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4">
+                    <p class="text-white font-bold text-sm">Medical Students</p>
+                </div>
+            </div>
+
+            <div class="group relative h-40 md:h-52 rounded-xl overflow-hidden cursor-pointer shadow-lg hover:shadow-2xl transition-all duration-300 hover:scale-105">
+                <img src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?ixlib=rb-1.2.1&auto=format&fit=crop&w=400&q=80" 
+                     alt="gallery" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4">
+                    <p class="text-white font-bold text-sm">Campus Life</p>
+                </div>
+            </div>
+
+            <div class="group relative h-40 md:h-52 rounded-xl overflow-hidden cursor-pointer shadow-lg hover:shadow-2xl transition-all duration-300 hover:scale-105">
+                <img src="https://images.unsplash.com/photo-1576091160550-112ba8d25d1d?ixlib=rb-1.2.1&auto=format&fit=crop&w=400&q=80" 
+                     alt="gallery" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4">
+                    <p class="text-white font-bold text-sm">Conferences</p>
+                </div>
+            </div>
+
+            <div class="group relative h-40 md:h-52 rounded-xl overflow-hidden cursor-pointer shadow-lg hover:shadow-2xl transition-all duration-300 hover:scale-105">
+                <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?ixlib=rb-1.2.1&auto=format&fit=crop&w=400&q=80" 
+                     alt="gallery" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4">
+                    <p class="text-white font-bold text-sm">Research Projects</p>
+                </div>
+            </div>
+
+            <div class="group relative h-40 md:h-52 rounded-xl overflow-hidden cursor-pointer shadow-lg hover:shadow-2xl transition-all duration-300 hover:scale-105">
+                <img src="https://images.unsplash.com/photo-1576091160550-2187d6b3670f?ixlib=rb-1.2.1&auto=format&fit=crop&w=400&q=80" 
+                     alt="gallery" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4">
+                    <p class="text-white font-bold text-sm">Student Activities</p>
+                </div>
+            </div>
+
+            <div class="group relative h-40 md:h-52 rounded-xl overflow-hidden cursor-pointer shadow-lg hover:shadow-2xl transition-all duration-300 hover:scale-105">
+                <img src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?ixlib=rb-1.2.1&auto=format&fit=crop&w=400&q=80" 
+                     alt="gallery" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4">
+                    <p class="text-white font-bold text-sm">Ceremonies</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="text-center mt-12">
+            <a href="#" class="inline-flex items-center gap-3 bg-amsun-red text-white font-bold py-4 px-10 rounded-full hover:bg-amsun-black transition-all duration-300 shadow-lg hover:shadow-xl transform hover:-translate-y-1">
+                View Full Gallery
+                <i class="fas fa-arrow-right"></i>
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- Newsletter CTA Section -->
+<section class="py-16 md:py-24 bg-gradient-to-r from-amsun-black via-amsun-darkRed to-amsun-black relative overflow-hidden px-4">
+    <div class="absolute inset-0 opacity-10">
+        <div class="absolute top-0 right-0 w-96 h-96 bg-amsun-gold rounded-full blur-3xl"></div>
+        <div class="absolute bottom-0 left-0 w-96 h-96 bg-amsun-red rounded-full blur-3xl"></div>
+    </div>
+
+    <div class="container mx-auto max-w-2xl relative z-10">
+        <div class="text-center">
+            <h2 class="text-4xl md:text-5xl font-display font-bold text-white mb-6">Stay Updated</h2>
+            <p class="text-gray-300 text-lg mb-10">Get the latest AMSUN news, updates, and exclusive stories delivered to your inbox.</p>
+            
+            <form class="flex flex-col sm:flex-row gap-3 max-w-xl mx-auto">
+                <input type="email" placeholder="Enter your email address" required
+                       class="flex-grow px-6 py-4 rounded-lg focus:outline-none focus:ring-2 focus:ring-amsun-gold bg-white text-gray-900 placeholder-gray-500 font-medium">
+                <button type="submit" class="bg-amsun-gold text-amsun-black px-8 py-4 rounded-lg font-bold hover:bg-white transition-all duration-300 transform hover:-translate-y-0.5 shadow-lg whitespace-nowrap">
+                    Subscribe Now
+                </button>
+            </form>
+            
+            <p class="text-gray-400 text-xs mt-4">We respect your privacy. Unsubscribe at any time.</p>
+        </div>
+    </div>
+</section>
+
+<script>
+    // Sample news data
+    const newsData = [
+        {
+            id: 1,
+            title: "AMSUN Launches New Medical Excellence Program",
+            excerpt: "A comprehensive initiative designed to enhance medical education and student development across all levels of study.",
+            category: "announcement",
+            image: "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80",
+            author: "John Kamau",
+            date: "Jan 16, 2026"
+        },
+        {
+            id: 2,
+            title: "Research Team Wins International Award",
+            excerpt: "AMSUN researchers recognized for groundbreaking work in infectious disease prevention and control.",
+            category: "achievement",
+            image: "https://images.unsplash.com/photo-1576091160550-2187d6b3670f?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80",
+            author: "Dr. Sarah Mwangi",
+            date: "Jan 14, 2026"
+        },
+        {
+            id: 3,
+            title: "New Partnership with WHO",
+            excerpt: "AMSUN enters strategic partnership with World Health Organization for collaborative research and student development.",
+            category: "partnership",
+            image: "https://images.unsplash.com/photo-1541339907198-e08756dedf3f?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80",
+            author: "Prof. James Ochieng",
+            date: "Jan 12, 2026"
+        },
+        {
+            id: 4,
+            title: "Innovation Hub Opens at Chiromo Campus",
+            excerpt: "State-of-the-art facilities now available for medical technology and digital health innovation projects.",
+            category: "innovation",
+            image: "https://images.unsplash.com/photo-1576091160550-2187d6b3670f?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80",
+            author: "Alex Kipchoge",
+            date: "Jan 10, 2026"
+        },
+        {
+            id: 5,
+            title: "Academic Excellence Scholarships Announced",
+            excerpt: "AMSUN announces full scholarship opportunities for high-performing medical students in academic year 2026-2027.",
+            category: "academic",
+            image: "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80",
+            author: "Ms. Grace Kipchoge",
+            date: "Jan 8, 2026"
+        },
+        {
+            id: 6,
+            title: "Sports Day Breaks Attendance Records",
+            excerpt: "Annual AMSUN sports festival draws record participation with over 2000 attendees from both campuses.",
+            category: "announcement",
+            image: "https://images.unsplash.com/photo-1541339907198-e08756dedf3f?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80",
+            author: "Michael Kipchoge",
+            date: "Jan 6, 2026"
+        }
+    ];
+
+    // Display featured news
+    function displayFeaturedNews() {
+        const featured = newsData[0];
+        document.getElementById('featured-title').textContent = featured.title;
+        document.getElementById('featured-excerpt').textContent = featured.excerpt;
+        document.getElementById('featured-category').textContent = featured.category.charAt(0).toUpperCase() + featured.category.slice(1);
+        document.getElementById('featured-author').textContent = featured.author;
+        document.getElementById('featured-date').textContent = featured.date;
+        document.getElementById('featured-image').src = featured.image;
+    }
+
+    // Render news cards
+    function renderNews(filter = 'all') {
+        const container = document.getElementById('news-grid');
+        container.innerHTML = '';
+
+        const filtered = filter === 'all' ? newsData : newsData.filter(item => item.category === filter);
+
+        filtered.forEach(news => {
+            const card = document.createElement('div');
+            card.className = 'news-card group relative rounded-2xl overflow-hidden bg-white shadow-card hover:shadow-card-hover transition-all duration-500 border border-gray-100 hover:-translate-y-1 cursor-pointer';
+            card.innerHTML = `
+                <div class="md:flex h-full">
+                    <div class="relative md:w-2/5 h-60 md:h-auto overflow-hidden">
+                        <img src="${news.image}" alt="${news.title}" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/50 md:from-transparent to-transparent"></div>
+                        <span class="absolute top-3 left-3 bg-amsun-red text-white px-3 py-1 rounded-full text-xs font-bold">${news.category.charAt(0).toUpperCase() + news.category.slice(1)}</span>
+                    </div>
+                    <div class="p-6 md:p-8 md:w-3/5 flex flex-col justify-between">
+                        <div>
+                            <p class="text-xs text-gray-500 uppercase tracking-wider font-bold mb-2">${news.category}</p>
+                            <h4 class="text-lg md:text-xl font-bold text-amsun-black mb-3 leading-snug group-hover:text-amsun-red transition-colors">
+                                ${news.title}
+                            </h4>
+                            <p class="text-gray-600 text-sm md:text-base leading-relaxed mb-4 line-clamp-2">
+                                ${news.excerpt}
+                            </p>
+                        </div>
+                        <div class="flex items-center justify-between border-t border-gray-100 pt-4">
+                            <div class="flex items-center gap-2 text-xs text-gray-500">
+                                <i class="fas fa-calendar"></i>
+                                <span>${news.date}</span>
+                            </div>
+                            <a href="#" class="text-amsun-red font-bold hover:text-amsun-black transition-colors inline-flex items-center gap-1 text-sm">
+                                Read <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            `;
+            container.appendChild(card);
+        });
+    }
+
+    // Initialize
+    displayFeaturedNews();
+    renderNews();
+
+    // Category Filter
+    document.querySelectorAll('.category-filter').forEach(btn => {
+        btn.addEventListener('click', function() {
+            document.querySelectorAll('.category-filter').forEach(b => {
+                b.classList.remove('active', 'bg-amsun-red', 'text-white', 'border-amsun-red');
+                b.classList.add('border-gray-300', 'text-gray-700');
+            });
+            this.classList.add('active', 'bg-amsun-red', 'text-white', 'border-amsun-red');
+            this.classList.remove('border-gray-300', 'text-gray-700');
+            
+            const category = this.getAttribute('data-category');
+            renderNews(category);
+        });
+    });
+
+    // Search Functionality
+    document.getElementById('search-input').addEventListener('input', function(e) {
+        const searchTerm = e.target.value.toLowerCase();
+        const filtered = newsData.filter(item => 
+            item.title.toLowerCase().includes(searchTerm) ||
+            item.excerpt.toLowerCase().includes(searchTerm)
+        );
+        
+        const container = document.getElementById('news-grid');
+        container.innerHTML = '';
+        
+        if (filtered.length === 0) {
+            container.innerHTML = '<div class="col-span-full text-center py-12"><p class="text-gray-500 text-lg">No articles found matching your search.</p></div>';
+            return;
+        }
+
+        filtered.forEach(news => {
+            const card = document.createElement('div');
+            card.className = 'news-card group relative rounded-2xl overflow-hidden bg-white shadow-card hover:shadow-card-hover transition-all duration-500 border border-gray-100 hover:-translate-y-1';
+            card.innerHTML = `
+                <div class="md:flex h-full">
+                    <div class="relative md:w-2/5 h-60 md:h-auto overflow-hidden">
+                        <img src="${news.image}" alt="${news.title}" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                        <span class="absolute top-3 left-3 bg-amsun-red text-white px-3 py-1 rounded-full text-xs font-bold">${news.category.charAt(0).toUpperCase() + news.category.slice(1)}</span>
+                    </div>
+                    <div class="p-6 md:p-8 md:w-3/5 flex flex-col justify-between">
+                        <div>
+                            <h4 class="text-lg md:text-xl font-bold text-amsun-black mb-3 leading-snug group-hover:text-amsun-red transition-colors">
+                                ${news.title}
+                            </h4>
+                            <p class="text-gray-600 text-sm md:text-base leading-relaxed mb-4 line-clamp-2">
+                                ${news.excerpt}
+                            </p>
+                        </div>
+                        <div class="flex items-center justify-between border-t border-gray-100 pt-4">
+                            <span class="text-xs text-gray-500">${news.date}</span>
+                            <a href="#" class="text-amsun-red font-bold hover:text-amsun-black transition-colors text-sm">
+                                Read <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            `;
+            container.appendChild(card);
+        });
+    });
+
+    // Load More Button
+    document.getElementById('load-more-btn').addEventListener('click', function() {
+        this.innerHTML = '<i class="fas fa-spinner fa-spin mr-2"></i>Loading...';
+        setTimeout(() => {
+            this.innerHTML = 'Load More Articles <i class="fas fa-chevron-down ml-2"></i>';
+            alert('More articles loaded! (This is a demo)');
+        }, 1000);
+    });
+
+    // Smooth scroll
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+            e.preventDefault();
+            const targetId = this.getAttribute('href');
+            if (targetId === '#') return;
+            
+            const targetElement = document.querySelector(targetId);
+            if (targetElement) {
+                window.scrollTo({
+                    top: targetElement.offsetTop - 100,
+                    behavior: 'smooth'
+                });
+            }
+        });
+    });
+</script>
+
+{% endblock %}

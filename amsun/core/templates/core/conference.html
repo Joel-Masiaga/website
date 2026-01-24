@@ -1,0 +1,582 @@
+{% extends 'core/base.html' %}
+{% load static %}
+
+{% block title %}AMSUN Scientific Conference 2025 - May 15-17{% endblock %}
+
+{% block content %}
+    <!-- Hero Section with Overlay -->
+    <section class="relative w-full h-screen min-h-[600px] flex items-center justify-center overflow-hidden pt-20">
+        <video autoplay muted loop class="absolute inset-0 w-full h-full object-cover">
+            <source src="https://videos.pexels.com/video-files/3196382/3196382-uhd_3840_2160_24fps.mp4" type="video/mp4">
+        </video>
+        <div class="absolute inset-0 bg-gradient-to-r from-amsun-black/95 via-amsun-black/75 to-amsun-black/95"></div>
+        <div class="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-amsun-black/40"></div>
+        
+        <!-- Animated Background Elements -->
+        <div class="absolute inset-0 opacity-10">
+            <div class="absolute top-10 left-10 w-96 h-96 bg-amsun-red rounded-full mix-blend-multiply filter blur-3xl animate-float"></div>
+            <div class="absolute bottom-10 right-10 w-96 h-96 bg-amsun-purple rounded-full mix-blend-multiply filter blur-3xl animate-float" style="animation-delay: 2s;"></div>
+        </div>
+
+        <div class="relative z-10 text-center px-4 max-w-5xl mx-auto animate-fade-in-up mt-20 mb-20">
+            <div class="mb-6 inline-block">
+                <span class="px-4 py-2 rounded-full bg-amsun-red/20 border border-amsun-red text-amsun-gold font-semibold text-sm uppercase tracking-widest">
+                    Welcome to Excellence
+                </span>
+            </div>
+            
+            <h1 class="font-display text-6xl md:text-7xl lg:text-8xl text-white font-extrabold tracking-tighter drop-shadow-2xl mb-6 leading-tight">
+                AMSUN Scientific <span class="bg-gradient-to-r from-amsun-gold via-amsun-red to-amsun-gold bg-clip-text text-transparent">Conference 2025</span>
+            </h1>
+            
+            <div class="w-24 h-1.5 bg-gradient-to-r from-amsun-red via-amsun-gold to-amsun-red mx-auto mb-8 shadow-[0_0_20px_rgba(227,36,28,0.6)]"></div>
+            
+            <p class="text-gray-200 text-xl md:text-2xl leading-relaxed max-w-3xl mx-auto mb-4 font-light">
+                Advancing Medical Innovation Through Collaborative Inquiry
+            </p>
+            
+            <p class="text-gray-300 text-lg max-w-2xl mx-auto mb-10">
+                May 15-17, 2025 | University of Nairobi, Chiromo Campus
+            </p>
+            
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#submit-abstract" class="inline-flex items-center justify-center gap-3 px-8 py-4 bg-amsun-red text-white rounded-xl hover:bg-amsun-darkRed transition-all duration-300 font-bold text-lg shadow-lg hover:shadow-xl hover:-translate-y-1 group">
+                    <i class="fas fa-pen-fancy"></i> Submit Abstract
+                </a>
+                <a href="#about" class="inline-flex items-center justify-center gap-3 px-8 py-4 bg-white/10 backdrop-blur-md text-white rounded-xl border border-white/20 hover:bg-white/20 hover:border-amsun-gold transition-all duration-300 font-bold text-lg hover:-translate-y-1">
+                    Learn More <i class="fas fa-arrow-down"></i>
+                </a>
+            </div>
+        </div>
+
+        <!-- Scroll Indicator -->
+        <div class="absolute bottom-8 left-1/2 -translate-x-1/2 z-10 animate-bounce">
+            <i class="fas fa-chevron-down text-amsun-gold text-2xl"></i>
+        </div>
+    </section>
+
+    <!-- Quick Stats Section -->
+    <section class="py-16 px-4 bg-gradient-to-r from-amsun-black via-amsun-black/95 to-amsun-black border-b border-amsun-red/20">
+        <div class="container mx-auto max-w-6xl">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                <div class="text-center">
+                    <h3 class="text-4xl md:text-5xl font-bold text-amsun-gold mb-2">2,500+</h3>
+                    <p class="text-gray-300 font-semibold">Expected Participants</p>
+                </div>
+                <div class="text-center">
+                    <h3 class="text-4xl md:text-5xl font-bold text-amsun-red mb-2">50+</h3>
+                    <p class="text-gray-300 font-semibold">International Speakers</p>
+                </div>
+                <div class="text-center">
+                    <h3 class="text-4xl md:text-5xl font-bold text-amsun-gold mb-2">15+</h3>
+                    <p class="text-gray-300 font-semibold">Track Sessions</p>
+                </div>
+                <div class="text-center">
+                    <h3 class="text-4xl md:text-5xl font-bold text-amsun-red mb-2">30+</h3>
+                    <p class="text-gray-300 font-semibold">Industry Partners</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call for Abstracts Section -->
+    <section id="submit-abstract" class="py-24 px-4 bg-white relative overflow-hidden">
+        <div class="absolute inset-0 opacity-5">
+            <div class="absolute top-0 right-0 w-96 h-96 bg-amsun-red rounded-full mix-blend-multiply filter blur-3xl"></div>
+        </div>
+        <div class="container mx-auto max-w-6xl relative z-10">
+            <div class="text-center mb-16">
+                <h2 class="text-5xl md:text-6xl font-display font-bold text-amsun-black mb-4">
+                    Call for Abstract Submissions
+                </h2>
+                <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+                    We invite researchers, clinicians, and healthcare professionals to share their groundbreaking work
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 mb-12">
+                <!-- Submission Info -->
+                <div class="space-y-8">
+                    <div class="bg-gradient-to-br from-amsun-red/10 to-amsun-gold/10 rounded-2xl p-8 border border-amsun-red/20">
+                        <h3 class="text-2xl font-bold text-amsun-black mb-4 flex items-center gap-3">
+                            <i class="fas fa-bullseye text-amsun-red text-3xl"></i> Who Can Submit?
+                        </h3>
+                        <ul class="space-y-3 text-gray-700">
+                            <li class="flex items-start gap-3">
+                                <i class="fas fa-check-circle text-amsun-red mt-1"></i>
+                                <span><strong>University of Nairobi</strong> - Medical and non-medical students</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fas fa-check-circle text-amsun-red mt-1"></i>
+                                <span><strong>Other Universities</strong> - Local and international institutions</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fas fa-check-circle text-amsun-red mt-1"></i>
+                                <span><strong>Healthcare Professionals</strong> - Doctors, researchers, and specialists</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fas fa-check-circle text-amsun-red mt-1"></i>
+                                <span><strong>International Scholars</strong> - Global participation encouraged</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fas fa-check-circle text-amsun-red mt-1"></i>
+                                <span><strong>Early Career Researchers</strong> - We welcome innovative perspectives</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-gradient-to-br from-amsun-purple/10 to-amsun-red/10 rounded-2xl p-8 border border-amsun-purple/20">
+                        <h3 class="text-2xl font-bold text-amsun-black mb-4 flex items-center gap-3">
+                            <i class="fas fa-lightbulb text-amsun-purple text-3xl"></i> Research Topics
+                        </h3>
+                        <div class="space-y-2">
+                            <p class="text-gray-700"><strong>Clinical Research</strong> • Medical Education • Public Health</p>
+                            <p class="text-gray-700"><strong>Health Technology</strong> • Innovation & Entrepreneurship</p>
+                            <p class="text-gray-700"><strong>Community Health</strong> • Policy & Healthcare Systems</p>
+                            <p class="text-gray-700"><strong>Mental Health</strong> • Emerging Diseases • Oncology</p>
+                            <p class="text-gray-700"><strong>Pediatrics</strong> • Surgery • And many more...</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Key Dates -->
+                <div class="space-y-8">
+                    <div class="bg-gradient-to-br from-amsun-gold/10 to-amsun-red/10 rounded-2xl p-8 border border-amsun-gold/20">
+                        <h3 class="text-2xl font-bold text-amsun-black mb-6 flex items-center gap-3">
+                            <i class="fas fa-calendar-alt text-amsun-gold text-3xl"></i> Important Dates
+                        </h3>
+                        <div class="space-y-4">
+                            <div class="flex items-start gap-4 pb-4 border-b border-gray-200">
+                                <div class="flex-shrink-0">
+                                    <div class="flex items-center justify-center h-12 w-12 rounded-full bg-amsun-red text-white font-bold">
+                                        1
+                                    </div>
+                                </div>
+                                <div>
+                                    <p class="font-bold text-amsun-black">Abstract Submission Opens</p>
+                                    <p class="text-gray-600 text-sm">February 1, 2025</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-4 pb-4 border-b border-gray-200">
+                                <div class="flex-shrink-0">
+                                    <div class="flex items-center justify-center h-12 w-12 rounded-full bg-amsun-red text-white font-bold">
+                                        2
+                                    </div>
+                                </div>
+                                <div>
+                                    <p class="font-bold text-amsun-black">Submission Deadline</p>
+                                    <p class="text-gray-600 text-sm">March 31, 2025</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-4 pb-4 border-b border-gray-200">
+                                <div class="flex-shrink-0">
+                                    <div class="flex items-center justify-center h-12 w-12 rounded-full bg-amsun-gold text-amsun-black font-bold">
+                                        3
+                                    </div>
+                                </div>
+                                <div>
+                                    <p class="font-bold text-amsun-black">Notification of Acceptance</p>
+                                    <p class="text-gray-600 text-sm">April 15, 2025</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-4">
+                                <div class="flex-shrink-0">
+                                    <div class="flex items-center justify-center h-12 w-12 rounded-full bg-amsun-red text-white font-bold">
+                                        4
+                                    </div>
+                                </div>
+                                <div>
+                                    <p class="font-bold text-amsun-black">Conference</p>
+                                    <p class="text-gray-600 text-sm">May 15-17, 2025</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="https://docs.google.com/forms/d/e/1FAIpQLSexample/viewform" target="_blank" class="block w-full text-center px-8 py-6 bg-gradient-to-r from-amsun-red to-amsun-darkRed text-white rounded-2xl hover:shadow-xl hover:shadow-amsun-red/30 transition-all duration-300 font-bold text-lg hover:-translate-y-1">
+                        <i class="fas fa-paper-plane mr-2"></i> Submit Your Abstract Now
+                    </a>
+                </div>
+            </div>
+
+            <!-- Submission Guidelines -->
+            <div class="bg-gray-50 rounded-2xl p-8 border border-gray-200">
+                <h3 class="text-2xl font-bold text-amsun-black mb-6">Submission Guidelines</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div>
+                        <h4 class="font-bold text-amsun-red mb-3 flex items-center gap-2">
+                            <i class="fas fa-file-alt"></i> Abstract Format
+                        </h4>
+                        <ul class="text-gray-700 space-y-2 text-sm">
+                            <li>• Maximum 250 words</li>
+                            <li>• Structured format (Background, Methods, Results, Conclusion)</li>
+                            <li>• Include 3-5 relevant keywords</li>
+                            <li>• No tables or figures</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-amsun-red mb-3 flex items-center gap-2">
+                            <i class="fas fa-star"></i> Presentation Options
+                        </h4>
+                        <ul class="text-gray-700 space-y-2 text-sm">
+                            <li>• Oral Presentation (15 minutes)</li>
+                            <li>• Poster Presentation</li>
+                            <li>• Lightning Talks (5 minutes)</li>
+                            <li>• Interactive Workshop Session</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Previous Success Section -->
+    <section id="about" class="py-24 px-4 bg-gradient-to-b from-gray-50 to-white">
+        <div class="container mx-auto max-w-6xl">
+            <div class="text-center mb-16">
+                <span class="text-amsun-red font-bold uppercase tracking-widest text-sm">Our Legacy</span>
+                <h2 class="text-5xl md:text-6xl font-display font-bold text-amsun-black mt-2 mb-4">
+                    Proven Excellence
+                </h2>
+                <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+                    Years of groundbreaking research and innovation
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
+                <!-- 2024 Conference -->
+                <div class="group rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-500 border border-gray-200 bg-white hover:-translate-y-2">
+                    <div class="h-48 bg-gradient-to-br from-amsun-red to-amsun-darkRed relative overflow-hidden">
+                        <div class="absolute inset-0 opacity-20 group-hover:opacity-30 transition-opacity">
+                            <i class="fas fa-stethoscope absolute text-8xl text-white opacity-20 top-4 right-4"></i>
+                        </div>
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <h3 class="text-5xl font-bold text-white text-center">2024</h3>
+                        </div>
+                    </div>
+                    <div class="p-8">
+                        <h4 class="text-2xl font-bold text-amsun-black mb-4">2024 Conference</h4>
+                        <p class="text-gray-700 mb-6">
+                            Our most successful conference to date, breaking all participation records with global recognition.
+                        </p>
+                        <div class="space-y-3 text-sm">
+                            <div class="flex items-center gap-3">
+                                <i class="fas fa-users text-amsun-red text-lg"></i>
+                                <span><strong>2,100+</strong> participants from 35 countries</span>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <i class="fas fa-presentation text-amsun-red text-lg"></i>
+                                <span><strong>320</strong> abstracts accepted and presented</span>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <i class="fas fa-award text-amsun-red text-lg"></i>
+                                <span><strong>12</strong> best paper awards</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2023 Conference -->
+                <div class="group rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-500 border border-gray-200 bg-white hover:-translate-y-2">
+                    <div class="h-48 bg-gradient-to-br from-amsun-gold to-amber-600 relative overflow-hidden">
+                        <div class="absolute inset-0 opacity-20 group-hover:opacity-30 transition-opacity">
+                            <i class="fas fa-microscope absolute text-8xl text-white opacity-20 top-4 right-4"></i>
+                        </div>
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <h3 class="text-5xl font-bold text-white text-center">2023</h3>
+                        </div>
+                    </div>
+                    <div class="p-8">
+                        <h4 class="text-2xl font-bold text-amsun-black mb-4">2023 Conference</h4>
+                        <p class="text-gray-700 mb-6">
+                            Pioneering international collaboration with unprecedented research quality standards.
+                        </p>
+                        <div class="space-y-3 text-sm">
+                            <div class="flex items-center gap-3">
+                                <i class="fas fa-users text-amsun-gold text-lg"></i>
+                                <span><strong>1,800+</strong> participants from 28 countries</span>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <i class="fas fa-presentation text-amsun-gold text-lg"></i>
+                                <span><strong>285</strong> abstracts accepted</span>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <i class="fas fa-award text-amsun-gold text-lg"></i>
+                                <span><strong>8</strong> publications in peer-reviewed journals</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2022 Conference -->
+                <div class="group rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-500 border border-gray-200 bg-white hover:-translate-y-2">
+                    <div class="h-48 bg-gradient-to-br from-amsun-purple to-purple-900 relative overflow-hidden">
+                        <div class="absolute inset-0 opacity-20 group-hover:opacity-30 transition-opacity">
+                            <i class="fas fa-flask-vial absolute text-8xl text-white opacity-20 top-4 right-4"></i>
+                        </div>
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <h3 class="text-5xl font-bold text-white text-center">2022</h3>
+                        </div>
+                    </div>
+                    <div class="p-8">
+                        <h4 class="text-2xl font-bold text-amsun-black mb-4">2022 Conference</h4>
+                        <p class="text-gray-700 mb-6">
+                            Launched the conference with strong foundations and innovative research themes.
+                        </p>
+                        <div class="space-y-3 text-sm">
+                            <div class="flex items-center gap-3">
+                                <i class="fas fa-users text-amsun-purple text-lg"></i>
+                                <span><strong>1,200+</strong> participants from 18 countries</span>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <i class="fas fa-presentation text-amsun-purple text-lg"></i>
+                                <span><strong>180</strong> abstracts accepted</span>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <i class="fas fa-award text-amsun-purple text-lg"></i>
+                                <span><strong>5</strong> keynote speakers</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Testimonials -->
+            <div class="bg-white rounded-2xl border border-gray-200 p-12">
+                <h3 class="text-3xl font-bold text-center text-amsun-black mb-12">What Participants Say</h3>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="text-center">
+                        <div class="flex justify-center mb-4">
+                            <i class="fas fa-star text-amsun-gold text-lg"></i>
+                            <i class="fas fa-star text-amsun-gold text-lg"></i>
+                            <i class="fas fa-star text-amsun-gold text-lg"></i>
+                            <i class="fas fa-star text-amsun-gold text-lg"></i>
+                            <i class="fas fa-star text-amsun-gold text-lg"></i>
+                        </div>
+                        <p class="text-gray-700 italic mb-4">"The AMSUN conference transformed my research perspective. Networking opportunities were exceptional and the quality of presentations was outstanding."</p>
+                        <p class="font-bold text-amsun-black">Dr. Sarah Kipchoge</p>
+                        <p class="text-sm text-gray-600">International Medical Researcher</p>
+                    </div>
+
+                    <div class="text-center">
+                        <div class="flex justify-center mb-4">
+                            <i class="fas fa-star text-amsun-gold text-lg"></i>
+                            <i class="fas fa-star text-amsun-gold text-lg"></i>
+                            <i class="fas fa-star text-amsun-gold text-lg"></i>
+                            <i class="fas fa-star text-amsun-gold text-lg"></i>
+                            <i class="fas fa-star text-amsun-gold text-lg"></i>
+                        </div>
+                        <p class="text-gray-700 italic mb-4">"As a student, I felt valued and inspired by the researchers presenting their work. This conference opened doors for my career. Highly recommended!"</p>
+                        <p class="font-bold text-amsun-black">Michael Ochieng</p>
+                        <p class="text-sm text-gray-600">Medical Student, University of Nairobi</p>
+                    </div>
+
+                    <div class="text-center">
+                        <div class="flex justify-center mb-4">
+                            <i class="fas fa-star text-amsun-gold text-lg"></i>
+                            <i class="fas fa-star text-amsun-gold text-lg"></i>
+                            <i class="fas fa-star text-amsun-gold text-lg"></i>
+                            <i class="fas fa-star text-amsun-gold text-lg"></i>
+                            <i class="fas fa-star text-amsun-gold text-lg"></i>
+                        </div>
+                        <p class="text-gray-700 italic mb-4">"Exceptional organization and diverse research topics. The AMSUN conference has become a premier event in the African medical research calendar."</p>
+                        <p class="font-bold text-amsun-black">Prof. Grace Njoroge</p>
+                        <p class="text-sm text-gray-600">Head of Research, University Hospital</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Conference Tracks Section -->
+    <section class="py-24 px-4 bg-white border-y border-gray-100">
+        <div class="container mx-auto max-w-6xl">
+            <div class="text-center mb-16">
+                <h2 class="text-5xl md:text-6xl font-display font-bold text-amsun-black mb-4">Conference Tracks</h2>
+                <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+                    Diverse sessions covering cutting-edge research and innovation in healthcare
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="group p-6 rounded-xl border border-gray-200 hover:border-amsun-red hover:shadow-lg transition-all duration-300 bg-white hover:bg-amsun-red/5">
+                    <div class="text-4xl mb-3 text-amsun-red group-hover:scale-110 transition-transform">
+                        <i class="fas fa-stethoscope"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-amsun-black mb-2">Clinical Research</h4>
+                    <p class="text-gray-600">Latest advances in clinical practice and patient care innovations</p>
+                </div>
+
+                <div class="group p-6 rounded-xl border border-gray-200 hover:border-amsun-red hover:shadow-lg transition-all duration-300 bg-white hover:bg-amsun-red/5">
+                    <div class="text-4xl mb-3 text-amsun-red group-hover:scale-110 transition-transform">
+                        <i class="fas fa-microscope"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-amsun-black mb-2">Basic Science</h4>
+                    <p class="text-gray-600">Fundamental research in molecular and cellular biology</p>
+                </div>
+
+                <div class="group p-6 rounded-xl border border-gray-200 hover:border-amsun-red hover:shadow-lg transition-all duration-300 bg-white hover:bg-amsun-red/5">
+                    <div class="text-4xl mb-3 text-amsun-red group-hover:scale-110 transition-transform">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-amsun-black mb-2">Public Health</h4>
+                    <p class="text-gray-600">Community health initiatives and global health challenges</p>
+                </div>
+
+                <div class="group p-6 rounded-xl border border-gray-200 hover:border-amsun-red hover:shadow-lg transition-all duration-300 bg-white hover:bg-amsun-red/5">
+                    <div class="text-4xl mb-3 text-amsun-red group-hover:scale-110 transition-transform">
+                        <i class="fas fa-laptop-medical"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-amsun-black mb-2">Health Technology</h4>
+                    <p class="text-gray-600">Digital innovation and medical technology advancement</p>
+                </div>
+
+                <div class="group p-6 rounded-xl border border-gray-200 hover:border-amsun-red hover:shadow-lg transition-all duration-300 bg-white hover:bg-amsun-red/5">
+                    <div class="text-4xl mb-3 text-amsun-red group-hover:scale-110 transition-transform">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-amsun-black mb-2">Innovation</h4>
+                    <p class="text-gray-600">Entrepreneurship and healthcare startup initiatives</p>
+                </div>
+
+                <div class="group p-6 rounded-xl border border-gray-200 hover:border-amsun-red hover:shadow-lg transition-all duration-300 bg-white hover:bg-amsun-red/5">
+                    <div class="text-4xl mb-3 text-amsun-red group-hover:scale-110 transition-transform">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-amsun-black mb-2">Medical Education</h4>
+                    <p class="text-gray-600">Teaching innovations and curriculum development</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="py-24 px-4 bg-gray-50">
+        <div class="container mx-auto max-w-4xl">
+            <div class="text-center mb-16">
+                <h2 class="text-5xl md:text-6xl font-display font-bold text-amsun-black mb-4">Frequently Asked Questions</h2>
+            </div>
+
+            <div class="space-y-4">
+                <!-- FAQ Item 1 -->
+                <details class="group bg-white rounded-xl border border-gray-200 overflow-hidden hover:shadow-md transition-shadow">
+                    <summary class="flex cursor-pointer items-center justify-between p-6 font-bold text-amsun-black">
+                        <span>Is there a registration fee for attendees?</span>
+                        <span class="transition-transform group-open:rotate-180">
+                            <i class="fas fa-chevron-down"></i>
+                        </span>
+                    </summary>
+                    <div class="px-6 pb-6 text-gray-700">
+                        <p>
+                            Yes, we offer tiered pricing: Early Bird (UGX 50,000 - until Feb 28), Regular (UGX 75,000), and Student Discount (UGX 25,000). Registration includes access to all sessions, networking events, and conference materials.
+                        </p>
+                    </div>
+                </details>
+
+                <!-- FAQ Item 2 -->
+                <details class="group bg-white rounded-xl border border-gray-200 overflow-hidden hover:shadow-md transition-shadow">
+                    <summary class="flex cursor-pointer items-center justify-between p-6 font-bold text-amsun-black">
+                        <span>Can international participants present virtually?</span>
+                        <span class="transition-transform group-open:rotate-180">
+                            <i class="fas fa-chevron-down"></i>
+                        </span>
+                    </summary>
+                    <div class="px-6 pb-6 text-gray-700">
+                        <p>
+                            Yes! We offer both in-person and virtual participation options. Virtual presenters will have dedicated sessions, and all sessions will be live-streamed for remote participants.
+                        </p>
+                    </div>
+                </details>
+
+                <!-- FAQ Item 3 -->
+                <details class="group bg-white rounded-xl border border-gray-200 overflow-hidden hover:shadow-md transition-shadow">
+                    <summary class="flex cursor-pointer items-center justify-between p-6 font-bold text-amsun-black">
+                        <span>What are the abstract submission requirements?</span>
+                        <span class="transition-transform group-open:rotate-180">
+                            <i class="fas fa-chevron-down"></i>
+                        </span>
+                    </summary>
+                    <div class="px-6 pb-6 text-gray-700">
+                        <p>
+                            Abstracts must be 250 words maximum, structured (Background, Methods, Results, Conclusion), include 3-5 keywords, and be submitted through our online portal by March 31, 2025.
+                        </p>
+                    </div>
+                </details>
+
+                <!-- FAQ Item 4 -->
+                <details class="group bg-white rounded-xl border border-gray-200 overflow-hidden hover:shadow-md transition-shadow">
+                    <summary class="flex cursor-pointer items-center justify-between p-6 font-bold text-amsun-black">
+                        <span>Are hotel accommodations provided?</span>
+                        <span class="transition-transform group-open:rotate-180">
+                            <i class="fas fa-chevron-down"></i>
+                        </span>
+                    </summary>
+                    <div class="px-6 pb-6 text-gray-700">
+                        <p>
+                            We have negotiated special rates at nearby hotels. Details and booking links will be provided upon registration. We also offer a list of budget-friendly options.
+                        </p>
+                    </div>
+                </details>
+
+                <!-- FAQ Item 5 -->
+                <details class="group bg-white rounded-xl border border-gray-200 overflow-hidden hover:shadow-md transition-shadow">
+                    <summary class="flex cursor-pointer items-center justify-between p-6 font-bold text-amsun-black">
+                        <span>Will certificates be provided?</span>
+                        <span class="transition-transform group-open:rotate-180">
+                            <i class="fas fa-chevron-down"></i>
+                        </span>
+                    </summary>
+                    <div class="px-6 pb-6 text-gray-700">
+                        <p>
+                            Yes! All participants will receive CME/CPD certificates. Presenters will receive special recognition certificates acknowledging their contribution.
+                        </p>
+                    </div>
+                </details>
+
+                <!-- FAQ Item 6 -->
+                <details class="group bg-white rounded-xl border border-gray-200 overflow-hidden hover:shadow-md transition-shadow">
+                    <summary class="flex cursor-pointer items-center justify-between p-6 font-bold text-amsun-black">
+                        <span>How can I become a sponsor or partner?</span>
+                        <span class="transition-transform group-open:rotate-180">
+                            <i class="fas fa-chevron-down"></i>
+                        </span>
+                    </summary>
+                    <div class="px-6 pb-6 text-gray-700">
+                        <p>
+                            We welcome corporate partnerships at various levels. Please contact our sponsorship team at <strong>conference@amsun.org</strong> to discuss collaboration opportunities.
+                        </p>
+                    </div>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-24 px-4 bg-gradient-to-r from-amsun-black via-amsun-black/95 to-amsun-black relative overflow-hidden">
+        <div class="absolute inset-0 opacity-5">
+            <div class="absolute top-0 left-0 w-96 h-96 bg-amsun-red rounded-full mix-blend-multiply filter blur-3xl"></div>
+            <div class="absolute bottom-0 right-0 w-96 h-96 bg-amsun-gold rounded-full mix-blend-multiply filter blur-3xl"></div>
+        </div>
+        
+        <div class="container mx-auto max-w-4xl relative z-10 text-center">
+            <h2 class="text-5xl md:text-6xl font-display font-bold text-white mb-6">Ready to Showcase Your Research?</h2>
+            <p class="text-xl text-gray-300 mb-10 max-w-2xl mx-auto">
+                Join the AMSUN Scientific Conference and be part of Africa's leading medical research event
+            </p>
+            
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="https://docs.google.com/forms/d/e/1FAIpQLSexample/viewform" target="_blank" class="inline-flex items-center justify-center gap-3 px-10 py-5 bg-amsun-red text-white rounded-xl hover:bg-amsun-darkRed transition-all duration-300 font-bold text-lg shadow-lg hover:shadow-xl hover:-translate-y-1">
+                    <i class="fas fa-pen-fancy"></i> Submit Abstract Today
+                </a>
+                <a href="mailto:conference@amsun.org" class="inline-flex items-center justify-center gap-3 px-10 py-5 bg-amsun-gold text-amsun-black rounded-xl hover:bg-white transition-all duration-300 font-bold text-lg hover:-translate-y-1">
+                    <i class="fas fa-envelope"></i> Contact Us
+                </a>
+            </div>
+
+            <p class="text-gray-400 mt-10 text-sm">
+                Questions? Email us at <strong>conference@amsun.org</strong> | Phone: <strong>+254 XXX XXX XXX</strong>
+            </p>
+        </div>
+    </section>
+
+{% endblock %}

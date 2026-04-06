@@ -6,7 +6,7 @@
 {% block content %}
 
 <!-- Hero Section -->
-<section class="relative w-full pt-32 pb-20 md:pt-40 md:pb-28 overflow-hidden bg-gradient-to-b from-amsun-black via-amsun-darkRed to-amsun-black">
+<section class="relative w-full pt-28 pb-12 overflow-hidden bg-gradient-to-b from-amsun-black via-amsun-darkRed to-amsun-black">
     <div class="absolute inset-0 z-0">
         <div class="absolute top-0 left-0 w-96 h-96 bg-amsun-gold/10 rounded-full blur-3xl"></div>
         <div class="absolute bottom-0 right-0 w-96 h-96 bg-amsun-red/10 rounded-full blur-3xl"></div>
@@ -15,7 +15,7 @@
     <div class="container mx-auto px-4 relative z-10">
         <div class="text-center max-w-3xl mx-auto animate-fade-in-up">
             <span class="text-amsun-gold font-bold text-sm uppercase tracking-widest mb-4 block">Organization</span>
-            <h1 class="text-5xl md:text-7xl font-display font-black text-white mb-6 leading-tight">
+            <h1 class="text-3xl md:text-5xl font-display font-black text-white mb-6 leading-tight">
                 AMSUN Leadership
             </h1>
             <p class="text-gray-300 text-lg md:text-xl mb-8 leading-relaxed">
@@ -27,13 +27,13 @@
 
 <!-- Patron Section -->
 {% if patron %}
-<section class="py-20 md:py-24 px-4 bg-white relative overflow-hidden">
+<section class="py-12 md:py-16 px-4 bg-white relative overflow-hidden">
     <div class="absolute top-0 right-0 w-72 h-72 bg-amsun-red/5 rounded-full blur-3xl"></div>
     
     <div class="container mx-auto max-w-7xl relative z-10">
         <div class="text-center mb-16">
             <span class="text-amsun-red font-bold text-sm uppercase tracking-widest mb-2 block">Spiritual Anchor</span>
-            <h2 class="text-4xl md:text-5xl font-display font-bold text-amsun-black mb-3">AMSUN Patron</h2>
+            <h2 class="text-2xl md:text-3xl font-display font-bold text-amsun-black mb-3">AMSUN Patron</h2>
             <div class="w-24 h-1.5 bg-amsun-red mx-auto rounded-full"></div>
         </div>
 
@@ -42,7 +42,7 @@
                 <!-- Background Decoration -->
                 <div class="absolute inset-0 bg-gradient-to-t from-amsun-red/5 via-transparent to-transparent"></div>
                 
-                <div class="relative p-8 md:p-12 flex flex-col md:flex-row items-center gap-10">
+                <div class="relative p-6 md:p-8 flex flex-col md:flex-row items-center gap-10">
                     <!-- Image -->
                     <div class="flex-shrink-0">
                         <div class="relative w-40 h-40 md:w-48 md:h-48 rounded-2xl overflow-hidden shadow-xl border-4 border-amsun-red ring-4 ring-white group-hover:ring-amsun-gold transition-all duration-300">
@@ -55,7 +55,7 @@
                     <div class="flex-grow text-center md:text-left">
                         <div class="mb-4">
                             <p class="text-amsun-gold font-bold text-sm uppercase tracking-widest mb-2">Patron</p>
-                            <h3 class="text-3xl md:text-4xl font-display font-bold text-amsun-black mb-1">{{ patron.name }}</h3>
+                            <h3 class="text-2xl md:text-3xl font-display font-bold text-amsun-black mb-1">{{ patron.name }}</h3>
                         </div>
                         
                         {% if patron.bio %}
@@ -66,11 +66,11 @@
 
                         <div class="flex flex-wrap gap-4 justify-center md:justify-start">
                             {% if patron.email %}
-                            <a href="mailto:{{ patron.email }}" class="inline-flex items-center gap-2 bg-amsun-red text-white px-6 py-3 rounded-lg font-bold hover:bg-amsun-black transition-all duration-300 transform hover:-translate-y-0.5 shadow-lg">
+                            <a href="mailto:{{ patron.email }}" class="inline-flex items-center gap-2 bg-amsun-red text-white px-5 py-2.5 rounded-lg font-bold text-sm hover:bg-amsun-black transition-all duration-300 transform hover:-translate-y-0.5 shadow-lg">
                                 <i class="fas fa-envelope"></i> Contact
                             </a>
                             {% endif %}
-                            <a href="#" class="inline-flex items-center gap-2 border-2 border-amsun-red text-amsun-red px-6 py-3 rounded-lg font-bold hover:bg-amsun-red hover:text-white transition-all duration-300">
+                            <a href="#" class="inline-flex items-center gap-2 border-2 border-amsun-red text-amsun-red px-5 py-2.5 rounded-lg font-bold text-sm hover:bg-amsun-red hover:text-white transition-all duration-300">
                                 <i class="fas fa-user-circle"></i> Profile
                             </a>
                         </div>
@@ -84,13 +84,13 @@
 
 <!-- Executive Team Section -->
 {% if executive %}
-<section class="py-20 md:py-24 px-4 bg-gray-50 relative overflow-hidden">
+<section class="py-12 md:py-16 px-4 bg-gray-50 relative overflow-hidden">
     <div class="absolute top-0 left-0 w-96 h-96 bg-amsun-gold/5 rounded-full blur-3xl"></div>
     
     <div class="container mx-auto max-w-7xl relative z-10">
         <div class="text-center mb-16 scroll-fade-in">
             <span class="text-amsun-red font-bold text-sm uppercase tracking-widest mb-2 block">Core Team</span>
-            <h2 class="text-4xl md:text-5xl font-display font-bold text-amsun-black mb-3">Executive Committee</h2>
+            <h2 class="text-2xl md:text-3xl font-display font-bold text-amsun-black mb-3">Executive Committee</h2>
             <div class="w-24 h-1.5 bg-amsun-red mx-auto rounded-full"></div>
             <p class="text-gray-600 text-lg mt-4">The driving force behind AMSUN's mission and initiatives</p>
         </div>
@@ -185,13 +185,13 @@
 
 <!-- Class Representatives Section -->
 {% if class_reps %}
-<section class="py-20 md:py-24 px-4 bg-white relative overflow-hidden">
+<section class="py-12 md:py-16 px-4 bg-white relative overflow-hidden">
     <div class="absolute top-0 right-0 w-96 h-96 bg-amsun-red/5 rounded-full blur-3xl"></div>
     
     <div class="container mx-auto max-w-7xl relative z-10">
         <div class="text-center mb-16 scroll-fade-in">
             <span class="text-amsun-red font-bold text-sm uppercase tracking-widest mb-2 block">Student Voices</span>
-            <h2 class="text-4xl md:text-5xl font-display font-bold text-amsun-black mb-3">Class Representatives</h2>
+            <h2 class="text-2xl md:text-3xl font-display font-bold text-amsun-black mb-3">Class Representatives</h2>
             <div class="w-24 h-1.5 bg-amsun-red mx-auto rounded-full"></div>
             <p class="text-gray-600 text-lg mt-4">Direct liaisons connecting students with AMSUN leadership</p>
         </div>
@@ -199,7 +199,7 @@
         <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
             {% for rep in class_reps %}
             <div class="group relative bg-gradient-to-br from-white to-amsun-gray rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-500 border border-gray-100 hover:-translate-y-1 scroll-fade-in">
-                <div class="p-6 md:p-8">
+                <div class="p-5 md:p-6">
                     <!-- Header -->
                     <div class="flex items-start justify-between mb-6">
                         <div>
@@ -248,7 +248,7 @@
 
 <!-- Advisory Board Section -->
 {% if advisory_board %}
-<section class="py-20 md:py-24 px-4 bg-gradient-to-r from-amsun-black via-amsun-darkRed to-amsun-black relative overflow-hidden">
+<section class="py-12 md:py-16 px-4 bg-gradient-to-r from-amsun-black via-amsun-darkRed to-amsun-black relative overflow-hidden">
     <div class="absolute inset-0 opacity-10">
         <div class="absolute top-0 right-0 w-96 h-96 bg-amsun-gold rounded-full blur-3xl"></div>
         <div class="absolute bottom-0 left-0 w-96 h-96 bg-amsun-red rounded-full blur-3xl"></div>
@@ -257,14 +257,14 @@
     <div class="container mx-auto max-w-7xl relative z-10">
         <div class="text-center mb-16 scroll-fade-in">
             <span class="text-amsun-gold font-bold text-sm uppercase tracking-widest mb-2 block">Expert Guidance</span>
-            <h2 class="text-4xl md:text-5xl font-display font-bold text-white mb-3">Advisory Board</h2>
+            <h2 class="text-2xl md:text-3xl font-display font-bold text-white mb-3">Advisory Board</h2>
             <div class="w-24 h-1.5 bg-amsun-gold mx-auto rounded-full"></div>
             <p class="text-gray-300 text-lg mt-4">Distinguished mentors guiding AMSUN's strategic direction</p>
         </div>
 
         <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
             {% for advisor in advisory_board %}
-            <div class="group relative bg-white/10 backdrop-blur-md border border-white/20 rounded-2xl p-8 hover:border-amsun-gold/50 hover:bg-white/15 transition-all duration-500 shadow-lg scroll-fade-in">
+            <div class="group relative bg-white/10 backdrop-blur-md border border-white/20 rounded-2xl p-6 hover:border-amsun-gold/50 hover:bg-white/15 transition-all duration-500 shadow-lg scroll-fade-in">
                 <!-- Animated Background -->
                 <div class="absolute inset-0 bg-gradient-to-br from-amsun-gold/0 via-amsun-gold/0 to-amsun-red/0 group-hover:from-amsun-gold/10 group-hover:to-amsun-red/10 transition-all duration-500 rounded-2xl"></div>
 
@@ -313,13 +313,13 @@
 
 <!-- Previous Chairpersons Section -->
 {% if previous_chairpersons %}
-<section class="py-20 md:py-24 px-4 bg-gray-50 relative overflow-hidden">
+<section class="py-12 md:py-16 px-4 bg-gray-50 relative overflow-hidden">
     <div class="absolute top-0 left-0 w-96 h-96 bg-amsun-red/5 rounded-full blur-3xl"></div>
     
     <div class="container mx-auto max-w-7xl relative z-10">
         <div class="text-center mb-16 scroll-fade-in">
             <span class="text-amsun-red font-bold text-sm uppercase tracking-widest mb-2 block">Historical Legacy</span>
-            <h2 class="text-4xl md:text-5xl font-display font-bold text-amsun-black mb-3">Previous Chairpersons</h2>
+            <h2 class="text-2xl md:text-3xl font-display font-bold text-amsun-black mb-3">Previous Chairpersons</h2>
             <div class="w-24 h-1.5 bg-amsun-red mx-auto rounded-full"></div>
             <p class="text-gray-600 text-lg mt-4">Honoring the leaders who have shaped AMSUN's rich legacy</p>
         </div>
@@ -340,7 +340,7 @@
                     <!-- Alternating Layout -->
                     <div class="{% cycle 'hidden' 'md:block' %}"></div>
                     
-                    <div class="bg-white p-6 md:p-8 rounded-2xl border border-gray-100 hover:border-amsun-red hover:shadow-lg transition-all duration-300 group">
+                    <div class="bg-white p-5 md:p-6 rounded-2xl border border-gray-100 hover:border-amsun-red hover:shadow-lg transition-all duration-300 group">
                         <div class="flex gap-4">
                             <!-- Image -->
                             <div class="flex-shrink-0">
@@ -373,18 +373,18 @@
 {% endif %}
 
 <!-- Leadership Values Section -->
-<section class="py-20 md:py-24 px-4 bg-white relative overflow-hidden">
+<section class="py-12 md:py-16 px-4 bg-white relative overflow-hidden">
     <div class="absolute top-0 right-0 w-96 h-96 bg-amsun-gold/10 rounded-full blur-3xl"></div>
     
     <div class="container mx-auto max-w-7xl relative z-10">
         <div class="text-center mb-16 scroll-fade-in">
-            <h2 class="text-4xl md:text-5xl font-display font-bold text-amsun-black mb-3">Our Leadership Principles</h2>
+            <h2 class="text-2xl md:text-3xl font-display font-bold text-amsun-black mb-3">Our Leadership Principles</h2>
             <div class="w-24 h-1.5 bg-amsun-red mx-auto rounded-full"></div>
         </div>
 
         <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
             <!-- Value 1 -->
-            <div class="group relative bg-gradient-to-br from-amsun-red/10 to-amsun-red/5 rounded-2xl p-8 border border-amsun-red/20 hover:border-amsun-red hover:shadow-lg transition-all duration-300 scroll-fade-in">
+            <div class="group relative bg-gradient-to-br from-amsun-red/10 to-amsun-red/5 rounded-2xl p-6 border border-amsun-red/20 hover:border-amsun-red hover:shadow-lg transition-all duration-300 scroll-fade-in">
                 <div class="w-14 h-14 rounded-full bg-amsun-red flex items-center justify-center text-white text-2xl mb-6 group-hover:scale-110 transition-transform duration-300">
                     <i class="fas fa-handshake"></i>
                 </div>
@@ -393,7 +393,8 @@
             </div>
 
             <!-- Value 2 -->
-            <div class="group relative bg-gradient-to-br from-amsun-gold/10 to-amsun-gold/5 rounded-2xl p-8 border border-amsun-gold/20 hover:border-amsun-gold hover:shadow-lg transition-all duration-300">
+            <div class="group relative bg-gradient-to-br from-amsun-gold/10 to-amsun-gold/5 rounded-2xl p-6 border border-amsun-gold/20 hover:border-amsun-gold hover:shadow-lg transition-all duration-300">
+                <div class="w-14 h-14 rounded-full bg-amsun-gold flex items-center justify-center text-white text-2xl mb-6 group-hover:scale-110 transition-transform duration-300">
                     <i class="fas fa-users"></i>
                 </div>
                 <h3 class="text-xl font-bold text-amsun-black mb-3">Inclusivity</h3>
@@ -401,7 +402,7 @@
             </div>
 
             <!-- Value 3 -->
-            <div class="group relative bg-gradient-to-br from-blue-500/10 to-blue-500/5 rounded-2xl p-8 border border-blue-500/20 hover:border-blue-500 hover:shadow-lg transition-all duration-300">
+            <div class="group relative bg-gradient-to-br from-blue-500/10 to-blue-500/5 rounded-2xl p-6 border border-blue-500/20 hover:border-blue-500 hover:shadow-lg transition-all duration-300">
                 <div class="w-14 h-14 rounded-full bg-blue-500 flex items-center justify-center text-white text-2xl mb-6 group-hover:scale-110 transition-transform duration-300">
                     <i class="fas fa-lightbulb"></i>
                 </div>
@@ -410,7 +411,7 @@
             </div>
 
             <!-- Value 4 -->
-            <div class="group relative bg-gradient-to-br from-green-500/10 to-green-500/5 rounded-2xl p-8 border border-green-500/20 hover:border-green-500 hover:shadow-lg transition-all duration-300">
+            <div class="group relative bg-gradient-to-br from-green-500/10 to-green-500/5 rounded-2xl p-6 border border-green-500/20 hover:border-green-500 hover:shadow-lg transition-all duration-300">
                 <div class="w-14 h-14 rounded-full bg-green-500 flex items-center justify-center text-white text-2xl mb-6 group-hover:scale-110 transition-transform duration-300">
                     <i class="fas fa-heart"></i>
                 </div>
@@ -422,7 +423,7 @@
 </section>
 
 <!-- Get Involved CTA -->
-<section class="py-16 md:py-20 px-4 bg-gradient-to-r from-amsun-black to-amsun-darkRed relative overflow-hidden">
+<section class="py-12 md:py-16 px-4 bg-gradient-to-r from-amsun-black to-amsun-darkRed relative overflow-hidden">
     <div class="absolute inset-0 opacity-10">
         <div class="absolute top-0 right-0 w-96 h-96 bg-amsun-gold rounded-full blur-3xl"></div>
         <div class="absolute bottom-0 left-0 w-96 h-96 bg-amsun-red rounded-full blur-3xl"></div>
@@ -430,14 +431,14 @@
 
     <div class="container mx-auto max-w-2xl relative z-10">
         <div class="text-center">
-            <h2 class="text-4xl md:text-5xl font-display font-bold text-white mb-6">Ready to Make a Difference?</h2>
+            <h2 class="text-2xl md:text-3xl font-display font-bold text-white mb-6">Ready to Make a Difference?</h2>
             <p class="text-gray-300 text-lg mb-8">Join our leadership community and help shape the future of AMSUN and medical education at UoN.</p>
             
             <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                <a href="#" class="inline-flex items-center justify-center gap-2 bg-amsun-gold text-amsun-black px-10 py-4 rounded-lg font-bold hover:bg-white transition-all duration-300 shadow-lg hover:shadow-xl transform hover:-translate-y-1">
+                <a href="#" class="inline-flex items-center justify-center gap-2 bg-amsun-gold text-amsun-black px-5 py-2.5 rounded-lg font-bold text-sm hover:bg-white transition-all duration-300 shadow-lg hover:shadow-xl transform hover:-translate-y-1">
                     <i class="fas fa-star"></i> Get Involved
                 </a>
-                <a href="#" class="inline-flex items-center justify-center gap-2 border-2 border-white text-white px-10 py-4 rounded-lg font-bold hover:bg-white hover:text-amsun-black transition-all duration-300">
+                <a href="#" class="inline-flex items-center justify-center gap-2 border-2 border-white text-white px-5 py-2.5 rounded-lg font-bold text-sm hover:bg-white hover:text-amsun-black transition-all duration-300">
                     <i class="fas fa-envelope"></i> Contact Us
                 </a>
             </div>

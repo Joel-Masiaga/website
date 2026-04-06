@@ -5,14 +5,14 @@
 
 {% block content %}
     <!-- Hero Section -->
-    <section class="relative w-full h-[60vh] min-h-[500px] flex items-center justify-center overflow-hidden pt-24">
+    <section class="relative w-full h-[60vh] min-h-[400px] flex items-center justify-center overflow-hidden pt-20">
         <div class="absolute inset-0 z-0">
             <img src="https://images.unsplash.com/photo-1507842217343-583b7270a7e9?ixlib=rb-1.2.1&auto=format&fit=crop&w=1950&q=80" alt="Blog" class="w-full h-full object-cover transition-transform duration-[20s] group-hover:scale-110">
             <div class="absolute inset-0 bg-gradient-to-r from-amsun-black/95 via-amsun-black/60 to-transparent"></div>
             <div class="absolute inset-0 bg-gradient-to-t from-amsun-black/50 via-transparent to-transparent"></div>
         </div>
         <div class="relative z-10 text-center px-4 animate-fade-in-up max-w-4xl mx-auto">
-            <h1 class="font-display text-5xl md:text-7xl lg:text-8xl text-white font-extrabold tracking-tighter drop-shadow-2xl mb-4">Blog</h1>
+            <h1 class="font-display text-4xl md:text-5xl lg:text-6xl text-white font-extrabold tracking-tighter drop-shadow-2xl mb-4">Blog</h1>
             <div class="w-24 h-1.5 bg-amsun-red mx-auto mb-6 shadow-[0_0_15px_rgba(227,36,28,0.6)]"></div>
             <p class="text-gray-300 text-lg md:text-xl leading-relaxed max-w-2xl mx-auto">
                 Explore insightful articles, research updates, and stories from AMSUN members
@@ -36,7 +36,7 @@
                                 <option value="{{ value }}" {% if request.GET.category == value %}selected{% endif %}>{{ label }}</option>
                             {% endfor %}
                         </select>
-                        <button type="submit" class="px-4 py-3 bg-amsun-red text-white rounded-lg hover:bg-amsun-black transition-colors font-medium whitespace-nowrap">
+                        <button type="submit" class="px-5 py-2.5 bg-amsun-red text-white rounded-lg hover:bg-amsun-black transition-colors font-bold text-sm whitespace-nowrap">
                             Filter
                         </button>
                     </form>
@@ -46,7 +46,7 @@
     </section>
 
     <!-- Blogs Grid Section -->
-    <section class="py-20 px-4 bg-white">
+    <section class="py-12 md:py-16 px-4 bg-white">
         <div class="container mx-auto max-w-7xl">
             <!-- Featured Blog Post -->
             {% if featured_blog %}
@@ -65,7 +65,7 @@
                     </div>
                     
                     <!-- Content -->
-                    <div class="lg:col-span-2 p-8 lg:p-10 flex flex-col justify-between bg-white">
+                    <div class="lg:col-span-2 p-6 md:p-8 flex flex-col justify-between bg-white">
                         <div>
                             <div class="flex items-center gap-3 mb-4">
                                 <span class="text-xs font-bold text-amsun-red uppercase tracking-widest">
@@ -118,7 +118,7 @@
                             </span>
                         </div>
                     </div>
-                    <div class="p-6 flex flex-col flex-grow">
+                    <div class="p-5 md:p-6 flex flex-col flex-grow">
                         <div class="mb-3">
                             <span class="text-xs text-gray-500 font-medium">{{ blog.created_at|date:"F j, Y" }}</span>
                         </div>
@@ -183,7 +183,7 @@
     </section>
 
     <!-- Newsletter Signup Section -->
-    <section class="py-16 px-4 bg-gradient-to-r from-amsun-black to-amsun-darkRed text-white relative overflow-hidden">
+    <section class="py-12 md:py-16 px-4 bg-gradient-to-r from-amsun-black to-amsun-darkRed text-white relative overflow-hidden">
         <div class="absolute top-0 right-0 w-96 h-96 bg-amsun-red/10 rounded-full blur-[100px]"></div>
         
         <div class="container mx-auto max-w-4xl relative z-10">
@@ -195,7 +195,7 @@
                 
                 <form class="flex flex-col sm:flex-row gap-3 max-w-md mx-auto">
                     <input type="email" placeholder="Your email address" class="flex-grow px-4 py-3 rounded-lg focus:outline-none focus:ring-2 focus:ring-amsun-gold bg-white text-amsun-black placeholder-gray-500" required>
-                    <button type="submit" class="bg-amsun-gold text-amsun-black font-bold px-6 py-3 rounded-lg hover:bg-white transition-all duration-300 whitespace-nowrap">
+                    <button type="submit" class="px-5 py-2.5 bg-amsun-gold text-amsun-black rounded-lg hover:bg-white transition-all duration-300 font-bold text-sm whitespace-nowrap">
                         Subscribe
                     </button>
                 </form>

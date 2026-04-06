@@ -5,7 +5,7 @@
 
 {% block content %}
     <!-- Hero Section with Overlay -->
-    <section class="relative w-full h-screen min-h-[600px] flex items-center justify-center overflow-hidden pt-20">
+    <section class="relative w-full h-[60vh] min-h-[400px] flex items-center justify-center overflow-hidden pt-20">
         <video autoplay muted loop class="absolute inset-0 w-full h-full object-cover">
             <source src="https://videos.pexels.com/video-files/3196382/3196382-uhd_3840_2160_24fps.mp4" type="video/mp4">
         </video>
@@ -18,14 +18,14 @@
             <div class="absolute bottom-10 right-10 w-96 h-96 bg-amsun-purple rounded-full mix-blend-multiply filter blur-3xl animate-float" style="animation-delay: 2s;"></div>
         </div>
 
-        <div class="relative z-10 text-center px-4 max-w-5xl mx-auto animate-fade-in-up mt-20 mb-20">
+        <div class="relative z-10 text-center px-4 max-w-5xl mx-auto animate-fade-in-up mt-10 mb-10">
             <div class="mb-6 inline-block">
                 <span class="px-4 py-2 rounded-full bg-amsun-red/20 border border-amsun-red text-amsun-gold font-semibold text-sm uppercase tracking-widest">
                     Welcome to Excellence
                 </span>
             </div>
             
-            <h1 class="font-display text-6xl md:text-7xl lg:text-8xl text-white font-extrabold tracking-tighter drop-shadow-2xl mb-6 leading-tight">
+            <h1 class="font-display text-4xl md:text-5xl lg:text-6xl text-white font-extrabold tracking-tighter drop-shadow-2xl mb-6 leading-tight">
                 AMSUN Scientific <span class="bg-gradient-to-r from-amsun-gold via-amsun-red to-amsun-gold bg-clip-text text-transparent">Conference 2025</span>
             </h1>
             
@@ -40,10 +40,10 @@
             </p>
             
             <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                <a href="#submit-abstract" class="inline-flex items-center justify-center gap-3 px-8 py-4 bg-amsun-red text-white rounded-xl hover:bg-amsun-darkRed transition-all duration-300 font-bold text-lg shadow-lg hover:shadow-xl hover:-translate-y-1 group">
+                <a href="#submit-abstract" class="inline-flex items-center justify-center gap-2 px-5 py-2.5 bg-amsun-red text-white rounded-xl hover:bg-amsun-darkRed transition-all duration-300 font-bold text-sm shadow-lg hover:shadow-xl hover:-translate-y-1 group">
                     <i class="fas fa-pen-fancy"></i> Submit Abstract
                 </a>
-                <a href="#about" class="inline-flex items-center justify-center gap-3 px-8 py-4 bg-white/10 backdrop-blur-md text-white rounded-xl border border-white/20 hover:bg-white/20 hover:border-amsun-gold transition-all duration-300 font-bold text-lg hover:-translate-y-1">
+                <a href="#about" class="inline-flex items-center justify-center gap-2 px-5 py-2.5 bg-white/10 backdrop-blur-md text-white rounded-xl border border-white/20 hover:bg-white/20 hover:border-amsun-gold transition-all duration-300 font-bold text-sm hover:-translate-y-1">
                     Learn More <i class="fas fa-arrow-down"></i>
                 </a>
             </div>
@@ -56,23 +56,23 @@
     </section>
 
     <!-- Quick Stats Section -->
-    <section class="py-16 px-4 bg-gradient-to-r from-amsun-black via-amsun-black/95 to-amsun-black border-b border-amsun-red/20">
+    <section class="py-10 md:py-14 px-4 bg-gradient-to-r from-amsun-black via-amsun-black/95 to-amsun-black border-b border-amsun-red/20">
         <div class="container mx-auto max-w-6xl">
             <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
                 <div class="text-center">
-                    <h3 class="text-4xl md:text-5xl font-bold text-amsun-gold mb-2">2,500+</h3>
+                    <h3 class="text-3xl md:text-4xl font-bold text-amsun-gold mb-2">2,500+</h3>
                     <p class="text-gray-300 font-semibold">Expected Participants</p>
                 </div>
                 <div class="text-center">
-                    <h3 class="text-4xl md:text-5xl font-bold text-amsun-red mb-2">50+</h3>
+                    <h3 class="text-3xl md:text-4xl font-bold text-amsun-red mb-2">50+</h3>
                     <p class="text-gray-300 font-semibold">International Speakers</p>
                 </div>
                 <div class="text-center">
-                    <h3 class="text-4xl md:text-5xl font-bold text-amsun-gold mb-2">15+</h3>
+                    <h3 class="text-3xl md:text-4xl font-bold text-amsun-gold mb-2">15+</h3>
                     <p class="text-gray-300 font-semibold">Track Sessions</p>
                 </div>
                 <div class="text-center">
-                    <h3 class="text-4xl md:text-5xl font-bold text-amsun-red mb-2">30+</h3>
+                    <h3 class="text-3xl md:text-4xl font-bold text-amsun-red mb-2">30+</h3>
                     <p class="text-gray-300 font-semibold">Industry Partners</p>
                 </div>
             </div>
@@ -80,13 +80,13 @@
     </section>
 
     <!-- Call for Abstracts Section -->
-    <section id="submit-abstract" class="py-24 px-4 bg-white relative overflow-hidden">
+    <section id="submit-abstract" class="py-12 md:py-16 px-4 bg-white relative overflow-hidden">
         <div class="absolute inset-0 opacity-5">
             <div class="absolute top-0 right-0 w-96 h-96 bg-amsun-red rounded-full mix-blend-multiply filter blur-3xl"></div>
         </div>
         <div class="container mx-auto max-w-6xl relative z-10">
             <div class="text-center mb-16">
-                <h2 class="text-5xl md:text-6xl font-display font-bold text-amsun-black mb-4">
+                <h2 class="text-3xl md:text-4xl font-display font-bold text-amsun-black mb-4">
                     Call for Abstract Submissions
                 </h2>
                 <p class="text-xl text-gray-600 max-w-2xl mx-auto">
@@ -97,7 +97,7 @@
             <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 mb-12">
                 <!-- Submission Info -->
                 <div class="space-y-8">
-                    <div class="bg-gradient-to-br from-amsun-red/10 to-amsun-gold/10 rounded-2xl p-8 border border-amsun-red/20">
+                    <div class="bg-gradient-to-br from-amsun-red/10 to-amsun-gold/10 rounded-2xl p-6 border border-amsun-red/20">
                         <h3 class="text-2xl font-bold text-amsun-black mb-4 flex items-center gap-3">
                             <i class="fas fa-bullseye text-amsun-red text-3xl"></i> Who Can Submit?
                         </h3>
@@ -125,7 +125,7 @@
                         </ul>
                     </div>
 
-                    <div class="bg-gradient-to-br from-amsun-purple/10 to-amsun-red/10 rounded-2xl p-8 border border-amsun-purple/20">
+                    <div class="bg-gradient-to-br from-amsun-purple/10 to-amsun-red/10 rounded-2xl p-6 border border-amsun-purple/20">
                         <h3 class="text-2xl font-bold text-amsun-black mb-4 flex items-center gap-3">
                             <i class="fas fa-lightbulb text-amsun-purple text-3xl"></i> Research Topics
                         </h3>
@@ -141,7 +141,7 @@
 
                 <!-- Key Dates -->
                 <div class="space-y-8">
-                    <div class="bg-gradient-to-br from-amsun-gold/10 to-amsun-red/10 rounded-2xl p-8 border border-amsun-gold/20">
+                    <div class="bg-gradient-to-br from-amsun-gold/10 to-amsun-red/10 rounded-2xl p-6 border border-amsun-gold/20">
                         <h3 class="text-2xl font-bold text-amsun-black mb-6 flex items-center gap-3">
                             <i class="fas fa-calendar-alt text-amsun-gold text-3xl"></i> Important Dates
                         </h3>
@@ -193,14 +193,14 @@
                         </div>
                     </div>
 
-                    <a href="https://docs.google.com/forms/d/e/1FAIpQLSexample/viewform" target="_blank" class="block w-full text-center px-8 py-6 bg-gradient-to-r from-amsun-red to-amsun-darkRed text-white rounded-2xl hover:shadow-xl hover:shadow-amsun-red/30 transition-all duration-300 font-bold text-lg hover:-translate-y-1">
+                    <a href="https://docs.google.com/forms/d/e/1FAIpQLSexample/viewform" target="_blank" class="block w-full text-center px-5 py-2.5 bg-gradient-to-r from-amsun-red to-amsun-darkRed text-white rounded-xl hover:shadow-xl hover:shadow-amsun-red/30 transition-all duration-300 font-bold text-sm hover:-translate-y-1">
                         <i class="fas fa-paper-plane mr-2"></i> Submit Your Abstract Now
                     </a>
                 </div>
             </div>
 
             <!-- Submission Guidelines -->
-            <div class="bg-gray-50 rounded-2xl p-8 border border-gray-200">
+            <div class="bg-gray-50 rounded-2xl p-6 border border-gray-200">
                 <h3 class="text-2xl font-bold text-amsun-black mb-6">Submission Guidelines</h3>
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
                     <div>
@@ -231,11 +231,11 @@
     </section>
 
     <!-- Previous Success Section -->
-    <section id="about" class="py-24 px-4 bg-gradient-to-b from-gray-50 to-white">
+    <section id="about" class="py-12 md:py-16 px-4 bg-gradient-to-b from-gray-50 to-white">
         <div class="container mx-auto max-w-6xl">
             <div class="text-center mb-16">
                 <span class="text-amsun-red font-bold uppercase tracking-widest text-sm">Our Legacy</span>
-                <h2 class="text-5xl md:text-6xl font-display font-bold text-amsun-black mt-2 mb-4">
+                <h2 class="text-3xl md:text-4xl font-display font-bold text-amsun-black mt-2 mb-4">
                     Proven Excellence
                 </h2>
                 <p class="text-xl text-gray-600 max-w-2xl mx-auto">
@@ -342,8 +342,8 @@
             </div>
 
             <!-- Testimonials -->
-            <div class="bg-white rounded-2xl border border-gray-200 p-12">
-                <h3 class="text-3xl font-bold text-center text-amsun-black mb-12">What Participants Say</h3>
+            <div class="bg-white rounded-2xl border border-gray-200 p-6 md:p-8">
+                <h3 class="text-2xl md:text-3xl font-bold text-center text-amsun-black mb-12">What Participants Say</h3>
                 <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
                     <div class="text-center">
                         <div class="flex justify-center mb-4">
@@ -389,10 +389,10 @@
     </section>
 
     <!-- Conference Tracks Section -->
-    <section class="py-24 px-4 bg-white border-y border-gray-100">
+    <section class="py-12 md:py-16 px-4 bg-white border-y border-gray-100">
         <div class="container mx-auto max-w-6xl">
             <div class="text-center mb-16">
-                <h2 class="text-5xl md:text-6xl font-display font-bold text-amsun-black mb-4">Conference Tracks</h2>
+                <h2 class="text-3xl md:text-4xl font-display font-bold text-amsun-black mb-4">Conference Tracks</h2>
                 <p class="text-xl text-gray-600 max-w-2xl mx-auto">
                     Diverse sessions covering cutting-edge research and innovation in healthcare
                 </p>
@@ -451,10 +451,10 @@
     </section>
 
     <!-- FAQ Section -->
-    <section class="py-24 px-4 bg-gray-50">
+    <section class="py-12 md:py-16 px-4 bg-gray-50">
         <div class="container mx-auto max-w-4xl">
             <div class="text-center mb-16">
-                <h2 class="text-5xl md:text-6xl font-display font-bold text-amsun-black mb-4">Frequently Asked Questions</h2>
+                <h2 class="text-3xl md:text-4xl font-display font-bold text-amsun-black mb-4">Frequently Asked Questions</h2>
             </div>
 
             <div class="space-y-4">
@@ -552,23 +552,23 @@
     </section>
 
     <!-- CTA Section -->
-    <section class="py-24 px-4 bg-gradient-to-r from-amsun-black via-amsun-black/95 to-amsun-black relative overflow-hidden">
+    <section class="py-12 md:py-16 px-4 bg-gradient-to-r from-amsun-black via-amsun-black/95 to-amsun-black relative overflow-hidden">
         <div class="absolute inset-0 opacity-5">
             <div class="absolute top-0 left-0 w-96 h-96 bg-amsun-red rounded-full mix-blend-multiply filter blur-3xl"></div>
             <div class="absolute bottom-0 right-0 w-96 h-96 bg-amsun-gold rounded-full mix-blend-multiply filter blur-3xl"></div>
         </div>
         
         <div class="container mx-auto max-w-4xl relative z-10 text-center">
-            <h2 class="text-5xl md:text-6xl font-display font-bold text-white mb-6">Ready to Showcase Your Research?</h2>
+            <h2 class="text-2xl md:text-3xl font-display font-bold text-white mb-6">Ready to Showcase Your Research?</h2>
             <p class="text-xl text-gray-300 mb-10 max-w-2xl mx-auto">
                 Join the AMSUN Scientific Conference and be part of Africa's leading medical research event
             </p>
             
             <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                <a href="https://docs.google.com/forms/d/e/1FAIpQLSexample/viewform" target="_blank" class="inline-flex items-center justify-center gap-3 px-10 py-5 bg-amsun-red text-white rounded-xl hover:bg-amsun-darkRed transition-all duration-300 font-bold text-lg shadow-lg hover:shadow-xl hover:-translate-y-1">
+                <a href="https://docs.google.com/forms/d/e/1FAIpQLSexample/viewform" target="_blank" class="inline-flex items-center justify-center gap-2 px-5 py-2.5 bg-amsun-red text-white rounded-xl hover:bg-amsun-darkRed transition-all duration-300 font-bold text-sm shadow-lg hover:shadow-xl hover:-translate-y-1">
                     <i class="fas fa-pen-fancy"></i> Submit Abstract Today
                 </a>
-                <a href="mailto:conference@amsun.org" class="inline-flex items-center justify-center gap-3 px-10 py-5 bg-amsun-gold text-amsun-black rounded-xl hover:bg-white transition-all duration-300 font-bold text-lg hover:-translate-y-1">
+                <a href="mailto:conference@amsun.org" class="inline-flex items-center justify-center gap-2 px-5 py-2.5 bg-amsun-gold text-amsun-black rounded-xl hover:bg-white transition-all duration-300 font-bold text-sm hover:-translate-y-1">
                     <i class="fas fa-envelope"></i> Contact Us
                 </a>
             </div>

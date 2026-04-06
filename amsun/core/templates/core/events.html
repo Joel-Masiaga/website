@@ -5,14 +5,14 @@
 
 {% block content %}
     <!-- Hero Section -->
-    <section class="relative w-full h-[60vh] min-h-[500px] flex items-center justify-center overflow-hidden pt-24">
+    <section class="relative w-full h-[40vh] min-h-[300px] flex items-center justify-center overflow-hidden pt-24">
         <div class="absolute inset-0 z-0">
             <img src="https://images.unsplash.com/photo-1517457373614-b7152f800bb1?ixlib=rb-1.2.1&auto=format&fit=crop&w=1950&q=80" alt="Events" class="w-full h-full object-cover transition-transform duration-[20s] group-hover:scale-110">
             <div class="absolute inset-0 bg-gradient-to-r from-amsun-black/95 via-amsun-black/60 to-transparent"></div>
             <div class="absolute inset-0 bg-gradient-to-t from-amsun-black/50 via-transparent to-transparent"></div>
         </div>
         <div class="relative z-10 text-center px-4 animate-fade-in-up max-w-4xl mx-auto">
-            <h1 class="font-display text-5xl md:text-7xl lg:text-8xl text-white font-extrabold tracking-tighter drop-shadow-2xl mb-4">Events</h1>
+            <h1 class="font-display text-3xl md:text-4xl lg:text-5xl text-white font-extrabold tracking-tighter drop-shadow-2xl mb-4">Events</h1>
             <div class="w-24 h-1.5 bg-amsun-red mx-auto mb-6 shadow-[0_0_15px_rgba(227,36,28,0.6)]"></div>
             <p class="text-gray-300 text-lg md:text-xl leading-relaxed max-w-2xl mx-auto">
                 Discover upcoming AMSUN events, workshops, conferences, and social gatherings
@@ -46,7 +46,7 @@
     </section>
 
     <!-- Events Grid Section -->
-    <section class="py-20 px-4 bg-white">
+    <section class="py-12 px-4 bg-white">
         <div class="container mx-auto max-w-7xl">
             <!-- Featured Event Post -->
             {% if featured_event %}
@@ -65,7 +65,7 @@
                     </div>
                     
                     <!-- Content -->
-                    <div class="lg:col-span-2 p-8 lg:p-10 flex flex-col justify-between bg-white">
+                    <div class="lg:col-span-2 p-5 md:p-6 flex flex-col justify-between bg-white">
                         <div>
                             <div class="flex items-center gap-3 mb-4">
                                 <span class="text-xs font-bold text-amsun-red uppercase tracking-widest">
@@ -75,7 +75,7 @@
                                 </span>
                                 <span class="text-xs text-gray-500"><i class="fas fa-calendar-alt mr-1"></i>{{ featured_event.date|date:"F j, Y" }}</span>
                             </div>
-                            <h3 class="text-3xl font-display font-bold text-amsun-black mb-4 group-hover:text-amsun-red transition-colors">
+                            <h3 class="text-2xl font-display font-bold text-amsun-black mb-4 group-hover:text-amsun-red transition-colors">
                                 {{ featured_event.title }}
                             </h3>
                             <p class="text-gray-600 leading-relaxed line-clamp-3 mb-4">
@@ -131,8 +131,8 @@
                             <span class="text-xs font-bold">{{ event.date|date:"M d" }}</span>
                         </div>
                     </div>
-                    <div class="p-6 flex flex-col flex-grow">
-                        <h3 class="text-xl font-bold text-amsun-black mb-3 line-clamp-2 group-hover:text-amsun-red transition-colors">
+                    <div class="p-5 md:p-6 flex flex-col flex-grow">
+                        <h3 class="text-lg font-bold text-amsun-black mb-3 line-clamp-2 group-hover:text-amsun-red transition-colors">
                             {{ event.title }}
                         </h3>
                         <p class="text-gray-600 text-sm leading-relaxed line-clamp-2 mb-4 flex-grow">
@@ -215,7 +215,7 @@
 
     <!-- Upcoming Events Sidebar -->
     {% if upcoming_events %}
-    <section class="py-20 px-4 bg-gray-50 border-t border-gray-100">
+    <section class="py-12 px-4 bg-gray-50 border-t border-gray-100">
         <div class="container mx-auto max-w-7xl">
             <div class="max-w-2xl">
                 <h2 class="text-3xl font-display font-bold text-amsun-black mb-2">Upcoming Events</h2>

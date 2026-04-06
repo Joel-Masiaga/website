@@ -5,7 +5,7 @@
 
 {% block content %}
     <!-- Article Header -->
-    <section class="relative w-full h-[70vh] min-h-[600px] flex items-end justify-center overflow-hidden pt-24">
+    <section class="relative w-full h-[60vh] min-h-[400px] flex items-end justify-center overflow-hidden pt-20">
         <div class="absolute inset-0 z-0">
             {% if blog.image %}
                 <img src="{{ blog.image.url }}" alt="{{ blog.title }}" class="w-full h-full object-cover">
@@ -25,7 +25,7 @@
                 </span>
                 <span class="text-gray-300 text-sm">{{ blog.created_at|date:"F j, Y" }}</span>
             </div>
-            <h1 class="font-display text-5xl md:text-6xl lg:text-7xl font-extrabold tracking-tight drop-shadow-2xl mb-6 leading-tight">
+            <h1 class="font-display text-4xl md:text-5xl lg:text-6xl font-extrabold tracking-tight drop-shadow-2xl mb-6 leading-tight">
                 {{ blog.title }}
             </h1>
             <div class="flex items-center gap-6 flex-wrap">
@@ -45,7 +45,7 @@
     </section>
 
     <!-- Article Content -->
-    <section class="py-20 px-4 bg-white">
+    <section class="py-12 md:py-16 px-4 bg-white">
         <div class="container mx-auto max-w-3xl">
             <!-- Main Content -->
             <article class="prose prose-lg max-w-none mb-16">
@@ -130,12 +130,12 @@
     </section>
 
     <!-- Comments Section (Placeholder) -->
-    <section class="py-16 px-4 bg-gray-50 border-t border-gray-200">
+    <section class="py-12 md:py-16 px-4 bg-gray-50 border-t border-gray-200">
         <div class="container mx-auto max-w-3xl">
             <h2 class="text-3xl font-bold text-amsun-black mb-8">Comments</h2>
             
             <!-- Comment Form -->
-            <div class="bg-white p-8 rounded-xl border border-gray-100 shadow-sm mb-8">
+            <div class="bg-white p-6 rounded-xl border border-gray-100 shadow-sm mb-8">
                 <h3 class="text-lg font-bold text-amsun-black mb-6">Leave a Comment</h3>
                 <form class="space-y-4">
                     <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -143,7 +143,7 @@
                         <input type="email" placeholder="Your Email" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-amsun-red focus:ring-2 focus:ring-amsun-red/20">
                     </div>
                     <textarea placeholder="Your Comment" rows="5" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-amsun-red focus:ring-2 focus:ring-amsun-red/20 resize-none"></textarea>
-                    <button type="submit" class="bg-amsun-red text-white font-bold px-6 py-3 rounded-lg hover:bg-amsun-black transition-all duration-300">
+                    <button type="submit" class="px-5 py-2.5 bg-amsun-red text-white rounded-lg hover:bg-amsun-black transition-all duration-300 font-bold text-sm">
                         Post Comment
                     </button>
                 </form>
@@ -190,7 +190,7 @@
     </section>
 
     <!-- CTA Section -->
-    <section class="py-20 px-4 bg-gradient-to-r from-amsun-black to-amsun-darkRed text-white relative overflow-hidden">
+    <section class="py-12 md:py-16 px-4 bg-gradient-to-r from-amsun-black to-amsun-darkRed text-white relative overflow-hidden">
         <div class="absolute top-0 right-0 w-96 h-96 bg-amsun-red/10 rounded-full blur-[100px]"></div>
         
         <div class="container mx-auto max-w-4xl relative z-10 text-center">
@@ -199,10 +199,10 @@
                 Subscribe to our newsletter to receive more insightful articles on medical education, technology, and career development.
             </p>
             <div class="flex flex-col sm:flex-row gap-4 justify-center max-w-md mx-auto">
-                <a href="{% url 'blog-list' %}" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-lg border border-white text-white hover:bg-white hover:text-amsun-black transition-all duration-300 font-bold">
+                <a href="{% url 'blog-list' %}" class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-lg border border-white text-white hover:bg-white hover:text-amsun-black transition-all duration-300 font-bold text-sm">
                     <i class="fas fa-arrow-left"></i> Back to All Articles
                 </a>
-                <button class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-lg bg-amsun-gold text-amsun-black hover:bg-white transition-all duration-300 font-bold">
+                <button class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-lg bg-amsun-gold text-amsun-black hover:bg-white transition-all duration-300 font-bold text-sm">
                     <i class="fas fa-bell"></i> Subscribe
                 </button>
             </div>

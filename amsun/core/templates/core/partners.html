@@ -30,7 +30,7 @@
 
 {% block content %}
     <!-- Hero Section - Premium -->
-    <section class="relative w-full min-h-screen flex items-center justify-center overflow-hidden pt-20">
+    <section class="relative w-full h-[60vh] min-h-[400px] flex items-center justify-center overflow-hidden pt-20">
         <div class="absolute inset-0">
             <div class="partners-gradient"></div>
             <!-- Animated Background -->
@@ -54,7 +54,7 @@
                 </span>
             </div>
 
-            <h1 class="text-6xl md:text-7xl lg:text-8xl font-display font-bold text-white mb-6 leading-tight drop-shadow-lg">
+            <h1 class="text-4xl md:text-5xl lg:text-6xl font-display font-bold text-white mb-6 leading-tight drop-shadow-lg">
                 Partner with <span class="bg-gradient-to-r from-amsun-gold via-yellow-200 to-white bg-clip-text text-transparent">Africa's Leading</span> Medical Association
             </h1>
 
@@ -63,30 +63,30 @@
             </p>
 
             <div class="flex flex-col sm:flex-row gap-4 justify-center mt-12">
-                <a href="#sponsorship-tiers" class="px-8 py-4 bg-amsun-gold text-amsun-black rounded-lg hover:bg-yellow-400 transition-all duration-300 font-bold text-lg shadow-2xl hover:-translate-y-1">
+                <a href="#sponsorship-tiers" class="px-5 py-2.5 bg-amsun-gold text-amsun-black rounded-lg hover:bg-yellow-400 transition-all duration-300 font-bold text-sm shadow-2xl hover:-translate-y-1">
                     <i class="fas fa-hand-holding-heart mr-2"></i> Explore Partnership Tiers
                 </a>
-                <a href="#contact-partners" class="px-8 py-4 bg-white/20 backdrop-blur-md text-white rounded-lg border border-white/40 hover:bg-white/30 transition-all duration-300 font-bold text-lg hover:-translate-y-1">
+                <a href="#contact-partners" class="px-5 py-2.5 bg-white/20 backdrop-blur-md text-white rounded-lg border border-white/40 hover:bg-white/30 transition-all duration-300 font-bold text-sm hover:-translate-y-1">
                     <i class="fas fa-envelope mr-2"></i> Get in Touch
                 </a>
             </div>
 
             <!-- Partnership Stats -->
-            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 mt-20">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 mt-12">
                 <div class="text-center">
-                    <p class="text-4xl font-bold text-amsun-gold mb-2">{{ partnership_stats.total_partners }}</p>
+                    <p class="text-2xl font-bold text-amsun-gold mb-2">{{ partnership_stats.total_partners }}</p>
                     <p class="text-gray-200 text-sm">Active Partners</p>
                 </div>
                 <div class="text-center border-l border-r border-white/20 px-6">
-                    <p class="text-4xl font-bold text-amsun-gold mb-2">{{ partnership_stats.annual_investment }}</p>
+                    <p class="text-2xl font-bold text-amsun-gold mb-2">{{ partnership_stats.annual_investment }}</p>
                     <p class="text-gray-200 text-sm">Annual Investment</p>
                 </div>
                 <div class="text-center">
-                    <p class="text-4xl font-bold text-amsun-gold mb-2">{{ partnership_stats.students_impacted }}</p>
+                    <p class="text-2xl font-bold text-amsun-gold mb-2">{{ partnership_stats.students_impacted }}</p>
                     <p class="text-gray-200 text-sm">Students Impacted</p>
                 </div>
                 <div class="text-center border-l border-white/20 pl-6">
-                    <p class="text-4xl font-bold text-amsun-gold mb-2">{{ partnership_stats.programs_delivered }}</p>
+                    <p class="text-2xl font-bold text-amsun-gold mb-2">{{ partnership_stats.programs_delivered }}</p>
                     <p class="text-gray-200 text-sm">Programs Delivered</p>
                 </div>
             </div>
@@ -99,18 +99,18 @@
     </section>
 
     <!-- Why Partner Section -->
-    <section class="py-24 px-4 bg-white">
+    <section class="py-12 md:py-16 px-4 bg-white">
         <div class="container mx-auto max-w-7xl">
             <div class="text-center mb-16">
                 <span class="text-amsun-red font-bold uppercase tracking-widest text-sm">Partnership Value</span>
-                <h2 class="text-5xl md:text-6xl font-bold text-gray-900 mt-2 mb-4">Why Partner with AMSUN?</h2>
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mt-2 mb-4">Why Partner with AMSUN?</h2>
                 <p class="text-xl text-gray-600 max-w-2xl mx-auto">
                     Unlock unparalleled access to Africa's most talented and ambitious medical professionals
                 </p>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                <div class="group p-8 rounded-2xl border border-gray-200 hover:border-amsun-red hover:shadow-xl transition-all duration-300">
+                <div class="group p-6 rounded-2xl border border-gray-200 hover:border-amsun-red hover:shadow-xl transition-all duration-300">
                     <div class="w-16 h-16 rounded-full bg-red-100 flex items-center justify-center mb-6 group-hover:bg-amsun-red group-hover:text-white transition-all text-2xl text-amsun-red">
                         <i class="fas fa-users"></i>
                     </div>
@@ -120,7 +120,7 @@
                     </p>
                 </div>
 
-                <div class="group p-8 rounded-2xl border border-gray-200 hover:border-amsun-red hover:shadow-xl transition-all duration-300">
+                <div class="group p-6 rounded-2xl border border-gray-200 hover:border-amsun-red hover:shadow-xl transition-all duration-300">
                     <div class="w-16 h-16 rounded-full bg-red-100 flex items-center justify-center mb-6 group-hover:bg-amsun-red group-hover:text-white transition-all text-2xl text-amsun-red">
                         <i class="fas fa-graduation-cap"></i>
                     </div>
@@ -130,7 +130,7 @@
                     </p>
                 </div>
 
-                <div class="group p-8 rounded-2xl border border-gray-200 hover:border-amsun-red hover:shadow-xl transition-all duration-300">
+                <div class="group p-6 rounded-2xl border border-gray-200 hover:border-amsun-red hover:shadow-xl transition-all duration-300">
                     <div class="w-16 h-16 rounded-full bg-red-100 flex items-center justify-center mb-6 group-hover:bg-amsun-red group-hover:text-white transition-all text-2xl text-amsun-red">
                         <i class="fas fa-flask-vial"></i>
                     </div>
@@ -140,7 +140,7 @@
                     </p>
                 </div>
 
-                <div class="group p-8 rounded-2xl border border-gray-200 hover:border-amsun-red hover:shadow-xl transition-all duration-300">
+                <div class="group p-6 rounded-2xl border border-gray-200 hover:border-amsun-red hover:shadow-xl transition-all duration-300">
                     <div class="w-16 h-16 rounded-full bg-red-100 flex items-center justify-center mb-6 group-hover:bg-amsun-red group-hover:text-white transition-all text-2xl text-amsun-red">
                         <i class="fas fa-chart-line"></i>
                     </div>
@@ -150,7 +150,7 @@
                     </p>
                 </div>
 
-                <div class="group p-8 rounded-2xl border border-gray-200 hover:border-amsun-red hover:shadow-xl transition-all duration-300">
+                <div class="group p-6 rounded-2xl border border-gray-200 hover:border-amsun-red hover:shadow-xl transition-all duration-300">
                     <div class="w-16 h-16 rounded-full bg-red-100 flex items-center justify-center mb-6 group-hover:bg-amsun-red group-hover:text-white transition-all text-2xl text-amsun-red">
                         <i class="fas fa-globe"></i>
                     </div>
@@ -160,7 +160,7 @@
                     </p>
                 </div>
 
-                <div class="group p-8 rounded-2xl border border-gray-200 hover:border-amsun-red hover:shadow-xl transition-all duration-300">
+                <div class="group p-6 rounded-2xl border border-gray-200 hover:border-amsun-red hover:shadow-xl transition-all duration-300">
                     <div class="w-16 h-16 rounded-full bg-red-100 flex items-center justify-center mb-6 group-hover:bg-amsun-red group-hover:text-white transition-all text-2xl text-amsun-red">
                         <i class="fas fa-handshake"></i>
                     </div>
@@ -174,11 +174,11 @@
     </section>
 
     <!-- Sponsorship Tiers Section -->
-    <section id="sponsorship-tiers" class="py-24 px-4 bg-gradient-to-b from-amsun-gold/5 to-white">
+    <section id="sponsorship-tiers" class="py-12 md:py-16 px-4 bg-gradient-to-b from-amsun-gold/5 to-white">
         <div class="container mx-auto max-w-7xl">
             <div class="text-center mb-16">
                 <span class="text-amsun-red font-bold uppercase tracking-widest text-sm">Investment Levels</span>
-                <h2 class="text-5xl md:text-6xl font-bold text-gray-900 mt-2 mb-4">Partnership Tiers</h2>
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mt-2 mb-4">Partnership Tiers</h2>
                 <p class="text-xl text-gray-600 max-w-2xl mx-auto">
                     Choose the level of partnership that aligns with your organization's vision and goals
                 </p>
@@ -197,7 +197,7 @@
                         </div>
                     </div>
 
-                    <div class="p-8">
+                    <div class="p-6">
                         <p class="text-3xl font-bold text-gray-900 mb-6">{{ tier.price }}</p>
 
                         <div class="space-y-3 mb-8">
@@ -209,7 +209,7 @@
                             {% endfor %}
                         </div>
 
-                        <a href="#contact-partners" class="block w-full text-center px-6 py-3 {% if tier.highlight %}bg-gradient-to-r from-amsun-red to-orange-600 text-white{% else %}bg-gray-100 text-gray-900 hover:bg-gray-200{% endif %} rounded-lg font-bold transition-all duration-300">
+                        <a href="#contact-partners" class="block w-full text-center px-5 py-2.5 {% if tier.highlight %}bg-gradient-to-r from-amsun-red to-orange-600 text-white{% else %}bg-gray-100 text-gray-900 hover:bg-gray-200{% endif %} rounded-lg font-bold text-sm transition-all duration-300">
                             Get Started
                         </a>
                     </div>
@@ -220,11 +220,11 @@
     </section>
 
     <!-- Case Studies -->
-    <section class="py-24 px-4 bg-white">
+    <section class="py-12 md:py-16 px-4 bg-white">
         <div class="container mx-auto max-w-7xl">
             <div class="text-center mb-16">
                 <span class="text-amsun-red font-bold uppercase tracking-widest text-sm">Success Stories</span>
-                <h2 class="text-5xl md:text-6xl font-bold text-gray-900 mt-2 mb-4">Partnership Impact</h2>
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mt-2 mb-4">Partnership Impact</h2>
                 <p class="text-xl text-gray-600 max-w-2xl mx-auto">
                     See how leading organizations are leveraging AMSUN partnerships for growth
                 </p>
@@ -233,7 +233,7 @@
             <div class="space-y-12">
                 {% for case in case_studies %}
                 <div class="group bg-gradient-to-br from-gray-50 to-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all border border-gray-100">
-                    <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 p-8 md:p-12">
+                    <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 p-6 md:p-8">
                         <div>
                             <div class="mb-6">
                                 <img src="{{ case.logo }}" alt="{{ case.company }}" class="h-12 object-contain">
@@ -252,7 +252,7 @@
                             </div>
                         </div>
 
-                        <div class="bg-white rounded-xl border border-gray-200 p-8">
+                        <div class="bg-white rounded-xl border border-gray-200 p-6 md:p-8">
                             <div class="space-y-8">
                                 <div>
                                     <h4 class="text-sm font-bold text-amsun-red uppercase tracking-widest mb-3">Results</h4>
@@ -280,14 +280,14 @@
     </section>
 
     <!-- Current Partners -->
-    <section class="py-24 px-4 bg-gradient-to-b from-white to-amsun-gold/5">
+    <section class="py-12 md:py-16 px-4 bg-gradient-to-b from-white to-amsun-gold/5">
         <div class="container mx-auto max-w-7xl">
             <div class="text-center mb-16">
-                <h2 class="text-5xl md:text-6xl font-bold text-gray-900 mb-4">Trusted by Leading Organizations</h2>
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Trusted by Leading Organizations</h2>
                 <p class="text-xl text-gray-600">Join the network of partners investing in Africa's healthcare future</p>
             </div>
 
-            <div class="bg-white rounded-2xl p-12 shadow-lg border border-gray-200">
+            <div class="bg-white rounded-2xl p-6 md:p-8 shadow-lg border border-gray-200">
                 <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8 items-center">
                     {% for partner in current_partners %}
                     <div class="flex items-center justify-center h-24 rounded-lg bg-gray-50 hover:bg-purple-50 transition-colors border border-gray-200 hover:border-purple-300 p-4">
@@ -300,17 +300,17 @@
     </section>
 
     <!-- Partnership Pathways -->
-    <section class="py-24 px-4 bg-white">
+    <section class="py-12 md:py-16 px-4 bg-white">
         <div class="container mx-auto max-w-6xl">
             <div class="text-center mb-16">
                 <span class="text-amsun-red font-bold uppercase tracking-widest text-sm">How to Engage</span>
-                <h2 class="text-5xl md:text-6xl font-bold text-gray-900 mt-2 mb-4">Partnership Pathways</h2>
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mt-2 mb-4">Partnership Pathways</h2>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
                 <div class="relative group">
                     <div class="absolute inset-0 bg-gradient-to-r from-amsun-red to-orange-600 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity blur"></div>
-                    <div class="relative bg-white rounded-2xl p-8 border border-gray-200 hover:border-transparent transition-all">
+                    <div class="relative bg-white rounded-2xl p-6 border border-gray-200 hover:border-transparent transition-all">
                         <div class="text-5xl font-bold text-amsun-red mb-4">1</div>
                         <h3 class="text-2xl font-bold text-gray-900 mb-4">Recruitment Partnerships</h3>
                         <p class="text-gray-600 mb-4">Access to talent pipeline through internships, campus recruiting, and graduate hiring programs</p>
@@ -324,7 +324,7 @@
 
                 <div class="relative group">
                     <div class="absolute inset-0 bg-gradient-to-r from-amsun-red to-orange-600 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity blur"></div>
-                    <div class="relative bg-white rounded-2xl p-8 border border-gray-200 hover:border-transparent transition-all">
+                    <div class="relative bg-white rounded-2xl p-6 border border-gray-200 hover:border-transparent transition-all">
                         <div class="text-5xl font-bold text-amsun-red mb-4">2</div>
                         <h3 class="text-2xl font-bold text-gray-900 mb-4">Research Collaborations</h3>
                         <p class="text-gray-600 mb-4">Joint research initiatives, clinical trials sponsorship, and innovation partnerships</p>
@@ -338,7 +338,7 @@
 
                 <div class="relative group">
                     <div class="absolute inset-0 bg-gradient-to-r from-amsun-red to-orange-600 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity blur"></div>
-                    <div class="relative bg-white rounded-2xl p-8 border border-gray-200 hover:border-transparent transition-all">
+                    <div class="relative bg-white rounded-2xl p-6 border border-gray-200 hover:border-transparent transition-all">
                         <div class="text-5xl font-bold text-amsun-red mb-4">3</div>
                         <h3 class="text-2xl font-bold text-gray-900 mb-4">Educational Programs</h3>
                         <p class="text-gray-600 mb-4">CME sponsorship, webinar partnerships, and curriculum development</p>
@@ -352,7 +352,7 @@
 
                 <div class="relative group">
                     <div class="absolute inset-0 bg-gradient-to-r from-amsun-red to-orange-600 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity blur"></div>
-                    <div class="relative bg-white rounded-2xl p-8 border border-gray-200 hover:border-transparent transition-all">
+                    <div class="relative bg-white rounded-2xl p-6 border border-gray-200 hover:border-transparent transition-all">
                         <div class="text-5xl font-bold text-amsun-red mb-4">4</div>
                         <h3 class="text-2xl font-bold text-gray-900 mb-4">Event Sponsorship</h3>
                         <p class="text-gray-600 mb-4">Conference sponsorship, gala events, and exclusive networking opportunities</p>
@@ -366,7 +366,7 @@
 
                 <div class="relative group">
                     <div class="absolute inset-0 bg-gradient-to-r from-amsun-red to-orange-600 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity blur"></div>
-                    <div class="relative bg-white rounded-2xl p-8 border border-gray-200 hover:border-transparent transition-all">
+                    <div class="relative bg-white rounded-2xl p-6 border border-gray-200 hover:border-transparent transition-all">
                         <div class="text-5xl font-bold text-amsun-red mb-4">5</div>
                         <h3 class="text-2xl font-bold text-gray-900 mb-4">Cause Marketing</h3>
                         <p class="text-gray-600 mb-4">Align with AMSUN's mission through social impact initiatives and community programs</p>
@@ -380,7 +380,7 @@
 
                 <div class="relative group">
                     <div class="absolute inset-0 bg-gradient-to-r from-amsun-red to-orange-600 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity blur"></div>
-                    <div class="relative bg-white rounded-2xl p-8 border border-gray-200 hover:border-transparent transition-all">
+                    <div class="relative bg-white rounded-2xl p-6 border border-gray-200 hover:border-transparent transition-all">
                         <div class="text-5xl font-bold text-amsun-red mb-4">6</div>
                         <h3 class="text-2xl font-bold text-gray-900 mb-4">Custom Partnerships</h3>
                         <p class="text-gray-600 mb-4">Bespoke solutions tailored to your organization's unique objectives and vision</p>
@@ -396,23 +396,23 @@
     </section>
 
     <!-- CTA Section -->
-    <section class="py-20 px-4 bg-gradient-to-r from-amsun-red to-orange-600">
+    <section class="py-12 md:py-16 px-4 bg-gradient-to-r from-amsun-red to-orange-600">
         <div class="container mx-auto max-w-4xl text-center">
-            <h2 class="text-5xl md:text-6xl font-bold text-white mb-6">Ready to Make an Impact?</h2>
+            <h2 class="text-2xl md:text-3xl font-bold text-white mb-6">Ready to Make an Impact?</h2>
             <p class="text-xl text-gray-100 mb-10 max-w-2xl mx-auto">
                 Let's discuss how your organization can partner with AMSUN to drive innovation, build talent pipelines, and shape Africa's healthcare future
             </p>
-            <a href="#contact-partners" class="inline-flex items-center gap-3 px-10 py-5 bg-white text-amsun-red rounded-lg hover:bg-gray-100 transition-all duration-300 font-bold text-lg shadow-xl hover:-translate-y-1">
+            <a href="#contact-partners" class="inline-flex items-center gap-2 px-5 py-2.5 bg-white text-amsun-red rounded-lg hover:bg-gray-100 transition-all duration-300 font-bold text-sm shadow-xl hover:-translate-y-1">
                 Schedule a Consultation <i class="fas fa-arrow-right"></i>
             </a>
         </div>
     </section>
 
     <!-- Contact Section -->
-    <section id="contact-partners" class="py-24 px-4 bg-white">
+    <section id="contact-partners" class="py-12 md:py-16 px-4 bg-white">
         <div class="container mx-auto max-w-6xl">
             <div class="text-center mb-16">
-                <h2 class="text-5xl md:text-6xl font-bold text-gray-900 mb-4">Let's Talk Partnership</h2>
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Let's Talk Partnership</h2>
                 <p class="text-xl text-gray-600">Our partnership team is ready to explore opportunities tailored to your organization</p>
             </div>
 
@@ -445,7 +445,7 @@
                 </div>
             </div>
 
-            <div class="bg-gradient-to-br from-amsun-gold/10 to-red-50 rounded-2xl p-12 border border-amsun-gold/30">
+            <div class="bg-gradient-to-br from-amsun-gold/10 to-red-50 rounded-2xl p-6 md:p-8 border border-amsun-gold/30">
                 <form class="space-y-6">
                     <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
                         <div>
@@ -486,7 +486,7 @@
                         <textarea rows="5" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-amsun-red focus:ring-2 focus:ring-amsun-red/20" placeholder="Tell us about your partnership vision..."></textarea>
                     </div>
 
-                    <button type="submit" class="w-full px-8 py-4 bg-gradient-to-r from-amsun-red to-orange-600 text-white rounded-lg hover:shadow-xl transition-all duration-300 font-bold text-lg">
+                    <button type="submit" class="w-full px-5 py-2.5 bg-gradient-to-r from-amsun-red to-orange-600 text-white rounded-lg hover:shadow-xl transition-all duration-300 font-bold text-sm">
                         Send Partnership Inquiry
                     </button>
                 </form>

@@ -182,85 +182,40 @@
     </div>
 
     <header id="main-header" class="fixed top-0 w-full z-50 transition-all duration-300 backdrop-blur-sm">
-        <div id="top-bar"
-            class="header-transition w-full border-b border-white/10 px-6 py-3 bg-gradient-to-r from-black/20 to-transparent">
-            <div class="container mx-auto flex justify-between items-center">
-                <a href="#"
-                    class="font-display font-extrabold text-xl md:text-2xl tracking-tight leading-none text-white hover:opacity-90 transition-all duration-300 group flex items-center">
-                    <!-- Logo Container -->
-                    <div class="flex items-center">
-                        <!-- Logo Image -->
-                        <img src="{% static 'core/logo.png' %}"
-                            alt="AMSUN - Association of Medical Students, University of Nairobi"
-                            class="h-8 md:h-10 w-auto mr-3 transition-all duration-300 group-hover:scale-105 rounded-md">
-
-                        <!-- Fallback Text Logo (Hidden when image loads) -->
-                        <span class="sr-only">AMSUN</span>
-
-                        <!-- Text Logo that shows only if image fails to load -->
-                        <span
-                            class="hidden text-lg font-black bg-gradient-to-r from-white to-amsun-gold bg-clip-text text-transparent">
-                            AMSUN
-                        </span>
-                    </div>
-
-                    <!-- Separator -->
-                    <span
-                        class="hidden md:block h-4 w-px bg-amsun-gold mx-3 opacity-80 shadow-[0_0_8px_rgba(249,178,51,0.8)] group-hover:opacity-100 transition-opacity"></span>
-
-                    <!-- University Name -->
-                    <span
-                        class="text-xs font-sans font-medium tracking-wider uppercase hidden md:block opacity-90 group-hover:opacity-100 transition-opacity">
-                        University of Nairobi
+        <div id="top-bar" class="header-transition w-full bg-[#1A1A1A] px-4 py-2 border-b border-white/10">
+            <div class="container mx-auto flex justify-between items-center max-w-7xl">
+                <a href="{% url 'home' %}" class="group flex items-center">
+                    <span class="font-serif text-xl md:text-2xl font-bold tracking-tight text-white group-hover:text-gray-200 transition-colors">
+                        AMSUN University of Nairobi
                     </span>
                 </a>
-                <div class="flex items-center gap-4 text-xs font-semibold text-white">
-                    <nav class="hidden md:flex gap-4">
-                        <a href="{% url 'home' %}" class="hover:text-amsun-gold transition">Students</a>
-                        <a href="{% url 'alumni' %}" class="hover:text-amsun-gold transition">Alumni</a>
-                        <a href="{% url 'partners' %}"
-                            class="hover:text-amsun-gold transition border-r border-white/40 pr-4">Partners</a>
+                <div class="flex items-center gap-4 text-[13px] md:text-sm font-semibold text-gray-300">
+                    <span class="hidden lg:inline font-bold text-white mr-2">Information for:</span>
+                    <nav class="hidden lg:flex gap-5">
+                        <a href="{% url 'home' %}" class="hover:text-white transition-colors">Students</a>
+                        <a href="{% url 'alumni' %}" class="hover:text-white transition-colors">Alumni</a>
+                        <a href="{% url 'partners' %}" class="hover:text-white transition-colors">Partners</a>
                     </nav>
-                    <a href="#"
-                        class="flex items-center gap-2 font-bold hover:opacity-80 transition bg-amsun-red px-3 py-1 rounded">
-                        Search <i class="fas fa-search"></i>
+                    <a href="#" class="flex items-center gap-2 font-bold text-white hover:text-gray-200 transition-colors ml-4">
+                        <i class="fas fa-search"></i> <span class="hidden sm:inline">Search</span>
                     </a>
-                    <button id="mobile-menu-btn" class="lg:hidden text-xl focus:outline-none ml-2"><i
-                            class="fas fa-bars"></i></button>
+                    <button id="mobile-menu-btn" class="lg:hidden text-white text-xl focus:outline-none ml-2">
+                        <i class="fas fa-bars"></i>
+                    </button>
                 </div>
             </div>
         </div>
-        <div id="nav-bar" class="header-transition w-full px-6">
-            <div class="container mx-auto">
-                <nav id="nav-links"
-                    class="hidden lg:flex justify-center gap-8 py-3 text-lg font-semibold tracking-wide text-white header-transition">
-                    <a href="{% url 'home' %}"
-                        class="nav-item group relative pb-1 transition-colors duration-300 {% if request.resolver_match.url_name == 'home' %}active{% endif %}">Home
-                        <span
-                            class="absolute bottom-0 left-0 w-0 h-0.5 bg-amsun-gold transition-all duration-300 group-hover:w-full"></span></a>
-                    <a href="{% url 'events-list' %}"
-                        class="nav-item group relative pb-1 transition-colors duration-300 {% if request.resolver_match.url_name == 'events-list' %}active{% endif %}">Events
-                        <span
-                            class="absolute bottom-0 left-0 w-0 h-0.5 bg-amsun-gold transition-all duration-300 group-hover:w-full"></span></a>
-                    <a href="{% url 'news-list' %}"
-                        class="nav-item group relative pb-1 transition-colors duration-300 {% if request.resolver_match.url_name == 'news-list' %}active{% endif %}">News
-                        <span
-                            class="absolute bottom-0 left-0 w-0 h-0.5 bg-amsun-gold transition-all duration-300 group-hover:w-full"></span></a>
-                    <a href="{% url 'leadership' %}"
-                        class="nav-item group relative pb-1 transition-colors duration-300 {% if request.resolver_match.url_name == 'leadership' %}active{% endif %}">Leadership
-                        <span
-                            class="absolute bottom-0 left-0 w-0 h-0.5 bg-amsun-gold transition-all duration-300 group-hover:w-full"></span></a>
-                    <a href="#" class="nav-item group relative pb-1 transition-colors duration-300">Clubs <span
-                            class="absolute bottom-0 left-0 w-0 h-0.5 bg-amsun-gold transition-all duration-300 group-hover:w-full"></span></a>
-                    <a href="#" class="nav-item group relative pb-1 transition-colors duration-300">Resources <span
-                            class="absolute bottom-0 left-0 w-0 h-0.5 bg-amsun-gold transition-all duration-300 group-hover:w-full"></span></a>
-                    <a href="{% url 'conference' %}"
-                        class="nav-item group relative pb-1 transition-colors duration-300 {% if request.resolver_match.url_name == 'conference' %}active{% endif %}">Scientific
-                        Conference <span
-                            class="absolute bottom-0 left-0 w-0 h-0.5 bg-amsun-gold transition-all duration-300 group-hover:w-full"></span></a>
-                    <a href="{% url 'blog-list' %}"
-                        class="nav-item group relative pb-1 transition-colors duration-300 {% if request.resolver_match.url_name == 'blog-list' %}active{% endif %}">Blogs<span
-                            class="absolute bottom-0 left-0 w-0 h-0.5 bg-amsun-gold transition-all duration-300 group-hover:w-full"></span></a>
+        <div id="nav-bar" class="header-transition w-full px-4 mt-2 mb-2 lg:mt-6 lg:mb-4">
+            <div class="container mx-auto max-w-6xl">
+                <nav id="nav-links" class="hidden lg:flex justify-between items-center gap-4 py-2 text-base lg:text-[1.1rem] font-bold tracking-wide text-white drop-shadow-md font-sans">
+                    <a href="{% url 'home' %}" class="border-b-2 transition-all pb-1 {% if request.resolver_match.url_name == 'home' %}border-white{% else %}border-transparent hover:border-white/50 text-gray-100 hover:text-white{% endif %}">Home</a>
+                    <a href="{% url 'events-list' %}" class="border-b-2 transition-all pb-1 {% if request.resolver_match.url_name == 'events-list' %}border-white{% else %}border-transparent hover:border-white/50 text-gray-100 hover:text-white{% endif %}">Events</a>
+                    <a href="{% url 'news-list' %}" class="border-b-2 transition-all pb-1 {% if request.resolver_match.url_name == 'news-list' %}border-white{% else %}border-transparent hover:border-white/50 text-gray-100 hover:text-white{% endif %}">News</a>
+                    <a href="{% url 'leadership' %}" class="border-b-2 transition-all pb-1 {% if request.resolver_match.url_name == 'leadership' %}border-white{% else %}border-transparent hover:border-white/50 text-gray-100 hover:text-white{% endif %}">Leadership</a>
+                    <a href="#" class="border-b-2 border-transparent hover:border-white/50 text-gray-100 hover:text-white transition-all pb-1">Clubs</a>
+                    <a href="#" class="border-b-2 border-transparent hover:border-white/50 text-gray-100 hover:text-white transition-all pb-1">Resources</a>
+                    <a href="{% url 'conference' %}" class="border-b-2 transition-all pb-1 {% if request.resolver_match.url_name == 'conference' %}border-white{% else %}border-transparent hover:border-white/50 text-gray-100 hover:text-white{% endif %}">Scientific Conference</a>
+                    <a href="{% url 'blog-list' %}" class="border-b-2 transition-all pb-1 {% if request.resolver_match.url_name == 'blog-list' %}border-white{% else %}border-transparent hover:border-white/50 text-gray-100 hover:text-white{% endif %}">Blogs</a>
                 </nav>
             </div>
         </div>
@@ -362,14 +317,14 @@
         </div>
     </section>
 
-    <footer class="bg-amsun-black text-white pt-20 pb-10 border-t-4 border-amsun-gold relative">
+    <footer class="bg-amsun-black text-white pt-12 pb-6 border-t-4 border-amsun-gold relative">
         <div class="container mx-auto px-4">
-            <div class="grid grid-cols-2 lg:grid-cols-4 gap-12 text-base">
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-8 text-sm">
                 <div>
                     <h4
-                        class="text-white font-display font-bold mb-8 uppercase tracking-wider text-sm border-b border-white/10 pb-3 inline-block">
+                        class="text-white font-display font-bold mb-4 uppercase tracking-wider text-xs border-b border-white/10 pb-2 inline-block">
                         Organization</h4>
-                    <ul class="space-y-4 text-gray-400">
+                    <ul class="space-y-3 text-gray-400">
                         <li><a href="#"
                                 class="hover:text-amsun-red hover:pl-3 transition-all duration-300 flex items-center gap-2"><i
                                     class="fas fa-chevron-right text-xs"></i> About AMSUN</a></li>
@@ -386,9 +341,9 @@
                 </div>
                 <div>
                     <h4
-                        class="text-white font-display font-bold mb-8 uppercase tracking-wider text-sm border-b border-white/10 pb-3 inline-block">
+                        class="text-white font-display font-bold mb-4 uppercase tracking-wider text-xs border-b border-white/10 pb-2 inline-block">
                         Resources</h4>
-                    <ul class="space-y-4 text-gray-400">
+                    <ul class="space-y-3 text-gray-400">
                         <li><a href="#"
                                 class="hover:text-amsun-red hover:pl-3 transition-all duration-300 flex items-center gap-2"><i
                                     class="fas fa-chevron-right text-xs"></i> Student Portal</a></li>
@@ -405,7 +360,7 @@
                 </div>
                 <div>
                     <h4
-                        class="text-white font-display font-bold mb-8 uppercase tracking-wider text-sm border-b border-white/10 pb-3 inline-block">
+                        class="text-white font-display font-bold mb-4 uppercase tracking-wider text-xs border-b border-white/10 pb-2 inline-block">
                         Contact</h4>
                     <ul class="space-y-5 text-gray-400">
                         <li class="flex items-start gap-4">
@@ -425,9 +380,9 @@
                 </div>
                 <div>
                     <h4
-                        class="text-white font-display font-bold mb-8 uppercase tracking-wider text-sm border-b border-white/10 pb-3 inline-block">
+                        class="text-white font-display font-bold mb-4 uppercase tracking-wider text-xs border-b border-white/10 pb-2 inline-block">
                         Stay Updated</h4>
-                    <p class="text-sm text-gray-500 mb-6">Subscribe to our newsletter for the latest updates and
+                    <p class="text-xs text-gray-500 mb-4">Subscribe to our newsletter for the latest updates and
                         announcements.</p>
                     <form class="flex gap-3 mb-8">
                         <input type="email" placeholder="Your email address"
@@ -456,7 +411,7 @@
             </div>
 
             <div
-                class="mt-16 pt-8 border-t border-white/10 flex flex-col lg:flex-row justify-between items-center text-sm text-gray-500">
+                class="mt-10 pt-6 border-t border-white/10 flex flex-col lg:flex-row justify-between items-center text-xs text-gray-500">
                 <p>© 2026 AMSUN - Association of Medical Students, University of Nairobi. All Rights Reserved.</p>
                 <div class="flex gap-6 mt-4 lg:mt-0">
                     <a href="#" class="hover:text-white transition-colors">Privacy Policy</a>
@@ -470,7 +425,7 @@
 
     <div class="fixed bottom-8 right-8 z-50 flex flex-col items-end gap-4">
         <div id="chat-window"
-            class="w-96 bg-white rounded-2xl shadow-2xl border border-gray-100 hidden flex-col overflow-hidden origin-bottom-right transition-all duration-300 transform scale-95 opacity-0">
+            class="w-80 bg-white rounded-2xl shadow-2xl border border-gray-100 hidden flex-col overflow-hidden origin-bottom-right transition-all duration-300 transform scale-95 opacity-0">
             <div
                 class="bg-gradient-to-r from-amsun-red to-amsun-darkRed p-5 flex justify-between items-center text-white shadow-md">
                 <div class="flex items-center gap-4">
@@ -508,8 +463,8 @@
         </div>
 
         <button id="chat-btn"
-            class="bg-amsun-red text-white w-16 h-16 rounded-full shadow-2xl hover:bg-amsun-black transition-all duration-300 hover:scale-110 flex items-center justify-center ring-4 ring-white/20 animate-float">
-            <i class="fas fa-comments text-2xl"></i>
+            class="bg-amsun-red text-white w-12 h-12 rounded-full shadow-2xl hover:bg-amsun-black transition-all duration-300 hover:scale-110 flex items-center justify-center ring-4 ring-white/20 animate-float">
+            <i class="fas fa-comments text-lg"></i>
         </button>
     </div>
 
@@ -521,13 +476,15 @@
 
         function updateHeader() {
             if (window.scrollY > 50) {
-                header.classList.add('bg-amsun-black/95', 'shadow-xl', 'backdrop-blur-md');
-                topBar.classList.add('opacity-0', 'h-0', 'py-0', 'overflow-hidden');
-                navBar.classList.add('py-5');
+                header.classList.add('bg-amsun-black/95', 'shadow-xl', 'backdrop-blur-md', 'pb-3');
+                topBar.classList.add('opacity-0', 'h-0', 'py-0', 'overflow-hidden', 'border-transparent');
+                navBar.classList.remove('lg:mt-6', 'lg:mb-4', 'mt-2', 'mb-2');
+                navBar.classList.add('mt-3');
             } else {
-                header.classList.remove('bg-amsun-black/95', 'shadow-xl', 'backdrop-blur-md');
-                topBar.classList.remove('opacity-0', 'h-0', 'py-0', 'overflow-hidden');
-                navBar.classList.remove('py-5');
+                header.classList.remove('bg-amsun-black/95', 'shadow-xl', 'backdrop-blur-md', 'pb-3');
+                topBar.classList.remove('opacity-0', 'h-0', 'py-0', 'overflow-hidden', 'border-transparent');
+                navBar.classList.add('lg:mt-6', 'lg:mb-4', 'mt-2', 'mb-2');
+                navBar.classList.remove('mt-3');
             }
         }
         window.addEventListener('scroll', updateHeader);
